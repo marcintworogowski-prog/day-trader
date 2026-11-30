@@ -13,3 +13,10 @@
 10:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
 10:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
 10:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:25 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:30 WYJŚCIE ORCL 11 szt. po 109.37 (stop), wynik -23.87 USD, -1.07R
+10:30 WYJŚCIE LRCX 6 szt. po 196.57 (stop), wynik -13.44 USD, -1.09R
+10:30 POMINIĘTO GOOGL: reward:risk 0.75 (target 290.57, entry 286.50, stop 281.06) is under your minimum 1, so trader-risk would block it. No order. Skip it, or make a new plan with trader-exit.
+10:30 WEJŚCIE CRWD 5 szt. po 228.62, stop 224.01, cel 234.12, ryzyko 23.05 USD
+10:30 WEJŚCIE SNOW 4 szt. po 288.04, stop 283.74, cel 293.88, ryzyko 17.20 USD
+10:30 KROK otwarte: 4, świeże sygnały: 5, błędy danych: 0
