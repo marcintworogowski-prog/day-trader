@@ -85,3 +85,7 @@
 15:30 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:35 WYJŚCIE CAT 2 szt. po 574.13 (stop), wynik -13.54 USD, -1.10R
 15:35 KROK otwarte: 1, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:40 KROK otwarte: 1, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:45 KROK otwarte: 1, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:50 WYJŚCIE SBUX 11 szt. po 109.57 (koniec sesji), wynik 7.37 USD, 1.18R
+15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
