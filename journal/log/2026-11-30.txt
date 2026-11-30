@@ -20,3 +20,9 @@
 10:30 WEJŚCIE CRWD 5 szt. po 228.62, stop 224.01, cel 234.12, ryzyko 23.05 USD
 10:30 WEJŚCIE SNOW 4 szt. po 288.04, stop 283.74, cel 293.88, ryzyko 17.20 USD
 10:30 KROK otwarte: 4, świeże sygnały: 5, błędy danych: 0
+10:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:45 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:50 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
