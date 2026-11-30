@@ -7,3 +7,9 @@
 09:50 WEJŚCIE LRCX 6 szt. po 198.81, stop 196.75, cel 202.00, ryzyko 12.36 USD
 09:50 WEJŚCIE CAT 2 szt. po 580.90, stop 574.75, cel 590.71, ryzyko 12.30 USD
 09:50 KROK otwarte: 4, świeże sygnały: 4, błędy danych: 0
+09:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
