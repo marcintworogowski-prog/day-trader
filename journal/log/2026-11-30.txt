@@ -1,0 +1,9 @@
+09:30 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:35 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:40 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:45 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0
+09:50 WEJŚCIE SBUX 11 szt. po 108.90, stop 108.33, cel 109.80, ryzyko 6.27 USD
+09:50 WEJŚCIE ORCL 11 szt. po 111.54, stop 109.51, cel 114.10, ryzyko 22.33 USD
+09:50 WEJŚCIE LRCX 6 szt. po 198.81, stop 196.75, cel 202.00, ryzyko 12.36 USD
+09:50 WEJŚCIE CAT 2 szt. po 580.90, stop 574.75, cel 590.71, ryzyko 12.30 USD
+09:50 KROK otwarte: 4, świeże sygnały: 4, błędy danych: 0
