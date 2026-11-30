@@ -26,3 +26,8 @@
 10:50 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 10:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 11:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:20 WYJŚCIE CRWD 5 szt. po 234.46 (cel), wynik 29.20 USD, 1.27R
+11:20 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
