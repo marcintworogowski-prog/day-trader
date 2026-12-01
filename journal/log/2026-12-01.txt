@@ -85,3 +85,4 @@
 15:50 WYJŚCIE BA 7 szt. po 173.19 (koniec sesji), wynik 13.72 USD, 1.66R
 15:50 WYJŚCIE TMUS 7 szt. po 169.77 (koniec sesji), wynik 6.72 USD, 1.04R
 15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:55 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
