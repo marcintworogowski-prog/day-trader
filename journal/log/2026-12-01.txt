@@ -5,3 +5,9 @@
 09:57 WEJŚCIE AVGO 3 szt. po 337.48, stop 332.48, cel 345.17, ryzyko 15.00 USD
 09:57 POMINIĘTO, za mała pozycja lub brak gotówki (2): AMD, TSLA
 09:57 KROK otwarte: 4, świeże sygnały: 17, błędy danych: 0
+10:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:15 WYJŚCIE MS 7 szt. po 173.95 (stop), wynik -10.71 USD, -1.42R
+10:15 WEJŚCIE BA 7 szt. po 171.23, stop 170.05, cel 174.10, ryzyko 8.26 USD
+10:15 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
