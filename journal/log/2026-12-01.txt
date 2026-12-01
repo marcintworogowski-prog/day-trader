@@ -78,3 +78,10 @@
 15:25 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:30 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:35 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:35 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:40 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:45 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:50 WYJŚCIE SNOW 4 szt. po 303.86 (koniec sesji), wynik 21.60 USD, 1.23R
+15:50 WYJŚCIE BA 7 szt. po 173.19 (koniec sesji), wynik 13.72 USD, 1.66R
+15:50 WYJŚCIE TMUS 7 szt. po 169.77 (koniec sesji), wynik 6.72 USD, 1.04R
+15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
