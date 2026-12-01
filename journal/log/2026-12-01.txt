@@ -35,3 +35,11 @@
 12:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
 12:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
 12:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+12:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+12:25 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+12:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+12:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+12:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+12:45 WYJŚCIE WFC 15 szt. po 82.20 (stop), wynik -7.05 USD, -1.12R
+12:45 WEJŚCIE TMUS 7 szt. po 168.81, stop 167.89, cel 170.44, ryzyko 6.44 USD
+12:45 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
