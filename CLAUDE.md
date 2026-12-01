@@ -58,6 +58,14 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 - Bot nie używa SEC, brokera ani kluczy. E-mail, `trader/` i `repo/` nie mogą
   trafić na GitHuba. Commity tylko z adresem noreply (ustawiony w tym repo).
 
+## Raporty i STATUS.md (stała zasada)
+
+- Po każdym zadaniu, które zmienia repo, dopisz NA GÓRZE `STATUS.md` wpis:
+  data i godzina, co zmieniono, wynik testów, co niepewne / czego potrzebujesz
+  od użytkownika (maks. 10 linii, po polsku). Commituj `STATUS.md` razem ze zmianą.
+- Każdy raport (w czacie i w `STATUS.md`) kończ osobną linią:
+  "Gotowe dla koordynatora".
+
 ## Jak pracować
 
 - Nie wychodź poza `C:\day-trader`. Uruchamiaj wszystko z tego folderu.
