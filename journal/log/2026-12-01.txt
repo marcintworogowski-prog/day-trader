@@ -1,0 +1,7 @@
+09:57 WEJŚCIE SNOW 4 szt. po 298.46, stop 294.08, cel 307.55, ryzyko 17.52 USD
+09:57 WEJŚCIE MS 7 szt. po 175.48, stop 174.40, cel 177.43, ryzyko 7.56 USD
+09:57 WEJŚCIE WFC 15 szt. po 82.67, stop 82.25, cel 83.39, ryzyko 6.30 USD
+09:57 POMINIĘTO NFLX: reward:risk 0.85 (target 61.99, entry 61.59, stop 61.12) is under your minimum 1, so trader-risk would block it. No order. Skip it, or make a new plan with trader-exit.
+09:57 WEJŚCIE AVGO 3 szt. po 337.48, stop 332.48, cel 345.17, ryzyko 15.00 USD
+09:57 POMINIĘTO, za mała pozycja lub brak gotówki (2): AMD, TSLA
+09:57 KROK otwarte: 4, świeże sygnały: 17, błędy danych: 0
