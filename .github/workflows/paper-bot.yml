@@ -3,13 +3,15 @@ name: paper-bot
 on:
   schedule:
     # Two loops a day, cron in UTC. The NYSE session is 13:30-20:00 UTC in summer time
-    # and 14:30-21:00 UTC in winter time. Loop 1 starts before the open (9:00 ET summer,
-    # 8:00 ET winter) and runs up to 5 h 45 min; loop 2 is queued in the middle of the
-    # session and takes over when loop 1 ends. A late start just starts at once.
+    # and 14:30-21:00 UTC in winter time. GitHub often starts scheduled runs late (on
+    # 2026-12-01 about 2 h), so loop 1 is scheduled early, 11:30 UTC (7:30 ET summer,
+    # 6:30 ET winter): it writes one "czekam na otwarcie" line and sleeps until the open,
+    # then runs up to 5 h 45 min in all (to ~17:15 UTC). Loop 2 at 17:00 UTC waits in the
+    # concurrency queue and takes over when loop 1 ends. A late start just starts at once.
     # The bot checks the NYSE calendar itself (holidays, early closes) and each loop
     # stops by itself when the session is over and nothing is open.
-    - cron: "0 13 * * 1-5"
-    - cron: "30 17 * * 1-5"
+    - cron: "30 11 * * 1-5"
+    - cron: "0 17 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:

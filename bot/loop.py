@@ -10,6 +10,9 @@ It starts with a step at once (a late schedule loses nothing), then runs a step 
 NYSE session is over and no bot position is open. The marks include the flat step 10 minutes
 before the close (15:50, or 12:50 on an early close). The NYSE calendar (holidays, early
 closes) is trader-entry's; on a closed day it does one step (it closes leftovers) and stops.
+Started before the open with no bot position open, it writes one line "czekam na otwarcie"
+to the day log and sleeps until the first step at the open (09:30 + 40 s), with no empty
+steps in between. A leftover bot position is closed by a step first.
 
 journal/ is committed right after a step that changed journal/trades.csv (a trade), and
 otherwise at most every --commit-minutes, and once more at the end.
@@ -108,6 +111,7 @@ class Loop(object):
         self.steps = self.failed = 0
         self.last_commit = start
         self.dirty = False
+        self.waiting_logged = False
 
     def tick(self):
         return self.now if self.simulated else self.clock()
@@ -129,6 +133,26 @@ class Loop(object):
             if self.commit(now):
                 self.last_commit, self.dirty = now, False
 
+    def wait_for_open(self, now):
+        """Before today's open with no bot position: one log line, then the first slot at the open.
+        None when a step should run now."""
+        hours = session_of(now)
+        if not hours or entry.to_eastern(now) >= hours[0] or open_positions(self.root):
+            return None
+        opens = entry.eastern_to_utc(hours[0])
+        if not self.waiting_logged:
+            self.waiting_logged = True
+            local = entry.to_eastern(now)
+            line = "%s czekam na otwarcie (sesja od %s w Nowym Jorku)" % (
+                local.strftime("%H:%M"), hours[0].strftime("%H:%M"))
+            print(line, flush=True)
+            path = os.path.join(self.root, "journal", "log", local.date().isoformat() + ".txt")
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "a", encoding="utf-8", newline="\n") as fh:
+                fh.write(line + "\n")
+            self.dirty = True
+        return opens if self.simulated else next_slot(opens - datetime.timedelta(seconds=1))
+
     def done(self, now, after_close):
         """Why to stop after this step, or None."""
         hours = session_of(now)
@@ -147,6 +171,18 @@ class Loop(object):
         why = None
         while True:
             now = self.tick()
+            slot = self.wait_for_open(now)
+            if slot:
+                if slot + datetime.timedelta(seconds=STEP_TIMEOUT) > self.deadline:
+                    why = "koniec czasu tego uruchomienia przed otwarciem, dalej przejmie następne"
+                    break
+                if self.simulated:
+                    self.now = slot
+                else:
+                    wait = (slot - self.clock()).total_seconds()
+                    if wait > 0:
+                        self.sleep(wait)
+                continue
             hours = session_of(now)
             if not hours or entry.to_eastern(now) >= hours[1]:
                 after_close += 1

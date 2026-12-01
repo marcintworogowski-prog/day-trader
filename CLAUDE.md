@@ -39,14 +39,15 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 - Próba bez zapisu: `python bot/paper_bot.py --dry-run --now "2026-11-24 10:20"`
 - Kalendarz NYSE w `trader-entry` kończy się na 2027: potem trzeba go uzupełnić.
 - `bot/loop.py`: pętla, krok bota co 5 min (pełne 5 min + 40 s), pierwszy krok
-  od razu po starcie. Kończy się po sesji (gdy nic nie jest otwarte), w dzień
+  od razu po starcie. Przed otwarciem (bez otwartych pozycji) pisze do logu dnia
+  jedną linię "czekam na otwarcie" i śpi do 9:30:40 ET, bez pustych kroków. Kończy się po sesji (gdy nic nie jest otwarte), w dzień
   bez sesji po jednym kroku, albo po 5 h 45 min. Commit `journal/` po kroku
   z transakcją, poza tym co 30 min i na końcu.
   Próba: `python bot/loop.py --dry-run` (kopia dziennika, bez commita), powtórka:
   `python bot/loop.py --dry-run --now "2026-11-25 15:30"` (bez czekania).
-- `.github/workflows/paper-bot.yml`: dwie pętle pon-pt, cron 13:00 UTC (przed
-  otwarciem) i 17:30 UTC (w połowie sesji; czeka w kolejce `concurrency` na
-  koniec pierwszej). Ręcznie: `workflow_dispatch` z `dry_run` i `now`; próba ma
+- `.github/workflows/paper-bot.yml`: dwie pętle pon-pt, cron 11:30 UTC (wcześnie,
+  bo GitHub potrafi spóźnić start o ~2 h; czeka na otwarcie) i 17:00 UTC (czeka
+  w kolejce `concurrency` na koniec pierwszej, ok. 17:15 UTC). Ręcznie: `workflow_dispatch` z `dry_run` i `now`; próba ma
   osobną grupę `concurrency`. GitHub może się spóźniać lub pominąć start.
 - `.github/workflows/weekly-report.yml`: w piątek 22:30 UTC i ręcznie uruchamia
   `bot/weekly_report.py` i tworzy Issue "Raport tygodnia RRRR-MM-DD" (ponownie
@@ -70,7 +71,7 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 | folder | co |
 | --- | --- |
 | `.claude/skills/` | skille, których używa Claude |
-| `repo/` | sklonowane repo; własne pliki: `repo/tests/test_review.py`, `test_bot.py`, `test_weekly_report.py`, `test_dashboard.py` (nie ma ich na GitHubie) |
+| `repo/` | sklonowane repo; własne pliki: `repo/tests/test_review.py`, `test_bot.py`, `test_weekly_report.py`, `test_dashboard.py`, `test_loop.py` (nie ma ich na GitHubie) |
 | `bot/` | bot papierowy, limity, lista akcji |
 | `trader/` | `config.json` i pliki robocze skilli (dane osobowe, nie publikuj) |
 | `journal/trades.csv` | dziennik transakcji |
