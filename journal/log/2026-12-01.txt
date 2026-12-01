@@ -11,3 +11,9 @@
 10:15 WYJŚCIE MS 7 szt. po 173.95 (stop), wynik -10.71 USD, -1.42R
 10:15 WEJŚCIE BA 7 szt. po 171.23, stop 170.05, cel 174.10, ryzyko 8.26 USD
 10:15 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
+10:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:25 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:45 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
