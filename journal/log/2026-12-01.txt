@@ -43,3 +43,6 @@
 12:45 WYJŚCIE WFC 15 szt. po 82.20 (stop), wynik -7.05 USD, -1.12R
 12:45 WEJŚCIE TMUS 7 szt. po 168.81, stop 167.89, cel 170.44, ryzyko 6.44 USD
 12:45 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
+12:50 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:55 WYJŚCIE AVGO 3 szt. po 345.28 (cel), wynik 23.40 USD, 1.56R
+12:55 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
