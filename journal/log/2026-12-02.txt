@@ -9,3 +9,8 @@
 09:50 WEJŚCIE KLAC 8 szt. po 151.40, stop 149.89, cel 153.10, ryzyko 12.08 USD
 09:50 POMINIĘTO, za mała pozycja lub brak gotówki (1): AXP
 09:50 KROK otwarte: 4, świeże sygnały: 26, błędy danych: 0
+09:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:00 WYJŚCIE KLAC 8 szt. po 149.43 (stop), wynik -15.76 USD, -1.30R
+10:00 WEJŚCIE GE 3 szt. po 341.41, stop 337.71, cel 346.59, ryzyko 11.10 USD
+10:00 POMINIĘTO, za mała pozycja lub brak gotówki (1): DE
+10:00 KROK otwarte: 4, świeże sygnały: 34, błędy danych: 0
