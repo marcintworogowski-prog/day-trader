@@ -14,3 +14,10 @@
 10:00 WEJŚCIE GE 3 szt. po 341.41, stop 337.71, cel 346.59, ryzyko 11.10 USD
 10:00 POMINIĘTO, za mała pozycja lub brak gotówki (1): DE
 10:00 KROK otwarte: 4, świeże sygnały: 34, błędy danych: 0
+10:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:25 WYJŚCIE SHOP 8 szt. po 140.30 (stop), wynik -21.68 USD, -1.07R
+10:25 WEJŚCIE COP 8 szt. po 142.52, stop 141.38, cel 143.99, ryzyko 9.12 USD
+10:25 KROK otwarte: 4, świeże sygnały: 9, błędy danych: 0
