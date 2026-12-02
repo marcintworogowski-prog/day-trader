@@ -1,2 +1,11 @@
 08:26 czekam na otwarcie (sesja od 09:30 w Nowym Jorku)
 09:30 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:35 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:40 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:45 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0
+09:50 WEJŚCIE SHOP 8 szt. po 143.01, stop 140.48, cel 148.28, ryzyko 20.24 USD
+09:50 WEJŚCIE SBUX 11 szt. po 110.80, stop 109.75, cel 112.33, ryzyko 11.55 USD
+09:50 WEJŚCIE DHR 5 szt. po 230.69, stop 226.82, cel 238.88, ryzyko 19.35 USD
+09:50 WEJŚCIE KLAC 8 szt. po 151.40, stop 149.89, cel 153.10, ryzyko 12.08 USD
+09:50 POMINIĘTO, za mała pozycja lub brak gotówki (1): AXP
+09:50 KROK otwarte: 4, świeże sygnały: 26, błędy danych: 0
