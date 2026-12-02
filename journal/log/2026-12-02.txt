@@ -21,3 +21,9 @@
 10:25 WYJŚCIE SHOP 8 szt. po 140.30 (stop), wynik -21.68 USD, -1.07R
 10:25 WEJŚCIE COP 8 szt. po 142.52, stop 141.38, cel 143.99, ryzyko 9.12 USD
 10:25 KROK otwarte: 4, świeże sygnały: 9, błędy danych: 0
+10:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:45 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:50 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
