@@ -305,9 +305,9 @@ def build(root, now_utc, limits, offline=None):
     w, a = nums["week"], nums["all"]
     status = ["## %s ET: %s" % (local.strftime("%Y-%m-%d %H:%M"), AUTO), "",
               "- Plik `journal/raport/%s.md`, Issue \"%s\"." % (today, title),
-              "- Tydzień: %d transakcji, %s (%+.2f%%), SPY %s." % (
-                  w["n"], money(w["total"]), w["pct"], "%+.2f%%" % w["spy"] if w["spy"] is not None else "brak danych"),
-              "- Od startu: %d transakcji, %s (%+.2f%%)." % (a["n"], money(a["total"]), a["pct"]),
+              "- Tydzień: %d transakcji, %s (%+.2f%%), SPY %s. Od startu: %d transakcji, %s (%+.2f%%)." % (
+                  w["n"], money(w["total"]), w["pct"], "%+.2f%%" % w["spy"] if w["spy"] is not None else "brak danych",
+                  a["n"], money(a["total"]), a["pct"]),
               "- Dni sesji bez problemów technicznych: %d z %d." % (len(facts) - len(bad), len(facts))]
     status += ["- Do decyzji: " + d for d in todo] or ["- Do decyzji: brak."]
     status += ["", DONE]
