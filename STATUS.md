@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-02 01:00 (czas PL): rozszerzony raport tygodniowy
+
+- Zmieniono: `bot/weekly_report.py` (sekcje Wynik, Technika, Do decyzji, linia końcowa; `--save`), `weekly-report.yml` (zapis `journal/raport/RRRR-MM-DD.md` i wpisu w STATUS.md, commit + push, `contents: write`).
+- trader-review bez zmian w kodzie: raport używa jego funkcji (summarize, closed_between, get_spy).
+- "Wynik" liczy cały dziennik (jak trader-review), "Technika" tylko pozycje bota.
+- "Przed 9:30" = linia "czekam" w logu albo pierwszy krok najpóźniej o 09:30 (stare logi nie mają "czekam").
+- Testy: 409 OK (3 nowe w `test_weekly_report.py`).
+- Niepewne: workflow ma teraz prawo zapisu do repo (tylko raport i STATUS.md).
+
+Gotowe dla koordynatora
+
 ## 2026-12-02 00:51 (czas PL): harmonogram bota i czekanie na otwarcie
 
 - Zmieniono: `paper-bot.yml` cron 13:00 → 11:30 UTC (pętla 1) i 17:30 → 17:00 UTC (pętla 2, przejmuje ok. 17:15 UTC).

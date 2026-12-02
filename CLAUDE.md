@@ -52,6 +52,10 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 - `.github/workflows/weekly-report.yml`: w piątek 22:30 UTC i ręcznie uruchamia
   `bot/weekly_report.py` i tworzy Issue "Raport tygodnia RRRR-MM-DD" (ponownie
   tego samego dnia: aktualizuje je). Dni z problemami bierze z logów dnia.
+  Z `--save` zapisuje też `journal/raport/RRRR-MM-DD.md` i wpis na górze
+  `STATUS.md` (commit + push z workflow, `contents: write`). Sekcje: Wynik (cały
+  dziennik, tydzień i od startu, vs SPY), Technika (każdy dzień sesji z logu),
+  Do decyzji (maks. 3 fakty) i "Gotowe dla koordynatora".
 - Po każdym kroku `bot/dashboard.py` rysuje `journal/dashboard.svg` (pokazany
   w README.md). Poza sesją plik zmienia się tylko wtedy, gdy zmienia się treść.
 - Przed ręczną zmianą dziennika `git pull`, po niej commit i `git push`.
