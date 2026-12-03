@@ -37,3 +37,9 @@
 11:45 WYJŚCIE NKE 35 szt. po 35.61 (cel), wynik 18.90 USD, 1.93R
 11:45 WEJŚCIE UNP 4 szt. po 303.58, stop 301.99, cel 306.28, ryzyko 6.36 USD
 11:45 KROK otwarte: 4, świeże sygnały: 3, błędy danych: 0
+11:50 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
