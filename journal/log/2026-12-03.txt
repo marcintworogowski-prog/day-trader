@@ -9,3 +9,9 @@
 09:50 WEJŚCIE NKE 35 szt. po 35.07, stop 34.79, cel 35.57, ryzyko 9.80 USD
 09:50 POMINIĘTO, za mała pozycja lub brak gotówki (2): TSLA, DE
 09:50 KROK otwarte: 4, świeże sygnały: 13, błędy danych: 0
+09:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
