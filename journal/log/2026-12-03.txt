@@ -21,3 +21,9 @@
 10:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
 10:45 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
 10:50 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:05 WYJŚCIE BX 10 szt. po 122.42 (cel), wynik 14.80 USD, 1.92R
+11:05 POMINIĘTO ORCL: reward:risk 0.34 (target 109.20, entry 108.25, stop 105.42) is under your minimum 1, so trader-risk would block it. No order. Skip it, or make a new plan with trader-exit.
+11:05 WEJŚCIE MS 7 szt. po 174.34, stop 172.57, cel 177.37, ryzyko 12.39 USD
+11:05 KROK otwarte: 4, świeże sygnały: 7, błędy danych: 0
