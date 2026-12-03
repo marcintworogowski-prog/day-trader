@@ -87,3 +87,7 @@
 15:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:45 WYJŚCIE UPS 10 szt. po 119.04 (cel), wynik 10.10 USD, 1.63R
 15:45 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:50 WYJŚCIE LOW 5 szt. po 238.19 (koniec sesji), wynik 3.60 USD, 0.28R
+15:50 WYJŚCIE MS 7 szt. po 173.56 (koniec sesji), wynik -5.46 USD, -0.44R
+15:50 WYJŚCIE UNP 4 szt. po 302.25 (koniec sesji), wynik -5.32 USD, -0.84R
+15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
