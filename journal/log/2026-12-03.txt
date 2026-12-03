@@ -80,3 +80,10 @@
 15:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:25 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:45 WYJŚCIE UPS 10 szt. po 119.04 (cel), wynik 10.10 USD, 1.63R
+15:45 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
