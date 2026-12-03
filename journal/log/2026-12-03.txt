@@ -91,3 +91,4 @@
 15:50 WYJŚCIE MS 7 szt. po 173.56 (koniec sesji), wynik -5.46 USD, -0.44R
 15:50 WYJŚCIE UNP 4 szt. po 302.25 (koniec sesji), wynik -5.32 USD, -0.84R
 15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:55 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
