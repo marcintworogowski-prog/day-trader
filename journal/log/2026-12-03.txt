@@ -1,2 +1,11 @@
 08:33 czekam na otwarcie (sesja od 09:30 w Nowym Jorku)
 09:30 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:35 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:40 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:45 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0
+09:50 WEJŚCIE LOW 5 szt. po 237.47, stop 234.91, cel 242.20, ryzyko 12.80 USD
+09:50 WEJŚCIE UPS 10 szt. po 118.03, stop 117.41, cel 119.06, ryzyko 6.20 USD
+09:50 WEJŚCIE BX 10 szt. po 120.94, stop 120.17, cel 122.33, ryzyko 7.70 USD
+09:50 WEJŚCIE NKE 35 szt. po 35.07, stop 34.79, cel 35.57, ryzyko 9.80 USD
+09:50 POMINIĘTO, za mała pozycja lub brak gotówki (2): TSLA, DE
+09:50 KROK otwarte: 4, świeże sygnały: 13, błędy danych: 0
