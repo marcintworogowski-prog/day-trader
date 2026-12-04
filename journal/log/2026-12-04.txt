@@ -1,2 +1,11 @@
 07:28 czekam na otwarcie (sesja od 09:30 w Nowym Jorku)
 09:30 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:35 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:40 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:45 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0
+09:50 POMINIĘTO, za mała pozycja lub brak gotówki (1): DE
+09:50 KROK otwarte: 0, świeże sygnały: 1, błędy danych: 0
+09:55 WEJŚCIE BLK 1 szt. po 1162.16, stop 1154.82, cel 1171.74, ryzyko 7.34 USD
+09:55 WEJŚCIE CAT 2 szt. po 590.44, stop 585.43, cel 598.54, ryzyko 10.02 USD
+09:55 POMINIĘTO, za mała pozycja lub brak gotówki (1): DE
+09:55 KROK otwarte: 2, świeże sygnały: 3, błędy danych: 0
