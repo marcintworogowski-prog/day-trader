@@ -11,3 +11,10 @@
 09:55 KROK otwarte: 2, świeże sygnały: 3, błędy danych: 0
 10:00 WEJŚCIE GM 14 szt. po 84.09, stop 82.97, cel 86.15, ryzyko 15.68 USD
 10:00 KROK otwarte: 3, świeże sygnały: 1, błędy danych: 0
+10:05 WYJŚCIE BLK 1 szt. po 1153.38 (stop), wynik -8.78 USD, -1.20R
+10:05 WYJŚCIE CAT 2 szt. po 584.86 (stop), wynik -11.16 USD, -1.11R
+10:05 WEJŚCIE T 53 szt. po 23.40, stop 23.25, cel 23.67, ryzyko 7.95 USD
+10:05 WEJŚCIE VZ 25 szt. po 48.96, stop 48.40, cel 50.02, ryzyko 14.00 USD
+10:05 WEJŚCIE SBUX 11 szt. po 111.06, stop 110.08, cel 112.96, ryzyko 10.78 USD
+10:05 POMINIĘTO, za mała pozycja lub brak gotówki (1): DE
+10:05 KROK otwarte: 4, świeże sygnały: 5, błędy danych: 0
