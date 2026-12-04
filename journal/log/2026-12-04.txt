@@ -42,3 +42,9 @@
 11:50 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 11:55 WYJŚCIE VZ 25 szt. po 48.37 (stop), wynik -14.75 USD, -1.05R
 11:55 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:00 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:05 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:10 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:15 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:20 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:25 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
