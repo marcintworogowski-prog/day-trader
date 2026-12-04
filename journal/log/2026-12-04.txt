@@ -90,3 +90,5 @@
 15:35 KROK otwarte: 1, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:40 KROK otwarte: 1, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:45 KROK otwarte: 1, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:50 WYJŚCIE GM 14 szt. po 84.29 (koniec sesji), wynik 2.80 USD, 0.18R
+15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
