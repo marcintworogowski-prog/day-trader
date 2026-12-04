@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-04 18:28 ET: raport tygodnia (automat)
+
+- Plik `journal/raport/2026-12-04.md`, Issue "Raport tygodnia 2026-12-04".
+- Tydzień: 30 transakcji, -$27.14 (-0.54%), SPY -0.03%. Od startu: 34 transakcji, -$8.04 (-0.16%).
+- Dni sesji bez problemów technicznych: 5 z 5.
+- Do decyzji: Pętla nie działała przed 9:30 w 1 z 5 dni sesji (2026-12-01: pierwszy krok 09:57).
+- Do decyzji: Transakcje ze złamanym stopem w tym tygodniu: 9.
+- Do decyzji: Tydzień -0.54% wobec SPY -0.03%.
+
+Gotowe dla koordynatora
+
 ## 2026-12-01 19:02 ET: raport tygodnia (automat)
 
 - Plik `journal/raport/2026-12-01.md`, Issue "Raport tygodnia 2026-12-01".
