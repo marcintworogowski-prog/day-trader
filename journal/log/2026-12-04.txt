@@ -9,3 +9,5 @@
 09:55 WEJŚCIE CAT 2 szt. po 590.44, stop 585.43, cel 598.54, ryzyko 10.02 USD
 09:55 POMINIĘTO, za mała pozycja lub brak gotówki (1): DE
 09:55 KROK otwarte: 2, świeże sygnały: 3, błędy danych: 0
+10:00 WEJŚCIE GM 14 szt. po 84.09, stop 82.97, cel 86.15, ryzyko 15.68 USD
+10:00 KROK otwarte: 3, świeże sygnały: 1, błędy danych: 0
