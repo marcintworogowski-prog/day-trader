@@ -56,3 +56,7 @@
 12:55 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 13:00 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 13:05 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+13:05 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+13:10 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+13:15 WYJŚCIE SBUX 11 szt. po 109.98 (stop), wynik -11.88 USD, -1.10R
+13:15 KROK otwarte: 1, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
