@@ -18,3 +18,9 @@
 10:05 WEJŚCIE SBUX 11 szt. po 111.06, stop 110.08, cel 112.96, ryzyko 10.78 USD
 10:05 POMINIĘTO, za mała pozycja lub brak gotówki (1): DE
 10:05 KROK otwarte: 4, świeże sygnały: 5, błędy danych: 0
+10:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:25 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+10:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
