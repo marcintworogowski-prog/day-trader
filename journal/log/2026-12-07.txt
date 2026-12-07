@@ -11,3 +11,9 @@
 09:55 WEJŚCIE ABT 11 szt. po 106.79, stop 105.75, cel 108.69, ryzyko 11.44 USD
 09:55 POMINIĘTO, za mała pozycja lub brak gotówki (1): MA
 09:55 KROK otwarte: 4, świeże sygnały: 12, błędy danych: 0
+10:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:10 WYJŚCIE EOG 8 szt. po 150.71 (stop), wynik -12.64 USD, -1.93R
+10:10 WEJŚCIE CSCO 10 szt. po 113.43, stop 110.76, cel 118.14, ryzyko 26.70 USD
+10:10 POMINIĘTO, za mała pozycja lub brak gotówki (1): MA
+10:10 KROK otwarte: 4, świeże sygnały: 9, błędy danych: 0
