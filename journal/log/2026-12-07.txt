@@ -17,3 +17,9 @@
 10:10 WEJŚCIE CSCO 10 szt. po 113.43, stop 110.76, cel 118.14, ryzyko 26.70 USD
 10:10 POMINIĘTO, za mała pozycja lub brak gotówki (1): MA
 10:10 KROK otwarte: 4, świeże sygnały: 9, błędy danych: 0
+10:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:25 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
