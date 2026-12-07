@@ -29,3 +29,9 @@
 11:00 WYJŚCIE ABT 11 szt. po 105.47 (stop), wynik -14.52 USD, -1.27R
 11:00 WEJŚCIE F 102 szt. po 12.08, stop 11.98, cel 12.22, ryzyko 10.20 USD
 11:00 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
+11:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:25 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
