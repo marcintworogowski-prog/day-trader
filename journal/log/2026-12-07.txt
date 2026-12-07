@@ -1,2 +1,8 @@
 07:28 czekam na otwarcie (sesja od 09:30 w Nowym Jorku)
 09:30 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:35 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:40 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:45 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0
+09:50 WEJŚCIE DHR 5 szt. po 233.85, stop 231.81, cel 236.82, ryzyko 10.20 USD
+09:50 POMINIĘTO, za mała pozycja lub brak gotówki (2): MA, TMO
+09:50 KROK otwarte: 1, świeże sygnały: 3, błędy danych: 0
