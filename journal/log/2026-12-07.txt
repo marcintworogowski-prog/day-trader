@@ -6,3 +6,8 @@
 09:50 WEJŚCIE DHR 5 szt. po 233.85, stop 231.81, cel 236.82, ryzyko 10.20 USD
 09:50 POMINIĘTO, za mała pozycja lub brak gotówki (2): MA, TMO
 09:50 KROK otwarte: 1, świeże sygnały: 3, błędy danych: 0
+09:55 WEJŚCIE SCHW 13 szt. po 91.46, stop 90.83, cel 92.57, ryzyko 8.19 USD
+09:55 WEJŚCIE EOG 8 szt. po 152.29, stop 151.47, cel 153.54, ryzyko 6.56 USD
+09:55 WEJŚCIE ABT 11 szt. po 106.79, stop 105.75, cel 108.69, ryzyko 11.44 USD
+09:55 POMINIĘTO, za mała pozycja lub brak gotówki (1): MA
+09:55 KROK otwarte: 4, świeże sygnały: 12, błędy danych: 0
