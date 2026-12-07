@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1204" width="800" height="1204" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1248" width="800" height="1248" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" role="img">
 <title>Panel bota papierowego</title>
-<rect width="800" height="1204" fill="#f9f9f7"/>
-<rect x="8" y="8" width="784" height="1188" rx="16" fill="#fcfcfb" stroke="#e1e0d9"/>
+<rect width="800" height="1248" fill="#f9f9f7"/>
+<rect x="8" y="8" width="784" height="1232" rx="16" fill="#fcfcfb" stroke="#e1e0d9"/>
 <text x="32" y="60" font-size="40" fill="#0b0b0b" font-weight="700" text-anchor="start">Bot papierowy</text>
 <text x="768" y="60" font-size="28" fill="#52514e" font-weight="400" text-anchor="end">07.12.2026</text>
-<text x="32" y="102" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">Polska 16:40   ·   Nowy Jork 10:40</text>
+<text x="32" y="102" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">Polska 17:00   ·   Nowy Jork 11:00</text>
 <circle cx="42" cy="141" r="10" fill="#0ca30c"/>
 <text x="64" y="150" font-size="28" fill="#0b0b0b" font-weight="700" text-anchor="start">GRA</text>
-<text x="144" y="150" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">limit otwartych pozycji</text>
+<text x="144" y="150" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">szukam wybić, świeże sygnały: 1</text>
 <line x1="32" y1="174" x2="768" y2="174" stroke="#e1e0d9" stroke-width="1"/>
 <text x="32" y="216" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">Wynik dziś</text>
-<text x="32" y="262" font-size="36" fill="#d03b3b" font-weight="700" text-anchor="start">−29,15 $</text>
+<text x="32" y="262" font-size="36" fill="#d03b3b" font-weight="700" text-anchor="start">−34,68 $</text>
 <text x="288" y="216" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">Od startu</text>
-<text x="288" y="262" font-size="36" fill="#d03b3b" font-weight="700" text-anchor="start">−37,19 $</text>
+<text x="288" y="262" font-size="36" fill="#d03b3b" font-weight="700" text-anchor="start">−42,72 $</text>
 <text x="544" y="216" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">Transakcje</text>
-<text x="544" y="262" font-size="36" fill="#0b0b0b" font-weight="700" text-anchor="start">39</text>
+<text x="544" y="262" font-size="36" fill="#0b0b0b" font-weight="700" text-anchor="start">40</text>
 <text x="32" y="334" font-size="28" fill="#0b0b0b" font-weight="600" text-anchor="start">Wartość konta, start 5 000,00 $</text>
 <line x1="32" y1="366" x2="60" y2="366" stroke="#2a78d6" stroke-width="4"/>
-<text x="70" y="374" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">Konto 4 962,81 $</text>
+<text x="70" y="374" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">Konto 4 957,28 $</text>
 <line x1="362" y1="366" x2="390" y2="366" stroke="#eb6834" stroke-width="4"/>
-<text x="400" y="374" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">SPY kup i trzymaj 5 029,97 $</text>
-<line x1="116" y1="593.421" x2="756" y2="593.421" stroke="#e1e0d9" stroke-width="1"/>
-<text x="104" y="601.421" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="end">5 000</text>
-<line x1="116" y1="479.932" x2="756" y2="479.932" stroke="#e1e0d9" stroke-width="1"/>
-<text x="104" y="487.932" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="end">5 100</text>
+<text x="400" y="374" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">SPY kup i trzymaj 5 020,55 $</text>
+<line x1="116" y1="588.957" x2="756" y2="588.957" stroke="#e1e0d9" stroke-width="1"/>
+<text x="104" y="596.957" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="end">5 000</text>
+<line x1="116" y1="478.142" x2="756" y2="478.142" stroke="#e1e0d9" stroke-width="1"/>
+<text x="104" y="486.142" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="end">5 100</text>
 <line x1="116" y1="664" x2="756" y2="664" stroke="#c3c2b7" stroke-width="1"/>
-<polyline fill="none" stroke="#eb6834" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" points="116.0,593.4 196.0,609.8 276.0,518.1 356.0,481.8 436.0,433.4 516.0,434.9 596.0,432.4 676.0,520.0 756.0,559.4"><title>SPY</title></polyline>
-<circle cx="756.0" cy="559.4" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>SPY 07.12: 5 029,97 $</title></circle>
-<polyline fill="none" stroke="#2a78d6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" points="116.0,593.4 196.0,554.9 276.0,571.7 356.0,553.7 436.0,499.6 516.0,584.2 596.0,542.6 676.0,602.5 756.0,635.6"><title>Konto</title></polyline>
-<circle cx="756.0" cy="635.6" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>Konto 07.12: 4 962,81 $</title></circle>
+<polyline fill="none" stroke="#eb6834" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" points="116.0,589.0 196.0,605.0 276.0,515.4 356.0,480.0 436.0,432.7 516.0,434.2 596.0,431.7 676.0,517.3 756.0,566.2"><title>SPY</title></polyline>
+<circle cx="756.0" cy="566.2" r="7" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>SPY 07.12: 5 020,55 $</title></circle>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" points="116.0,589.0 196.0,551.3 276.0,567.8 356.0,550.1 436.0,497.3 516.0,580.0 596.0,539.4 676.0,597.9 756.0,636.3"><title>Konto</title></polyline>
+<circle cx="756.0" cy="636.3" r="7" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>Konto 07.12: 4 957,28 $</title></circle>
 <text x="116" y="698" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="start">24.11</text>
 <text x="436" y="698" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="middle">01.12</text>
 <text x="756" y="698" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="end">07.12</text>
@@ -44,35 +44,39 @@
 <text x="265" y="854" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">233,85</text>
 <text x="385" y="854" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">231,81</text>
 <text x="505" y="854" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">236,82</text>
-<text x="625" y="854" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">235,01</text>
-<text x="768" y="854" font-size="24" fill="#006300" font-weight="700" text-anchor="end">+5,78 $</text>
+<text x="625" y="854" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">234,53</text>
+<text x="768" y="854" font-size="24" fill="#006300" font-weight="700" text-anchor="end">+3,40 $</text>
 <line x1="32" y1="868" x2="768" y2="868" stroke="#e1e0d9" stroke-width="1"/>
 <text x="32" y="900" font-size="24" fill="#0b0b0b" font-weight="700" text-anchor="start">SCHW</text>
 <text x="265" y="900" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">91,46</text>
 <text x="385" y="900" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">90,83</text>
 <text x="505" y="900" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">92,57</text>
-<text x="625" y="900" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">91,38</text>
-<text x="768" y="900" font-size="24" fill="#d03b3b" font-weight="700" text-anchor="end">−1,00 $</text>
+<text x="625" y="900" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">91,42</text>
+<text x="768" y="900" font-size="24" fill="#d03b3b" font-weight="700" text-anchor="end">−0,52 $</text>
 <line x1="32" y1="914" x2="768" y2="914" stroke="#e1e0d9" stroke-width="1"/>
-<text x="32" y="946" font-size="24" fill="#0b0b0b" font-weight="700" text-anchor="start">ABT</text>
-<text x="265" y="946" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">106,79</text>
-<text x="385" y="946" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">105,75</text>
-<text x="505" y="946" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">108,69</text>
-<text x="625" y="946" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">105,85</text>
-<text x="768" y="946" font-size="24" fill="#d03b3b" font-weight="700" text-anchor="end">−10,34 $</text>
+<text x="32" y="946" font-size="24" fill="#0b0b0b" font-weight="700" text-anchor="start">CSCO</text>
+<text x="265" y="946" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">113,43</text>
+<text x="385" y="946" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">110,76</text>
+<text x="505" y="946" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">118,14</text>
+<text x="625" y="946" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">112,53</text>
+<text x="768" y="946" font-size="24" fill="#d03b3b" font-weight="700" text-anchor="end">−9,00 $</text>
 <line x1="32" y1="960" x2="768" y2="960" stroke="#e1e0d9" stroke-width="1"/>
-<text x="32" y="992" font-size="24" fill="#0b0b0b" font-weight="700" text-anchor="start">CSCO</text>
-<text x="265" y="992" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">113,43</text>
-<text x="385" y="992" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">110,76</text>
-<text x="505" y="992" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">118,14</text>
-<text x="625" y="992" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">112,33</text>
-<text x="768" y="992" font-size="24" fill="#d03b3b" font-weight="700" text-anchor="end">−10,95 $</text>
+<text x="32" y="992" font-size="24" fill="#0b0b0b" font-weight="700" text-anchor="start">F</text>
+<text x="265" y="992" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">12,08</text>
+<text x="385" y="992" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">11,98</text>
+<text x="505" y="992" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">12,22</text>
+<text x="625" y="992" font-size="24" fill="#0b0b0b" font-weight="400" text-anchor="end">12,07</text>
+<text x="768" y="992" font-size="24" fill="#d03b3b" font-weight="700" text-anchor="end">−1,40 $</text>
 <text x="32" y="1052" font-size="28" fill="#0b0b0b" font-weight="600" text-anchor="start">Zamknięte dziś</text>
 <text x="32" y="1096" font-size="24" fill="#0b0b0b" font-weight="700" text-anchor="start">EOG</text>
 <text x="152" y="1096" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">152,29 → 150,71</text>
 <text x="520" y="1096" font-size="24" fill="#52514e" font-weight="400" text-anchor="end">−1,04%</text>
 <text x="768" y="1096" font-size="24" fill="#d03b3b" font-weight="700" text-anchor="end">−12,64 $</text>
-<line x1="32" y1="1136" x2="768" y2="1136" stroke="#e1e0d9" stroke-width="1"/>
-<text x="32" y="1174" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="start">Fikcyjny budżet, bez prawdziwych pieniędzy.</text>
+<text x="32" y="1140" font-size="24" fill="#0b0b0b" font-weight="700" text-anchor="start">ABT</text>
+<text x="152" y="1140" font-size="24" fill="#52514e" font-weight="400" text-anchor="start">106,79 → 105,47</text>
+<text x="520" y="1140" font-size="24" fill="#52514e" font-weight="400" text-anchor="end">−1,24%</text>
+<text x="768" y="1140" font-size="24" fill="#d03b3b" font-weight="700" text-anchor="end">−14,52 $</text>
+<line x1="32" y1="1180" x2="768" y2="1180" stroke="#e1e0d9" stroke-width="1"/>
+<text x="32" y="1218" font-size="22" fill="#6b6a66" font-weight="400" text-anchor="start">Fikcyjny budżet, bez prawdziwych pieniędzy.</text>
 </svg>
-<!-- 2026-12-07 ef383f4c3c3f8d64 -->
+<!-- 2026-12-07 e7ccdd037e793e6d -->
