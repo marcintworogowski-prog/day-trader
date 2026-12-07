@@ -86,3 +86,9 @@
 15:25 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:30 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 15:35 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:40 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:45 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+15:50 WYJŚCIE DHR 5 szt. po 233.51 (koniec sesji), wynik -1.70 USD, -0.17R
+15:50 WYJŚCIE SCHW 13 szt. po 91.02 (koniec sesji), wynik -5.72 USD, -0.70R
+15:50 WYJŚCIE F 102 szt. po 11.97 (koniec sesji), wynik -11.22 USD, -1.10R
+15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
