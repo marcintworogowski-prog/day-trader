@@ -88,3 +88,4 @@
 15:50 WYJŚCIE CRWD 4 szt. po 256.36 (koniec sesji), wynik -22.64 USD, -0.59R
 15:50 WYJŚCIE ABBV 4 szt. po 289.97 (koniec sesji), wynik -3.72 USD, -0.40R
 15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+15:55 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
