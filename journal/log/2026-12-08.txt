@@ -26,3 +26,9 @@
 11:05 WYJŚCIE NOW 14 szt. po 84.45 (stop), wynik -24.36 USD, -1.12R
 11:05 WEJŚCIE ABBV 4 szt. po 290.90, stop 288.57, cel 294.24, ryzyko 9.32 USD
 11:05 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
+11:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:25 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
