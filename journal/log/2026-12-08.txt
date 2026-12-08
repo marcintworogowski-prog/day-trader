@@ -82,3 +82,9 @@
 15:30 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
 15:35 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
 15:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+15:45 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+15:50 WYJŚCIE PLTR 6 szt. po 184.86 (koniec sesji), wynik -12.06 USD, -0.33R
+15:50 WYJŚCIE IBM 4 szt. po 285.06 (koniec sesji), wynik 27.68 USD, 0.98R
+15:50 WYJŚCIE CRWD 4 szt. po 256.36 (koniec sesji), wynik -22.64 USD, -0.59R
+15:50 WYJŚCIE ABBV 4 szt. po 289.97 (koniec sesji), wynik -3.72 USD, -0.40R
+15:50 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
