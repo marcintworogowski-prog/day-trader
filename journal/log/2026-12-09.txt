@@ -35,3 +35,9 @@
 11:35 WYJŚCIE SOFI 90 szt. po 13.24 (stop), wynik -18.00 USD, -1.11R
 11:35 WEJŚCIE XOM 7 szt. po 164.28, stop 163.24, cel 166.33, ryzyko 7.28 USD
 11:35 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
+11:40 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:45 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:50 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+11:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+12:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
