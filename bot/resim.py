@@ -5,20 +5,21 @@
     python bot/resim.py --save 2026-12-09        # also journal/raport/resim-2026-12-09.md
 
 The bot looks at the price every 5 minutes, so it can sell well past its stop. This
-replays every closed trade of journal/trades.csv on Yahoo 1-minute bars with the stop
-and the target working as orders from the minute after the entry. It reads the journal
-and the logs and changes neither; strategy and limits are not touched.
+replays every closed trade of journal/trades.csv on Yahoo 5-minute bars (high/low) with
+the stop and the target working as orders. It reads the journal and the logs and changes
+neither; strategy and limits are not touched.
 
 Rules:
-- Entry price, size, stop and target: from the journal. Entry minute: from the log.
-- Stop: a bar's low at or under it sells at the stop, or at the bar's open if that is lower.
-- Target: a bar's high at or over it sells at the target, or at the bar's open if higher.
-- Both in one bar: the stop counts (the worse case), unless the bar opened past the target.
+- Entry price, size, stop and target: from the journal. Entry time: from the log.
+- From the bar that holds the entry: first the stop (low at or under it), then the target
+  (high at or over it). A bar that touches both counts as the stop.
+- The sale is at the stop or target price; a later bar that opens under the stop sells at its open.
+  (The entry bar may open before the entry, so its open is not a gap.)
 - Every sale costs 0.05% and is rounded down to the cent (paper_bot.sell_fill).
 - Neither touched: a trade the bot held to the end keeps its real exit; one the bot
   sold at the stop or target is sold 10 minutes before the close instead.
 
-Yahoo keeps 1-minute bars for about 30 days: an older trade cannot be replayed.
+Yahoo keeps 5-minute bars for about 60 days: an older trade cannot be replayed.
 """
 
 import argparse
@@ -34,8 +35,8 @@ import paper_bot  # noqa: E402
 entry, review = paper_bot.entry, paper_bot.review
 DONE = "Gotowe dla koordynatora"
 LOG_LINE = re.compile(r"^(\d{2}):(\d{2}) (WEJŚCIE|WYJŚCIE) (\S+) \S+ szt\. po (\d+(?:\.\d+)?)[ ,]")
-MINUTE = datetime.timedelta(minutes=1)
-OUTSIDE = 0.003        # an entry this far outside its minute's range means the data do not match
+BAR = 5                # minutes
+OUTSIDE = 0.003        # an entry this far outside its bar's range means the data do not match
 
 
 class ResimError(Exception):
@@ -64,24 +65,24 @@ def read_log(root, day):
         return {}
 
 
-def minute_bars(sym, day, offline=None):
-    """The session's 1-minute bars: [{t: New York time, o, h, l, c}]."""
+def day_bars(sym, day, offline=None):
+    """The session's 5-minute bars: [{t: New York time, o, h, l, c}]."""
     o, c = (datetime.datetime.combine(day, x) for x in entry.session(day))
     if offline:
         text = entry.read_text(os.path.join(offline, "%s-%s.json" % (sym, day)))
     else:
-        text = entry.yahoo_get("/v8/finance/chart/%s?period1=%d&period2=%d&interval=1m" % (
+        text = entry.yahoo_get("/v8/finance/chart/%s?period1=%d&period2=%d&interval=5m" % (
             entry.yahoo_symbol(sym), entry.ts_of(entry.eastern_to_utc(o)), entry.ts_of(entry.eastern_to_utc(c))))
     ch = entry.parse_chart(text, sym)
-    if ch["meta"].get("dataGranularity") not in (None, "1m"):
-        raise ResimError("%s %s: to nie są dane 1-min" % (sym, day))
+    if ch["meta"].get("dataGranularity") not in (None, "5m"):
+        raise ResimError("%s %s: to nie są dane 5-min" % (sym, day))
     out = []
     for b in ch["bars"]:
         t = entry.to_eastern(entry.utc_of(b["t"]))
         if o <= t < c:                       # Yahoo appends the newest price, also from another day
             out.append(dict({k: round(b[k], 4) for k in "ohlc"}, t=t))
     if not out:
-        raise ResimError("%s %s: brak danych 1-min" % (sym, day))
+        raise ResimError("%s %s: brak danych 5-min" % (sym, day))
     return sorted(out, key=lambda b: b["t"])
 
 
@@ -89,15 +90,16 @@ def minute_bars(sym, day, offline=None):
 
 def walk(bars, stop, target, start, end, easy=False):
     """The first order hit by a bar starting in [start, end): (kind, price, bar, both) or None.
-    `easy` gives a bar that touches both to the target."""
+    The bar at `start` holds the entry. `easy` gives a bar that touches both to the target."""
     for b in bars:
         if not start <= b["t"] < end:
             continue
         hit_stop, hit_target = b["l"] <= stop, b["h"] >= target
-        if hit_target and (b["o"] >= target or not hit_stop or (easy and b["o"] > stop)):
-            return "cel", max(target, b["o"]), b, hit_stop
-        if hit_stop:
-            return "stop", min(stop, b["o"]), b, hit_target
+        price = stop if b["t"] == start else min(stop, b["o"])
+        if hit_stop and not (easy and hit_target and price == stop):
+            return "stop", price, b, hit_target
+        if hit_target:
+            return "cel", target, b, hit_stop
     return None
 
 
@@ -120,7 +122,8 @@ def replay(row, bars, times, easy=False):
     flat = close - datetime.timedelta(minutes=paper_bot.FLAT_MINUTES)
     if was == "koniec":
         flat = min(close, times.get(("WYJŚCIE", row["ticker"], x), flat))
-    hit = walk(bars, float(s), float(t), entered + MINUTE, flat, easy)
+    first = entered.replace(minute=entered.minute // BAR * BAR)
+    hit = walk(bars, float(s), float(t), first, flat, easy)
     gap = both = False
     if hit:
         kind, price, bar, both = hit
@@ -135,11 +138,11 @@ def replay(row, bars, times, easy=False):
     usd0, r0 = review.result(e, s, x, n)
     usd1, r1 = review.result(e, s, fill, n)
     free = review.result(e, s, Decimal(repr(price)), n)[0] if hit and kind == "cel" else usd1
-    at = [b for b in bars if b["t"] == entered]
+    at = [b for b in bars if b["t"] == first]
     odd = bool(at) and not at[0]["l"] * (1 - OUTSIDE) <= float(e) <= at[0]["h"] * (1 + OUTSIDE)
     return {"id": row["id"], "day": day, "ticker": row["ticker"], "entered": entered, "when": when,
             "was": was, "now": kind, "exit0": x, "exit1": fill, "usd0": usd0, "usd1": usd1, "usd1_free": free, "r0": r0, "r1": r1,
-            "gap": gap, "both": both, "odd": odd, "past0": was == "stop" and x < s}
+            "gap": gap, "both": both, "odd": odd, "in_entry": bool(hit) and when == first, "past0": was == "stop" and x < s}
 
 
 def replay_all(root, offline=None, easy=False, cache=None):
@@ -155,7 +158,7 @@ def replay_all(root, offline=None, easy=False, cache=None):
                 raise ResimError("transakcja %s (%s): nie z jednej sesji" % (row["id"], row["ticker"]))
             key = (row["ticker"], day)
             if key not in cache:
-                cache[key] = minute_bars(row["ticker"], day, offline)
+                cache[key] = day_bars(row["ticker"], day, offline)
             out.append(replay(row, cache[key], read_log(root, day), easy))
         except (ResimError, entry.EntryError, OSError) as e:
             skipped.append(str(e))
@@ -212,13 +215,15 @@ def report(results, skipped, easy, budget, spy, title):
     first, last = min(x["day"] for x in results), max(x["day"] for x in results)
     diff = b["total"] - a["total"]
     L = ["# %s" % title, "",
-         "Przeliczenie %d transakcji (%s do %s) tak, jakby stop i cel były prawdziwymi zleceniami: dane 1-min z Yahoo, "
+         "Przeliczenie %d transakcji (%s do %s) tak, jakby stop i cel były prawdziwymi zleceniami: słupki 5-min z Yahoo (high/low), "
          "poślizg 0,05%%. Tylko papier, bez prowizji." % (n, first, last), "",
          "## Wynik", "",
          "| | obecny (dziennik) | przeliczony |", "| --- | --- | --- |",
          "| wynik $ | %s | **%s** |" % (money(a["total"]), money(b["total"])),
          "| wynik %% budżetu %s | %+.2f%% | **%+.2f%%** |" % (money(budget), pct(a["total"]), pct(b["total"])),
-         "| średnio na transakcję | %+.2fR | %+.2fR |" % (a["avg_r"], b["avg_r"])]
+          "| średnio na transakcję $ | %s | **%s** |" % (money(a["total"] / n), money(b["total"] / n)),
+         "| średnio na transakcję R | %+.2fR | **%+.2fR** |" % (a["avg_r"], b["avg_r"]),
+         "| łącznie R | %+.2fR | **%+.2fR** |" % (a["avg_r"] * n, b["avg_r"] * n)]
     for label, key in (("zyskowne", "wins"), ("stratne", "losses")):
         L.append("| %s | %d (%.0f%%) | %d (%.0f%%) |" % (label, a[key], 100.0 * a[key] / n, b[key], 100.0 * b[key] / n))
     L += ["| średni zysk | %s | %s |" % (avg(a["avg_win"]), avg(b["avg_win"])),
@@ -231,7 +236,13 @@ def report(results, skipped, easy, budget, spy, title):
     free = sum((x["usd1"] if x["now"] != "cel" else x["usd1_free"] for x in results), Decimal(0))
     L += ["", "Różnica: **%s** na całości." % money(diff), "",
           "Wniosek: %s" % verdict(a["total"], b["total"]), "",
-          "## Złamane stopy", "",
+          "## Ile strat wynikało ze spóźnionych stopów", ""]
+    late = [x for x in results if x["was"] == x["now"] == "stop"]
+    extra = sum((x["usd1"] - x["usd0"] for x in late), Decimal(0))
+    L += ["Bot zamknął na stopie %d transakcji. Dla %d z nich (stop także po przeliczeniu) zlecenie stop dałoby "
+          "wynik lepszy o **%s** (%+.2fR)%s." % (
+              a["kinds"]["stop"], len(late), money(extra), sum((x["r1"] - x["r0"] for x in late), Decimal(0)),
+              ", to %.0f%% obecnej straty" % float(extra / -a["total"] * 100) if a["total"] < 0 else ""), "",
           "| | obecny | przeliczony |", "| --- | --- | --- |",
           "| strata większa niż 1,1R (miara z dziennika) | %d | **%d** |" % (a["broken"], b["broken"]),
           "| najgorsza strata | %+.2fR | %+.2fR |" % (a["worst"], b["worst"]), ""]
@@ -239,7 +250,7 @@ def report(results, skipped, easy, budget, spy, title):
     slip = [x for x in results if broken(x["r1"]) and not x["gap"]]
     L += ["- Wyjścia bota na stopie po cenie niższej niż stop: %d z %d." % (
               sum(x["past0"] for x in results), a["kinds"]["stop"]),
-          "- Po przeliczeniu: cena przeskoczyła stop (otwarcie minuty pod stopem): %d." % gaps,
+          "- Po przeliczeniu: cena przeskoczyła stop (otwarcie słupka pod stopem): %d." % gaps,
           "- Po przeliczeniu ponad 1,1R przez sam poślizg 0,05%% (stop bardzo blisko wejścia): %d." % len(slip), "",
           "## Skąd różnica", "",
           "| grupa (obecnie → przeliczone) | transakcje | zmiana wyniku | spółki |", "| --- | --- | --- | --- |"]
@@ -272,14 +283,16 @@ def report(results, skipped, easy, budget, spy, title):
             x["id"], x["day"], x["ticker"], names[x["was"]], x["exit0"], money(x["usd0"]), x["r0"],
             names[x["now"]], x["exit1"], x["when"].strftime("%H:%M"), money(x["usd1"]), x["r1"]))
     L += ["", "## Założenia i ograniczenia", "",
-          "- Wejścia, wielkość, stop i cel bez zmian (z dziennika). Zlecenia działają od minuty po wejściu.",
-          "- Stop: po cenie stopu albo po otwarciu minuty, jeśli niższe. Cel: po cenie celu albo po otwarciu, jeśli wyższe. Każda sprzedaż minus 0,05%.",
-          "- Gdy jedna minuta dotyka stopu i celu, liczy się stop (gorszy wariant). Takich transakcji: %d. Wariant z celem: %s." % (
+          "- Wejścia, wielkość, stop i cel bez zmian (z dziennika). Zlecenia działają od słupka 5-min, w którym bot wszedł.",
+          "- Wyjścia już w słupku wejścia: %d. Ten słupek zawiera też chwilę przed wejściem, więc mogą być fałszywe." % (
+              sum(x["in_entry"] for x in results)),
+          "- Najpierw sprawdzany stop, potem cel. Wyjście po cenie stopu albo celu; gdy słupek otwiera się pod stopem, po cenie otwarcia. Każda sprzedaż minus 0,05%.",
+          "- Gdy jeden słupek dotyka stopu i celu, liczy się stop (gorszy wariant). Takich transakcji: %d. Wariant z celem: %s." % (
               sum(x["both"] for x in results), money(totals(easy, "1")["total"])),
           "- Gdyby cel był zleceniem z limitem bez poślizgu: %s." % money(free),
           "- Bez dotknięcia zleceń zostaje prawdziwe wyjście z dziennika.",
           "- Nie policzono, że szybsze wyjście zwolniłoby miejsce na inną transakcję.",
-          "- Wejścia niezgodne z danymi 1-min o ponad 0,3%%: %s." % (
+          "- Wejścia niezgodne z danymi 5-min o ponad 0,3%%: %s." % (
               ", ".join("%s (id %s)" % (x["ticker"], x["id"]) for x in results if x["odd"]) or "brak")]
     L += ["- Pominięto: %s." % s for s in skipped] or ["- Pominięte transakcje: brak."]
     L += ["- %d transakcji w kilkunastu dniach to mała próbka." % n, "", DONE]

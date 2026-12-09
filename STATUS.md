@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-09 23:00 (czas PL): resim na słupkach 5-min (zastępuje wersję 1-min)
+
+- Pętla `paper-bot` nadal wyłączona, raport tygodniowy włączony. Strategia i limity bez zmian.
+- `bot/resim.py`: słupki 5-min, od słupka wejścia, najpierw stop, potem cel. Raport `journal/raport/resim-2026-12-09.md` nadpisany.
+- 51 transakcji: obecnie -$183.97 (-3,61 $ i -0,26R na transakcję), przeliczone -$191.13 (-3,75 $ i -0,29R). SPY +0,83%.
+- Spóźnione stopy kosztowały $30.59 (17% straty), ale zlecenia zabrałyby 2 zyski (UPS, NKE): -$46.30.
+- Wniosek: strata wynika ze strategii. Dane 1-min dały prawie to samo (-$190.94).
+- Testy: 434 OK (25 w `test_resim.py`, lokalnie w `repo/`).
+- Niepewne: 5 transakcji zmieniło rodzaj wyjścia, czasem o 1-2 centy; suma jest przybliżona.
+
+Gotowe dla koordynatora
+
 ## 2026-12-09 22:45 (czas PL): pętla bota wyłączona, przeliczenie (resim)
 
 - Harmonogram pętli `paper-bot` wyłączony (`gh workflow disable`), raport tygodniowy działa dalej. Strategia i limity bez zmian.
