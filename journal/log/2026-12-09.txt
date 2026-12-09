@@ -60,3 +60,11 @@
 13:25 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 13:30 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 13:35 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+13:35 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+13:40 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+13:45 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+13:50 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+13:55 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+14:00 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+14:05 WYJŚCIE GILD 7 szt. po 170.79 (stop), wynik -14.35 USD, -1.07R
+14:05 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
