@@ -9,3 +9,9 @@
 09:50 WEJŚCIE BMY 19 szt. po 63.29, stop 62.35, cel 65.17, ryzyko 17.86 USD
 09:50 WEJŚCIE SOFI 90 szt. po 13.44, stop 13.26, cel 13.80, ryzyko 16.20 USD
 09:50 KROK otwarte: 4, świeże sygnały: 31, błędy danych: 0
+09:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+10:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
