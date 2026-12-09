@@ -2,6 +2,19 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-09 22:45 (czas PL): pętla bota wyłączona, przeliczenie (resim)
+
+- Harmonogram pętli `paper-bot` wyłączony (`gh workflow disable`), raport tygodniowy działa dalej. Strategia i limity bez zmian.
+- Nowe: `bot/resim.py` (dane 1-min, poślizg 0,05%) i raport `journal/raport/resim-2026-12-09.md`. Dodano też `STAN-day-trader.md`.
+- 51 transakcji: obecnie -$183.97 (-3,68%), przeliczone -$190.94 (-3,82%), SPY +0,83%.
+- Złamane stopy (strata ponad 1,1R): 16 → 2.
+- Wniosek: spóźnione stopy nie tłumaczą straty, strata wynika ze strategii.
+- Testy: 432 OK (23 nowe w `repo/tests/test_resim.py`; `repo/` skopiowane z `C:\day-trader`, nie trafia na GitHuba).
+- Niepewne: 5 transakcji zmieniło rodzaj wyjścia, często o 1-2 centy, więc sumę traktować jako przybliżoną.
+- Włączenie pętli z powrotem: `gh workflow enable paper-bot.yml`.
+
+Gotowe dla koordynatora
+
 ## 2026-12-04 18:28 ET: raport tygodnia (automat)
 
 - Plik `journal/raport/2026-12-04.md`, Issue "Raport tygodnia 2026-12-04".
