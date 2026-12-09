@@ -24,3 +24,9 @@
 10:45 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0
 10:50 WEJŚCIE CSCO 10 szt. po 118.93, stop 117.58, cel 120.52, ryzyko 13.50 USD
 10:50 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
+10:55 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:00 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:05 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:10 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:15 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
+11:20 KROK otwarte: 4, świeże sygnały: 0, błędy danych: 0 (limit otwartych pozycji)
