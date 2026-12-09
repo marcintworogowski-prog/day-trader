@@ -1,2 +1,11 @@
 07:56 czekam na otwarcie (sesja od 09:30 w Nowym Jorku)
 09:30 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:35 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:40 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0 (poza oknem wejść)
+09:45 KROK otwarte: 0, świeże sygnały: 0, błędy danych: 0
+09:50 WEJŚCIE LOW 5 szt. po 232.90, stop 231.32, cel 235.25, ryzyko 7.90 USD
+09:50 POMINIĘTO CVS: reward:risk 0.93 (target 85.28, entry 84.15, stop 82.94) is under your minimum 1, so trader-risk would block it. No order. Skip it, or make a new plan with trader-exit.
+09:50 WEJŚCIE GILD 7 szt. po 172.84, stop 170.93, cel 175.97, ryzyko 13.37 USD
+09:50 WEJŚCIE BMY 19 szt. po 63.29, stop 62.35, cel 65.17, ryzyko 17.86 USD
+09:50 WEJŚCIE SOFI 90 szt. po 13.44, stop 13.26, cel 13.80, ryzyko 16.20 USD
+09:50 KROK otwarte: 4, świeże sygnały: 31, błędy danych: 0
