@@ -20,3 +20,7 @@
 10:35 WYJŚCIE BMY 19 szt. po 62.09 (stop), wynik -22.80 USD, -1.28R
 10:35 POMINIĘTO, za mała pozycja lub brak gotówki (1): DE
 10:35 KROK otwarte: 3, świeże sygnały: 1, błędy danych: 0
+10:40 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0
+10:45 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0
+10:50 WEJŚCIE CSCO 10 szt. po 118.93, stop 117.58, cel 120.52, ryzyko 13.50 USD
+10:50 KROK otwarte: 4, świeże sygnały: 1, błędy danych: 0
