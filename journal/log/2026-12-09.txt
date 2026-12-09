@@ -68,3 +68,5 @@
 14:00 KROK otwarte: 3, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
 14:05 WYJŚCIE GILD 7 szt. po 170.79 (stop), wynik -14.35 USD, -1.07R
 14:05 KROK otwarte: 2, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
+14:10 WYJŚCIE LOW 5 szt. po 230.78 (stop), wynik -10.60 USD, -1.34R
+14:10 KROK otwarte: 1, świeże sygnały: 0, błędy danych: 0 (limit transakcji na dziś)
