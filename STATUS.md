@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-10 19:50 (czas PL): backtest momentum (SPY, QQQ): NO-GO
+
+- Nowe: `bot/backtest_momentum.py` i raport `journal/raport/backtest-momentum-2026-12-10.md`. Pętla, strategia ORB i limity bez zmian.
+- Yahoo: słupki 1h od 9:30 ET, ostatni to 15:30-16:00 ET w każdej pełnej sesji. Kupno na końcu słupka 14:30-15:30.
+- Reguła po kosztach: 785 transakcji, 25% zyskownych, -$1023.58 (-20,47%), Sharpe -5,28. SPY kup i trzymaj: +52,60%, Sharpe 0,99.
+- Strata w każdym roku: -$423.30, -$311.87, -$288.40. Bez poślizgu też strata: -$42.86. Wariant odwrotny (kupno): -$712.78.
+- Wniosek: reguła nie ma przewagi, nie wdrażać.
+- Testy: 460 OK (26 nowych w `repo/tests/test_backtest_momentum.py`, lokalnie).
+- Uwaga: Yahoo dał prawie 3 lata (729 sesji), więc oceniono 3 lata zamiast 2; werdykt dla samych lat 1 i 2 jest taki sam.
+
+Gotowe dla koordynatora
+
 ## 2026-12-09 23:00 (czas PL): resim na słupkach 5-min (zastępuje wersję 1-min)
 
 - Pętla `paper-bot` nadal wyłączona, raport tygodniowy włączony. Strategia i limity bez zmian.
