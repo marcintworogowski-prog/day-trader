@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-10 20:35 (czas PL): backtest in-play (S&P 500): NO-GO
+
+- Nowe: `bot/backtest_inplay.py` i raport `journal/raport/backtest-inplay-2026-12-10.md`. Pętla, universe i limity bez zmian.
+- 44 sesje (7.10-9.12), po kosztach: in-play 139 transakcji, -$506.42 (-10,13%, -0,89R na transakcję); ORB 257 transakcji, -$564.31 (-11,29%); SPY -6,97%.
+- In-play traci w obu połowach (-$300.29, -$206.13) i w każdym wariancie, także bez poślizgu (-$327.00).
+- 96 ze 139 transakcji to stop już w słupku wejścia. Wariant łagodny też traci (-$200.89). Wniosek: nie wdrażać.
+- Testy: 497 OK (37 nowych, lokalnie). `test_repo.py` dopuszcza teraz folder `repo/cache`.
+- Niepewne: Yahoo czasem daje wolumen 0 na otwarciu, więc pominięto 19% par spółka-dzień. Brak danych jednej spółki (VYLR).
+- Niepewne: symulacja ORB ma tylko 26 z 50 wejść wspólnych z dziennikiem (wynik zbliżony: -$139.80 wobec -$169.12).
+
+Gotowe dla koordynatora
+
 ## 2026-12-10 19:50 (czas PL): backtest momentum (SPY, QQQ): NO-GO
 
 - Nowe: `bot/backtest_momentum.py` i raport `journal/raport/backtest-momentum-2026-12-10.md`. Pętla, strategia ORB i limity bez zmian.
