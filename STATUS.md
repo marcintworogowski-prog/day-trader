@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-11 18:36 ET: raport tygodnia (automat)
+
+- Plik `journal/raport/2026-12-11.md`, Issue "Raport tygodnia 2026-12-11".
+- Tydzień: 17 transakcji, -$175.93 (-3.52%), SPY -3.13%. Od startu: 51 transakcji, -$183.97 (-3.68%).
+- Dni sesji bez problemów technicznych: 3 z 5.
+- Do decyzji: Pętla nie działała przed 9:30 w 2 z 5 dni sesji (2026-12-10: pierwszy krok brak, 2026-12-11: pierwszy krok brak).
+- Do decyzji: Transakcje ze złamanym stopem w tym tygodniu: 7.
+- Do decyzji: Tydzień -3.52% wobec SPY -3.13%.
+
+Gotowe dla koordynatora
+
 ## 2026-12-10 20:35 (czas PL): backtest in-play (S&P 500): NO-GO
 
 - Nowe: `bot/backtest_inplay.py` i raport `journal/raport/backtest-inplay-2026-12-10.md`. Pętla, universe i limity bez zmian.
