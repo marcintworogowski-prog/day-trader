@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-12 10:12 (czas PL): backtest noc (SPY, 1993-dziś): NO-GO
+
+- Nowe: `bot/backtest_overnight.py` i raport `journal/raport/backtest-overnight-2026-12-12.md`. Pętla, strategia i limity bez zmian.
+- Reguła: kupno SPY na zamknięciu, sprzedaż na otwarciu, cały rachunek (5000 $, procent składany), dywidenda w dniu odcięcia.
+- Koszt 0,02%: 1993-2005 +40,39%, 2006-2015 -33,32%, 2016-dziś -9,48%; cały okres -0,49% rocznie. SPY kup i trzymaj +10,49% rocznie.
+- Sharpe ostatnie 10 lat: noc 0,09, SPY 0,80. Bez kosztów noc +10,05% rocznie, przy 0,05% -14,44% rocznie.
+- Wniosek: przewaga nocy jest prawdziwa przed kosztami, ale koszt 0,04% co noc (ok. 9,6% rocznie) ją zjada. Nie wdrażać.
+- Testy: 523 OK (26 nowych w `repo/tests/test_backtest_overnight.py`, lokalnie).
+- Niepewne: 2,8% sesji ma podejrzane otwarcie (głównie przed 2000 r.); zostały w wyniku.
+
+Gotowe dla koordynatora
+
 ## 2026-12-11 18:36 ET: raport tygodnia (automat)
 
 - Plik `journal/raport/2026-12-11.md`, Issue "Raport tygodnia 2026-12-11".
