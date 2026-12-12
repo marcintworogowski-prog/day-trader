@@ -2,14 +2,15 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
-## 2026-12-12 (czas PL): backtest PEAD (dryf po wynikach), skrypt gotowy, NIE uruchomiony
+## 2026-12-12 (czas PL): backtest PEAD (dryf po wynikach, S&P 500 + 400, 2000-2026): NO-GO
 
-- Nowe: `bot/backtest_pead.py` (S&P 500 + 400, niespodzianka EPS >= 10%, wejście na zamknięciu R, wyjście R+10, maks. 4 x 1250 $), flagi `--save`, `--offline`, `--day`; cache wspólny z `gap-2026-12-12` (z ochroną nazw CON/PRN/...). Pętla, strategia i limity bez zmian.
-- Błąd HTTP 406: skrypt wysyłał `Accept: application/json` przy pobieraniu crumb. Do tego zapytanie API "visualization" (dawne yfinance) ma nowe kody typów i dane tylko do V 2025.
-- Poprawka: strona kalendarza wyników Yahoo (tę samą czyta yfinance 1.8), biblioteka standardowa, 100 wierszy na stronę, wszystkie strony. MMM 111 kwartałów (1999-2026), AAPL 96 (1999-2026), AAON z S&P 400: 100 (2000-2026). Tak samo jak yfinance.
-- Testy: 593 OK (32 w `repo/tests/test_backtest_pead.py`, lokalnie).
-- Niepewne: Yahoo podaje tylko pełną godzinę ogłoszenia; 12 AM liczone jako "po zamknięciu". Pełne pobieranie: ok. 900 spółek x 2 strony po ~1 MB, ok. 1-1,5 h. yfinance zainstalowany lokalnie, ale skrypt go nie używa.
-- Potrzebne: zgoda na pełne uruchomienie `python bot/backtest_pead.py --save`.
+- Nowe: `bot/backtest_pead.py`, raport `journal/raport/backtest-pead-2026-12-12.md`. Pętla, strategia i limity bez zmian. Dane: 902 z 902 spółek, 0 brakujących; historia wyników ze strony kalendarza Yahoo (naprawa HTTP 406).
+- 2184 transakcje, 55,9% zyskownych, +0,82% na transakcję, +$21,644.93 (+6,41% rocznie, obsunięcie -22,14%); SPY +7,91% rocznie (obsunięcie -55,20%).
+- Części okresu, wszystkie na plusie: +$9,388.47 / +$6,182.23 / +$6,074.22. Obrót maks. $26,777.74 w miesiącu (0 miesięcy ponad 108 000 $).
+- Werdykt NO-GO: Sharpe w ostatnich 10 latach 0,56, SPY 0,80. Średnie spółki ciągną w dół (10 lat: -$5.15, Sharpe 0,00).
+- Uwaga: duże spółki mają Sharpe 0,96 w ostatnich 10 latach (lepiej niż SPY 0,80), 61,4% zyskownych, obsunięcie -15,50%. To kandydat do testu na papierze. Ale to wybór po fakcie (grupa wybrana z wyników), z błędem przeżywalności, a wiersz liczony we wspólnym portfelu z średnimi. Przed testem na papierze warto osobny backtest tylko S&P 500.
+- Wrażliwość: koszty x2 nadal na plusie; trzymanie 5 sesji i próg 20% wyraźnie gorsze.
+- Testy: 593 OK (lokalnie).
 
 Gotowe dla koordynatora
 
