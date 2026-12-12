@@ -60,6 +60,16 @@ class InplayError(Exception):
 
 # ---------------------------------------------------------------- data
 
+RESERVED = {"CON", "PRN", "AUX", "NUL"} | {"%s%d" % (p, i) for p in ("COM", "LPT") for i in range(1, 10)}
+
+
+def file_name(name):
+    """A cache file name Windows accepts: a reserved device name before the first dot
+    (CON, PRN, AUX, NUL, COM1-9, LPT1-9, any case) gets a leading underscore: CON.csv -> _CON.csv."""
+    stem = name.split(".")[0].rstrip(" ").upper()
+    return "_" + name if stem in RESERVED else name
+
+
 class Store(object):
     """Yahoo and Wikipedia pages, kept in one folder. `online` False never asks the network."""
 
@@ -68,7 +78,7 @@ class Store(object):
         self.asked = 0
 
     def get(self, name, load):
-        path = os.path.join(self.folder, name + ".gz")
+        path = os.path.join(self.folder, file_name(name) + ".gz")
         if os.path.exists(path):
             with gzip.open(path, "rt", encoding="utf-8") as fh:
                 return fh.read()

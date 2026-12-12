@@ -2,6 +2,19 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-12 14:02 (czas PL): backtest luka w górę (S&P 1500, 2000-dziś): NO-GO
+
+- Nowe: `bot/backtest_gap.py`, raport `journal/raport/backtest-gap-2026-12-12.md`; w `bot/backtest_inplay.py` tylko nazwy plików pamięci podręcznej. Pętla, strategia i limity bez zmian.
+- 2671 transakcji, 43,4% zyskownych, -0,07% na transakcję, -$1,902.57. Okresy: 2000-2009 +$700.99, 2010-2018 +$1,208.91, 2019-dziś -$3,812.47.
+- Ostatnie 10 lat: Sharpe 0,10 wobec SPY 0,80. Duże spółki na plusie (+$2,430.70), małe na minusie (-$5,868.25). Wniosek: nie wdrażać.
+- Dane: 1488 z 1498 spółek (10 małych bez danych), 0 brakujących. Pobieranie: limit 20 s, 3 próby, `--offline`, `--day`.
+- Błąd CON: spółka CON (S&P 600) to zastrzeżona nazwa Windows, pliku `CON.csv.gz` nie da się zapisać. Teraz `_CON.csv.gz` (także PRN, AUX, NUL, COM1-9, LPT1-9).
+- Testy: 561 OK (38 w `repo/tests/test_backtest_gap.py`, lokalnie).
+- Niepewne: Sharpe, wynik roczny i obsunięcie liczone od rachunku, który przy stratach spada prawie do zera (pozycje stałe 1250 $). Stąd obsunięcie ponad 100% i dodatni Sharpe przy stracie. Werdykt bez zmian; do poprawki (Sharpe od stałego 5000 $), potem ponowne liczenie z `--offline`.
+- Błąd przeżywalności: listy indeksów są dzisiejsze, więc wynik jest raczej zawyżony.
+
+Gotowe dla koordynatora
+
 ## 2026-12-12 10:12 (czas PL): backtest noc (SPY, 1993-dziś): NO-GO
 
 - Nowe: `bot/backtest_overnight.py` i raport `journal/raport/backtest-overnight-2026-12-12.md`. Pętla, strategia i limity bez zmian.
