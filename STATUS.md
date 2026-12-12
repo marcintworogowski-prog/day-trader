@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-12 (czas PL): backtest PEAD (dryf po wynikach), skrypt gotowy, NIE uruchomiony
+
+- Nowe: `bot/backtest_pead.py` (S&P 500 + 400, niespodzianka EPS >= 10%, wejście na zamknięciu R, wyjście R+10, maks. 4 x 1250 $), flagi `--save`, `--offline`, `--day`; cache wspólny z `gap-2026-12-12` (z ochroną nazw CON/PRN/...). Pętla, strategia i limity bez zmian.
+- Błąd HTTP 406: skrypt wysyłał `Accept: application/json` przy pobieraniu crumb. Do tego zapytanie API "visualization" (dawne yfinance) ma nowe kody typów i dane tylko do V 2025.
+- Poprawka: strona kalendarza wyników Yahoo (tę samą czyta yfinance 1.8), biblioteka standardowa, 100 wierszy na stronę, wszystkie strony. MMM 111 kwartałów (1999-2026), AAPL 96 (1999-2026), AAON z S&P 400: 100 (2000-2026). Tak samo jak yfinance.
+- Testy: 593 OK (32 w `repo/tests/test_backtest_pead.py`, lokalnie).
+- Niepewne: Yahoo podaje tylko pełną godzinę ogłoszenia; 12 AM liczone jako "po zamknięciu". Pełne pobieranie: ok. 900 spółek x 2 strony po ~1 MB, ok. 1-1,5 h. yfinance zainstalowany lokalnie, ale skrypt go nie używa.
+- Potrzebne: zgoda na pełne uruchomienie `python bot/backtest_pead.py --save`.
+
+Gotowe dla koordynatora
+
 ## 2026-12-12 14:02 (czas PL): backtest luka w górę (S&P 1500, 2000-dziś): NO-GO
 
 - Nowe: `bot/backtest_gap.py`, raport `journal/raport/backtest-gap-2026-12-12.md`; w `bot/backtest_inplay.py` tylko nazwy plików pamięci podręcznej. Pętla, strategia i limity bez zmian.
