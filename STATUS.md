@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-18 14:59 (czas PL): PEAD tylko S&P 500, wejście na otwarciu R+1: NO-GO
+
+- `bot/backtest_pead.py`: nowe flagi `--universe all|sp500` i `--entry close|next_open` (domyślnie all i close). Bez flag raport identyczny z `backtest-pead-2026-12-12.md` (sprawdzone diffem, offline). Bot, strategia i limity bez zmian.
+- next_open: kupno po cenie otwarcia R+1, sprzedaż na zamknięciu R+10 jak dotąd. Miejsce zwolnione na zamknięciu wolne dopiero od następnej sesji.
+- Raporty (offline, z pamięci podręcznej): `journal/raport/backtest-pead-2026-12-18-sp500-next-open.md`, `...-sp500-close.md`, tabela `...-porownanie.md`.
+- sp500 + close: 1983 transakcje, +$17,101.67, Sharpe 10 lat 0,36. sp500 + next_open: 1983, +$16,131.29, Sharpe 10 lat 0,35. SPY 0,80.
+- Oba: 3 części na plusie, ale Sharpe 10 lat poniżej SPY, więc NO-GO według kryteriów ustalonych z góry. Sharpe 0,96 dużych spółek z 12.12 wynikał ze wspólnego portfela ze średnimi.
+- Testy: 595 z 596 OK (3 nowe testy PEAD, lokalnie). 1 błąd poza zmianą: `test_entry` HTTP 429 zależy od daty (2026-10-19 jest już ponad 60 dni wstecz). Do poprawki osobno.
+
+Gotowe dla koordynatora
+
 ## 2026-12-12 (czas PL): backtest PEAD (dryf po wynikach, S&P 500 + 400, 2000-2026): NO-GO
 
 - Nowe: `bot/backtest_pead.py`, raport `journal/raport/backtest-pead-2026-12-12.md`. Pętla, strategia i limity bez zmian. Dane: 902 z 902 spółek, 0 brakujących; historia wyników ze strony kalendarza Yahoo (naprawa HTTP 406).

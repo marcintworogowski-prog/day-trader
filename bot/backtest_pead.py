@@ -4,6 +4,9 @@
     python bot/backtest_pead.py                       # the report, to the screen
     python bot/backtest_pead.py --save                # also journal/raport/backtest-pead-<today>.md
     python bot/backtest_pead.py --offline --save      # only the cache folder, no network
+    python bot/backtest_pead.py --offline --save --universe sp500 --entry next_open
+                                  # S&P 500 only, buy at the next session's open; the file gets a suffix:
+                                  # backtest-pead-<date>-sp500-next-open.md (no flags: no suffix)
 
 The rule (long only):
 - Earnings history per stock from Yahoo's earnings calendar page, the page yfinance's get_earnings_dates
@@ -13,7 +16,10 @@ The rule (long only):
   mean turnover (close x volume) of the 50 sessions before R is over $5M.
 - R = the session of the announcement when it came before 9:30 ET, otherwise the next session
   (12 AM, an unknown time, counts as after the close).
-- Buy at the close of R, sell at the close of R+10, no stop.
+- Buy at the close of R, sell at the close of R+10, no stop. --entry next_open: buy at the open of R+1
+  (the price and turnover filters stay on R), sell at the close of R+10 as before; a place frees only after
+  the exit day's close, so a position sold at that close does not make room for a buy at that open.
+- --universe sp500: only the S&P 500 (large); default all = S&P 500 + 400.
 - At most 4 positions at once, $1250 each (whole shares); with more signals, the biggest surprise first.
 - $5000 budget, cost each way: large 0.05%, mid 0.10%.
 
@@ -57,6 +63,8 @@ MAX_MONTH = 108000.0
 YEAR = 252
 OPEN = datetime.time(9, 30)
 GROUPS = (("duże", "500", 0.0005), ("średnie", "400", 0.0010))
+UNIVERSES = {"all": ("500", "400"), "sp500": ("500",)}
+ENTRIES = ("close", "next_open")
 COST = {g: c for g, _, c in GROUPS}
 PARTS = ("część 1", "część 2", "część 3")
 TEN = "ostatnie 10 lat"
@@ -217,10 +225,15 @@ class Data(gap.Data):
         return decode(self.store.get("%s.earn.csv" % y, load))
 
 
-def universe(data):
-    """([(symbol, group)], notes): S&P 500 (large), then S&P 400 (mid); a symbol on both keeps the first."""
+def groups_of(which="all"):
+    return [g for g in GROUPS if g[1] in UNIVERSES[which]]
+
+
+def universe(data, which="all"):
+    """([(symbol, group)], notes): S&P 500 (large), then S&P 400 (mid); a symbol on both keeps the first.
+    which="sp500": the S&P 500 only."""
     out, seen, notes = [], {}, []
-    for group, index, _ in GROUPS:
+    for group, index, _ in groups_of(which):
         syms = inplay.parse_sp500(data.wiki(index))
         if len(syms) < 300:
             raise PeadError("S&P %s: z Wikipedii tylko %d symboli" % (index, len(syms)))
@@ -255,8 +268,9 @@ def surprise_of(est, act, sur):
     return (act - est) / abs(est) * 100
 
 
-def signals(sym, group, rows, splits, earns, calendar, low=min(SURPRISES)):
-    """(candidates, counts) of one stock; candidates have surprise >= low (the main rule uses SURPRISE)."""
+def signals(sym, group, rows, splits, earns, calendar, low=min(SURPRISES), mode="close"):
+    """(candidates, counts) of one stock; candidates have surprise >= low (the main rule uses SURPRISE).
+    mode "next_open": the entry is the open of the session after R (date, price and "after" from there)."""
     out = []
     counts = {"ogłoszenia z wynikiem": len(earns), "bez prognozy albo |prognoza| < 0,05 $": 0,
               "niespodzianka poniżej 5% (najniższy próg)": 0, "brak notowań w dniu R": 0, "cena lub obrót za niskie": 0}
@@ -284,8 +298,14 @@ def signals(sym, group, rows, splits, earns, calendar, low=min(SURPRISES)):
         if raw <= MIN_PRICE or (turn[i] - turn[i - LOOKBACK]) / LOOKBACK <= MIN_TURNOVER:
             counts["cena lub obrót za niskie"] += 1
             continue
-        out.append({"sym": sym, "group": group, "date": r_day, "announced": when, "surprise": s,
-                    "entry": rows[i][4], "raw": raw, "factor": f[i], "after": rows[i + 1:i + 1 + max(HOLDS)]})
+        c = {"sym": sym, "group": group, "date": r_day, "announced": when, "surprise": s,
+             "entry": rows[i][4], "raw": raw, "factor": f[i], "after": rows[i + 1:i + 1 + max(HOLDS)]}
+        if mode == "next_open" and i + 1 < len(rows):
+            # the entry day j = R+1 is after[0]: its close is the first mark, the exit after[hold-1] = R+hold
+            j = i + 1
+            c.update({"date": rows[j][0], "entry": rows[j][1], "raw": rows[j][1] * f[j], "factor": f[j],
+                      "after": rows[j:j + max(HOLDS)]})
+        out.append(c)
     return out, counts
 
 
@@ -311,9 +331,10 @@ def trade(c, hold=HOLD, cost_x=1.0):
             "bought": units * buy, "sold": units * sell, "steps": steps}
 
 
-def simulate(cands, hold=HOLD, cost_x=1.0, threshold=SURPRISE):
+def simulate(cands, hold=HOLD, cost_x=1.0, threshold=SURPRISE, mode="close"):
     """(trades, counts): surprise >= threshold, at most MAX_POSITIONS at once, the biggest surprise first,
-    one position a stock. A position frees its place on its exit day, before that day's close."""
+    one position a stock. A position frees its place on its exit day, before that day's close (mode "close"),
+    or only after it (mode "next_open": the buy at the open comes before the sell at the close)."""
     mine = [c for c in cands if c["surprise"] >= threshold]
     by_day = {}
     for c in mine:
@@ -322,7 +343,7 @@ def simulate(cands, hold=HOLD, cost_x=1.0, threshold=SURPRISE):
     counts = {"sygnały (niespodzianka ≥ %g%%)" % threshold: len(mine), "brak miejsca": 0, "spółka już w portfelu": 0,
               "dane kończą się przed wyjściem": 0, "1250 $ nie starcza na 1 akcję": 0}
     for d in sorted(by_day):
-        held = [t for t in held if t["exit"] > d]
+        held = [t for t in held if t["exit"] > d or (mode == "next_open" and t["exit"] == d)]
         for c in sorted(by_day[d], key=lambda x: (-x["surprise"], x["sym"])):
             if len(held) >= MAX_POSITIONS:
                 counts["brak miejsca"] += 1
@@ -443,7 +464,8 @@ def spy_row(s):
         usd(s["usd"]), pc(s["cagr"]), s["dd"], num(s["sharpe"]))
 
 
-def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_counts=None):
+def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_counts=None,
+           which="all", mode="close"):
     """first: the first announcement with a reported EPS (the start of the period)."""
     calendar = [r[0] for r in spy_rows if r[0] >= first]
     before = [r[0] for r in spy_rows if r[0] < first]
@@ -451,10 +473,14 @@ def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_cou
         calendar = [before[-1]] + calendar          # the session before, as the start of the curve
     if len(calendar) < 4:
         raise PeadError("SPY: za mało danych od %s" % first)
-    trades, counts = simulate(cands)
+    trades, counts = simulate(cands, mode=mode)
     parts = periods(calendar)
     whole = (WHOLE, calendar[0], calendar[-1])
-    groups = [g for g, _, _ in GROUPS]
+    groups = [g for g, _, _ in groups_of(which)]
+    lists = "z dzisiejszych list S&P 500 i S&P 400" if which == "all" else "z dzisiejszej listy S&P 500"
+    variant = "" if (which, mode) == ("all", "close") else " Wariant: %s, wejście %s." % (
+        "tylko S&P 500" if which == "sp500" else "S&P 500 + 400",
+        "na zamknięciu dnia reakcji R" if mode == "close" else "po cenie otwarcia sesji R+1")
     total = {p: stats(trades, calendar, a, b) for p, a, b in parts}
     spy = {p: spy_stats(spy_rows, spy_div, a, b) for p, a, b in parts}
     flows = turnover(trades, calendar[1], calendar[-1])
@@ -465,9 +491,10 @@ def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_cou
 
     L = ["# %s" % title, "",
          "Pytanie: czy po pozytywnej niespodziance w wynikach (EPS co najmniej %d%% ponad prognozę) kurs dalej "
-         "rośnie przez %d sesji (dryf po wynikach, PEAD)? Spółki z dzisiejszych list S&P 500 i S&P 400, historia "
+         "rośnie przez %d sesji (dryf po wynikach, PEAD)? Spółki %s, historia "
          "wyników i dzienne notowania z Yahoo. Okres danych: %s do %s (od pierwszego dostępnego ogłoszenia, %s). "
-         "Tylko papier, bot i limity bez zmian." % (SURPRISE, HOLD, first_day, calendar[-1], first), "",
+         "Tylko papier, bot i limity bez zmian.%s" % (SURPRISE, HOLD, lists, first_day, calendar[-1], first,
+                                                     variant), "",
          "## Werdykt: %s" % ("GO" if ok else "NO-GO"), ""]
     if ok:
         L.append("Co najmniej %d transakcji, wynik po kosztach dodatni w każdej z trzech części okresu, Sharpe "
@@ -480,7 +507,8 @@ def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_cou
           "miesiącu nie większy niż %s." % (MIN_TRADES, usd(MAX_MONTH)),
           "", "**Uwaga: błąd przeżywalności.** Listy spółek są dzisiejsze. Spółki, które w tym okresie zbankrutowały, "
           "zostały przejęte albo wypadły z indeksów, nie są w teście, a te, które dziś są w indeksach, w przeszłości "
-          "zwykle rosły. To zawyża wynik, najbardziej we wczesnych latach i w grupie średnich spółek."]
+          "zwykle rosły. To zawyża wynik, najbardziej we wczesnych latach%s." % (
+              " i w grupie średnich spółek" if which == "all" else "")]
 
     L += ["", "## Wyniki (po kosztach)", ""]
     for p, a, b in [whole] + parts:
@@ -518,7 +546,7 @@ def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_cou
     L += ["", "## Wrażliwość (tylko informacyjnie, nie wpływa na werdykt)", "",
           "Każda komórka: transakcje / wynik $ / rocznie / Sharpe.", ""]
     variants = [("główny wariant", trades)] + [
-        (lab, simulate(cands, h, x, s)[0]) for lab, h, x, s in (
+        (lab, simulate(cands, h, x, s, mode)[0]) for lab, h, x, s in (
             ("koszty x0", HOLD, 0.0, SURPRISE), ("koszty x2", HOLD, 2.0, SURPRISE),
             ("trzymanie 5", 5, 1.0, SURPRISE), ("trzymanie 20", 20, 1.0, SURPRISE),
             ("trzymanie 40", 40, 1.0, SURPRISE),
@@ -538,13 +566,23 @@ def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_cou
           "%% z Yahoo (gdy jej brak: (faktyczny - prognoza) / |prognoza|)." % LIMIT,
           "- Dzień reakcji R: sesja ogłoszenia, gdy było przed 9:30 ET, inaczej następna sesja. Yahoo podaje tylko "
           "pełną godzinę (\"9 AM\" może znaczyć 9:45); wtedy wejście i tak jest na zamknięciu, już po wiadomości. "
-          "Ogłoszenie o północy (12 AM, godzina nieznana) liczone jako po zamknięciu, żeby nie kupować przed wiadomością.",
+          "Ogłoszenie o północy (12 AM, godzina nieznana) liczone jako po zamknięciu, żeby nie kupować przed wiadomością."
+          if mode == "close" else
+          "- Dzień reakcji R: sesja ogłoszenia, gdy było przed 9:30 ET, inaczej następna sesja. Yahoo podaje tylko "
+          "pełną godzinę (\"9 AM\" może znaczyć 9:45). Ogłoszenie o północy (12 AM, godzina nieznana) liczone jako "
+          "po zamknięciu. Wejście po cenie otwarcia sesji R+1 (dzień po dniu reakcji), bez kosztu aukcji zamknięcia.",
           "- Filtr ceny (> 5 $) i wielkość pozycji na cenie z dnia R (Yahoo podaje ceny po splitach; cofnięto je o "
           "splity). Średni obrót z 50 sesji przed R (bez R). Wejście na zamknięciu R to założenie, że zlecenie "
-          "trafia na aukcję zamknięcia.",
-          "- Wyjście na zamknięciu R+%d (sesje spółki), bez stopu. Koszt na stronę: duże 0,05%%, średnie 0,10%% "
+          "trafia na aukcję zamknięcia."
+          if mode == "close" else
+          "- Filtr ceny (> 5 $) na cenie zamknięcia z dnia R, wielkość pozycji na cenie otwarcia R+1 (Yahoo podaje "
+          "ceny po splitach; cofnięto je o splity). Średni obrót z 50 sesji przed R (bez R). Wejście na otwarciu R+1 "
+          "to założenie, że zlecenie trafia na aukcję otwarcia. Pozycja sprzedana na zamknięciu zwalnia miejsce "
+          "dopiero od następnej sesji.",
+          "- Wyjście na zamknięciu R+%d (sesje spółki), bez stopu. Koszt na stronę: %s "
           "(spread i poślizg), bez prowizji i podatków, gotówka bez odsetek. Całe akcje, najwyżej %s na pozycję, "
-          "najwyżej %d naraz, jedna pozycja na spółkę." % (HOLD, usd(POSITION), MAX_POSITIONS),
+          "najwyżej %d naraz, jedna pozycja na spółkę." % (
+              HOLD, "duże 0,05%, średnie 0,10%" if which == "all" else "0,05%", usd(POSITION), MAX_POSITIONS),
           "- Ceny Yahoo bez korekty o dywidendy; dywidendy w trakcie transakcji nie są doliczane. "
           "SPY kup i trzymaj z dywidendami (reinwestowanymi).",
           "- Sharpe: dzienne zwroty, razy pierwiastek z 252, stopa wolna od ryzyka 0. Trzy części okresu mają tyle samo sesji.",
@@ -552,11 +590,11 @@ def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_cou
     return "\n".join(L) + "\n"
 
 
-def data_section(uni, used, no_hist, no_daily, missing):
+def data_section(uni, used, no_hist, no_daily, missing, which="all"):
     """The "Dane" lines. missing: {symbol: why} (earnings or daily bars not fetched)."""
     L = ["| grupa | na liście | użyte | bez historii wyników | za mało notowań | brakuje (nie pobrano) |",
          "| --- | --- | --- | --- | --- | --- |"]
-    for g, _, _ in GROUPS:
+    for g, _, _ in groups_of(which):
         mine = [s for s, x in uni if x == g]
         L.append("| %s | %d | %d | %d | %d | %d |" % (
             g, len(mine), sum(s in used for s in mine), sum(s in no_hist for s in mine),
@@ -573,9 +611,9 @@ def data_section(uni, used, no_hist, no_daily, missing):
 ERRORS = (PeadError, gap.GapError, entry.EntryError, inplay.InplayError, OSError, ValueError)
 
 
-def build(data, say=None, label=None):
+def build(data, say=None, label=None, which="all", mode="close"):
     say = say or (lambda text: None)
-    uni, notes = universe(data)
+    uni, notes = universe(data, which)
     spy_rows, _, spy_div = data.daily("SPY")
     calendar = [r[0] for r in spy_rows]
     if not calendar:
@@ -606,7 +644,7 @@ def build(data, say=None, label=None):
             continue
         used.add(sym)
         first = min(first or earns[0][0].date(), earns[0][0].date())
-        got, c = signals(sym, group, rows, splits, earns, calendar)
+        got, c = signals(sym, group, rows, splits, earns, calendar, mode=mode)
         cands += got
         for k, v in c.items():
             sig[k] = sig.get(k, 0) + v
@@ -616,9 +654,19 @@ def build(data, say=None, label=None):
     notes = notes + ["Dane: Yahoo (kalendarz wyników: data i godzina, prognoza i faktyczny EPS, niespodzianka %; "
                      "dzienne notowania i splity; dywidendy SPY), listy z Wikipedii z dnia pobrania; "
                      "pamięć podręczna wspólna z backtest_gap.py"]
-    return report(cands, spy_rows, spy_div, first, notes,
-                  "Backtest dryf po wynikach (PEAD, S&P 500 + 400) %s" % (label or data.now.date()),
-                  data_section(uni, used, no_hist, no_daily, missing), sig)
+    title = "Backtest dryf po wynikach (PEAD, %s) %s" % (
+        "S&P 500 + 400" if which == "all" else "S&P 500", label or data.now.date())
+    if mode != "close":
+        title += " (wejście: otwarcie R+1)"
+    return report(cands, spy_rows, spy_div, first, notes, title,
+                  data_section(uni, used, no_hist, no_daily, missing, which), sig, which, mode)
+
+
+def suffix(which="all", mode="close"):
+    """"" without flags (the old file name), otherwise e.g. "-sp500-next-open"."""
+    if (which, mode) == ("all", "close"):
+        return ""
+    return "-%s-%s" % (which, mode.replace("_", "-"))
 
 
 def main(argv=None, yahoo=None):
@@ -635,6 +683,10 @@ def main(argv=None, yahoo=None):
                     help="only the files in the cache folder, never the network (missing stocks are skipped)")
     ap.add_argument("--day", metavar="YYYY-MM-DD",
                     help="cache folder gap-<day>; default: the newest gap-* folder (today when there is none)")
+    ap.add_argument("--universe", choices=sorted(UNIVERSES), default="all",
+                    help="all = S&P 500 + 400 (default), sp500 = S&P 500 only")
+    ap.add_argument("--entry", choices=ENTRIES, default="close",
+                    help="close = buy at the close of R (default), next_open = at the open of R+1")
     a = ap.parse_args(argv)
     try:
         if a.save:
@@ -653,11 +705,11 @@ def main(argv=None, yahoo=None):
         say = lambda text: print(text, file=sys.stderr, flush=True)  # noqa: E731
         say("dane: %s%s" % (folder, " (bez internetu)" if a.offline else ""))
         store = inplay.Store(folder, not a.offline, say)
-        text = build(Data(store, now, yahoo), say, a.save or now.date().isoformat())
+        text = build(Data(store, now, yahoo), say, a.save or now.date().isoformat(), a.universe, a.entry)
         if a.save:
             out = os.path.join(a.root, "journal", "raport")
             os.makedirs(out, exist_ok=True)
-            with open(os.path.join(out, "backtest-pead-%s.md" % a.save), "w", encoding="utf-8", newline="\n") as fh:
+            with open(os.path.join(out, "backtest-pead-%s%s.md" % (a.save, suffix(a.universe, a.entry))), "w", encoding="utf-8", newline="\n") as fh:
                 fh.write(text)
         print(text)
         return 0
