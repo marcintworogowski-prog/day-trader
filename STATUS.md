@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-18 15:22 (czas PL): backtest powrót do średniej RSI(2) (S&P 500, 2000-2026): NO-GO
+
+- Nowe: `bot/backtest_reversion.py` (`--save`, `--offline`, `--day`; dane i statystyki z `backtest_pead.py` / `backtest_gap.py`), raport `journal/raport/backtest-reversion-2026-12-18.md` (offline z `repo/cache/gap-2026-12-12`). Bot i limity bez zmian.
+- Reguła ustalona z góry: zamknięcie > średnia 200 dni i RSI(2) < 10, wejście na otwarciu t+1, wyjście gdy zamknięcie > średnia 5 dni, najpóźniej po 5 sesjach; 4 x 1250 $, koszt 0,05%.
+- 7318 transakcji, 63,7% zyskownych, +0,18% na transakcję, +5,60% rocznie, obsunięcie -23,31%. Części: +$6,451.50 / +$4,679.88 / +$4,678.88. Obrót maks. $78,205.67.
+- NO-GO: Sharpe ostatnich 10 lat 0,54 wobec SPY 0,80 (pozostałe 3 warunki spełnione). Wynik zawyżony przez błąd przeżywalności.
+- Wrażliwość: koszty x2 zjadają większość zysku (10 lat Sharpe 0,20); nawet bez kosztów 0,89.
+- Testy: 618 z 619 OK (22 nowe w `repo/tests/test_backtest_reversion.py`: RSI(2), średnie, wyjście, lokalnie). Nadal 1 błąd poza zmianą: `test_entry` HTTP 429 zależy od daty.
+
+Gotowe dla koordynatora
+
 ## 2026-12-18 15:11 (czas PL): PEAD S&P 500, otwarcie R+1, z potwierdzeniem (`--confirm`): NO-GO
 
 - `bot/backtest_pead.py`: nowa flaga `--confirm` (domyślnie wyłączona): sygnał tylko gdy w dniu R zamknięcie co najmniej +2% wobec poprzedniej sesji i obrót co najmniej 1,5x średniej z 50 sesji przed R. Bez flagi oba wcześniejsze raporty wychodzą identyczne (diff, offline). Bot i limity bez zmian.
