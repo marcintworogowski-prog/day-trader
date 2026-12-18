@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-18 15:50 (czas PL): backtest RSI(2) na rynku EU (DAX 40 + AEX 25, EUR): NO-GO
+
+- `bot/backtest_reversion.py`: nowa flaga `--market us|eu` (domyślnie us; raport US bez flagi i z `--market us` identyczny bajt w bajt). Bot i limity bez zmian.
+- EU: listy DAX 40 i AEX 25 z Wikipedii (Airbus AIR.PA -> AIR.DE), Yahoo .DE/.AS, osobny cache `repo/cache/eu-2026-12-18` (CON.DE zapisany jako `_CON.DE`). Pobieranie ok. 3 min, 65 z 65 spółek, Stooq nieużyty (blokuje skrypty sprawdzaniem przeglądarki).
+- Raport `journal/raport/backtest-reversion-eu-2026-12-18.md`: 4302 transakcje, -0,86% rocznie, obsunięcie -53,83%; części: -1503,82 / +1266,42 / -777,20 EUR.
+- NO-GO: części 1 i 3 na minusie, Sharpe 10 lat -0,07 (DAX 0,52, próg 1,0), 10 lat rocznie -0,98%, po stresie -3,98%. Obrót maks. 62 628 EUR (warunek spełniony).
+- Wrażliwość: tylko bez kosztów wynik dodatni (10 lat Sharpe 0,60), nadal poniżej DAX i 1,0. Koszt 0,10% na stronę zjada przewagę.
+- Testy: 634 z 635 OK (16 nowych: mapowanie symboli, nazwy Windows, flaga, werdykt EU, Stooq, cały raport EU). Nadal 1 błąd poza zmianą: `test_entry` HTTP 429 zależy od daty.
+- Niepewne: wynik bez kursu walut i podatku od zysków; błąd przeżywalności (dzisiejsze listy).
+
+Gotowe dla koordynatora
+
 ## 2026-12-18 15:22 (czas PL): backtest powrót do średniej RSI(2) (S&P 500, 2000-2026): NO-GO
 
 - Nowe: `bot/backtest_reversion.py` (`--save`, `--offline`, `--day`; dane i statystyki z `backtest_pead.py` / `backtest_gap.py`), raport `journal/raport/backtest-reversion-2026-12-18.md` (offline z `repo/cache/gap-2026-12-12`). Bot i limity bez zmian.
