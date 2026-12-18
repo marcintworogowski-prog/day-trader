@@ -20,6 +20,8 @@ The rule (long only):
   (the price and turnover filters stay on R), sell at the close of R+10 as before; a place frees only after
   the exit day's close, so a position sold at that close does not make room for a buy at that open.
 - --universe sp500: only the S&P 500 (large); default all = S&P 500 + 400.
+- --confirm: a signal counts only when on R the close is at least 2% over the previous session's close and
+  the turnover (close x volume) of R is at least 1.5 times the mean of the 50 sessions before R. Off by default.
 - At most 4 positions at once, $1250 each (whole shares); with more signals, the biggest surprise first.
 - $5000 budget, cost each way: large 0.05%, mid 0.10%.
 
@@ -65,6 +67,9 @@ OPEN = datetime.time(9, 30)
 GROUPS = (("duże", "500", 0.0005), ("średnie", "400", 0.0010))
 UNIVERSES = {"all": ("500", "400"), "sp500": ("500",)}
 ENTRIES = ("close", "next_open")
+CONFIRM_UP, CONFIRM_TURNOVER = 0.02, 1.5        # --confirm: close of R >= +2%, turnover of R >= 1.5x the mean
+NO_CONFIRM = "brak potwierdzenia w dniu R (+2% i obrót 1,5x)"
+TICKERS = ("TSLA", "NVDA", "AAPL", "MSFT", "AMZN", "META", "GOOGL")   # information only
 COST = {g: c for g, _, c in GROUPS}
 PARTS = ("część 1", "część 2", "część 3")
 TEN = "ostatnie 10 lat"
@@ -268,12 +273,16 @@ def surprise_of(est, act, sur):
     return (act - est) / abs(est) * 100
 
 
-def signals(sym, group, rows, splits, earns, calendar, low=min(SURPRISES), mode="close"):
+def signals(sym, group, rows, splits, earns, calendar, low=min(SURPRISES), mode="close", confirm=False):
     """(candidates, counts) of one stock; candidates have surprise >= low (the main rule uses SURPRISE).
-    mode "next_open": the entry is the open of the session after R (date, price and "after" from there)."""
+    mode "next_open": the entry is the open of the session after R (date, price and "after" from there).
+    confirm: also the close of R >= CONFIRM_UP over the session before and R's turnover >= CONFIRM_TURNOVER
+    times the mean of the LOOKBACK sessions before R."""
     out = []
     counts = {"ogłoszenia z wynikiem": len(earns), "bez prognozy albo |prognoza| < 0,05 $": 0,
               "niespodzianka poniżej 5% (najniższy próg)": 0, "brak notowań w dniu R": 0, "cena lub obrót za niskie": 0}
+    if confirm:
+        counts[NO_CONFIRM] = 0
     if not rows:
         return out, counts
     f = gap.factors(rows, splits)
@@ -295,8 +304,13 @@ def signals(sym, group, rows, splits, earns, calendar, low=min(SURPRISES), mode=
             counts["brak notowań w dniu R"] += 1
             continue
         raw = rows[i][4] * f[i]
-        if raw <= MIN_PRICE or (turn[i] - turn[i - LOOKBACK]) / LOOKBACK <= MIN_TURNOVER:
+        mean_turn = (turn[i] - turn[i - LOOKBACK]) / LOOKBACK
+        if raw <= MIN_PRICE or mean_turn <= MIN_TURNOVER:
             counts["cena lub obrót za niskie"] += 1
+            continue
+        if confirm and (rows[i][4] < rows[i - 1][4] * (1 + CONFIRM_UP)
+                        or rows[i][4] * rows[i][5] < CONFIRM_TURNOVER * mean_turn):
+            counts[NO_CONFIRM] += 1
             continue
         c = {"sym": sym, "group": group, "date": r_day, "announced": when, "surprise": s,
              "entry": rows[i][4], "raw": raw, "factor": f[i], "after": rows[i + 1:i + 1 + max(HOLDS)]}
@@ -465,7 +479,7 @@ def spy_row(s):
 
 
 def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_counts=None,
-           which="all", mode="close"):
+           which="all", mode="close", confirm=False):
     """first: the first announcement with a reported EPS (the start of the period)."""
     calendar = [r[0] for r in spy_rows if r[0] >= first]
     before = [r[0] for r in spy_rows if r[0] < first]
@@ -478,9 +492,12 @@ def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_cou
     whole = (WHOLE, calendar[0], calendar[-1])
     groups = [g for g, _, _ in groups_of(which)]
     lists = "z dzisiejszych list S&P 500 i S&P 400" if which == "all" else "z dzisiejszej listy S&P 500"
-    variant = "" if (which, mode) == ("all", "close") else " Wariant: %s, wejście %s." % (
+    variant = "" if (which, mode, confirm) == ("all", "close", False) else " Wariant: %s, wejście %s%s." % (
         "tylko S&P 500" if which == "sp500" else "S&P 500 + 400",
-        "na zamknięciu dnia reakcji R" if mode == "close" else "po cenie otwarcia sesji R+1")
+        "na zamknięciu dnia reakcji R" if mode == "close" else "po cenie otwarcia sesji R+1",
+        "" if not confirm else ", z potwierdzeniem w dniu R (zamknięcie co najmniej +%d%% wobec poprzedniej "
+        "sesji i obrót co najmniej %sx średniej z %d sesji przed R); osobny portfel" % (
+            CONFIRM_UP * 100, ("%g" % CONFIRM_TURNOVER).replace(".", ","), LOOKBACK))
     total = {p: stats(trades, calendar, a, b) for p, a, b in parts}
     spy = {p: spy_stats(spy_rows, spy_div, a, b) for p, a, b in parts}
     flows = turnover(trades, calendar[1], calendar[-1])
@@ -542,6 +559,15 @@ def report(cands, spy_rows, spy_div, first, notes, title, data_lines=(), sig_cou
     L += ["| %s | %d |" % (k, v) for k, v in counts.items()]
     L += ["| transakcje | %d |" % len(trades)]
     L += ["| - w tym grupa %s | %d |" % (g, sum(t["group"] == g for t in trades)) for g in groups]
+
+    if confirm:
+        L += ["", "## Wybrane spółki (tylko informacyjnie, nie wpływa na werdykt)", "",
+              "| spółka | transakcje | średnio % |", "| --- | --- | --- |"]
+        for sym in TICKERS:
+            mine = [t for t in trades if t["sym"] == sym]
+            L.append("| %s | %d | %s |" % (sym, len(mine), pc(statistics.mean(t["pct"] for t in mine))
+                                          if mine else "brak"))
+        L += ["", "Transakcje głównego wariantu (cały okres), średni wynik % po kosztach."]
 
     L += ["", "## Wrażliwość (tylko informacyjnie, nie wpływa na werdykt)", "",
           "Każda komórka: transakcje / wynik $ / rocznie / Sharpe.", ""]
@@ -611,7 +637,7 @@ def data_section(uni, used, no_hist, no_daily, missing, which="all"):
 ERRORS = (PeadError, gap.GapError, entry.EntryError, inplay.InplayError, OSError, ValueError)
 
 
-def build(data, say=None, label=None, which="all", mode="close"):
+def build(data, say=None, label=None, which="all", mode="close", confirm=False):
     say = say or (lambda text: None)
     uni, notes = universe(data, which)
     spy_rows, _, spy_div = data.daily("SPY")
@@ -644,7 +670,7 @@ def build(data, say=None, label=None, which="all", mode="close"):
             continue
         used.add(sym)
         first = min(first or earns[0][0].date(), earns[0][0].date())
-        got, c = signals(sym, group, rows, splits, earns, calendar, mode=mode)
+        got, c = signals(sym, group, rows, splits, earns, calendar, mode=mode, confirm=confirm)
         cands += got
         for k, v in c.items():
             sig[k] = sig.get(k, 0) + v
@@ -658,15 +684,17 @@ def build(data, say=None, label=None, which="all", mode="close"):
         "S&P 500 + 400" if which == "all" else "S&P 500", label or data.now.date())
     if mode != "close":
         title += " (wejście: otwarcie R+1)"
+    if confirm:
+        title += " (z potwierdzeniem)"
     return report(cands, spy_rows, spy_div, first, notes, title,
-                  data_section(uni, used, no_hist, no_daily, missing, which), sig, which, mode)
+                  data_section(uni, used, no_hist, no_daily, missing, which), sig, which, mode, confirm)
 
 
-def suffix(which="all", mode="close"):
-    """"" without flags (the old file name), otherwise e.g. "-sp500-next-open"."""
-    if (which, mode) == ("all", "close"):
+def suffix(which="all", mode="close", confirm=False):
+    """"" without flags (the old file name), otherwise e.g. "-sp500-next-open" or "-sp500-next-open-confirm"."""
+    if (which, mode, confirm) == ("all", "close", False):
         return ""
-    return "-%s-%s" % (which, mode.replace("_", "-"))
+    return "-%s-%s%s" % (which, mode.replace("_", "-"), "-confirm" if confirm else "")
 
 
 def main(argv=None, yahoo=None):
@@ -687,6 +715,9 @@ def main(argv=None, yahoo=None):
                     help="all = S&P 500 + 400 (default), sp500 = S&P 500 only")
     ap.add_argument("--entry", choices=ENTRIES, default="close",
                     help="close = buy at the close of R (default), next_open = at the open of R+1")
+    ap.add_argument("--confirm", action="store_true",
+                    help="only signals with R's close >= +2%% over the day before and R's turnover >= 1.5x the "
+                         "mean of the 50 sessions before R (default: off)")
     a = ap.parse_args(argv)
     try:
         if a.save:
@@ -705,11 +736,11 @@ def main(argv=None, yahoo=None):
         say = lambda text: print(text, file=sys.stderr, flush=True)  # noqa: E731
         say("dane: %s%s" % (folder, " (bez internetu)" if a.offline else ""))
         store = inplay.Store(folder, not a.offline, say)
-        text = build(Data(store, now, yahoo), say, a.save or now.date().isoformat(), a.universe, a.entry)
+        text = build(Data(store, now, yahoo), say, a.save or now.date().isoformat(), a.universe, a.entry, a.confirm)
         if a.save:
             out = os.path.join(a.root, "journal", "raport")
             os.makedirs(out, exist_ok=True)
-            with open(os.path.join(out, "backtest-pead-%s%s.md" % (a.save, suffix(a.universe, a.entry))), "w", encoding="utf-8", newline="\n") as fh:
+            with open(os.path.join(out, "backtest-pead-%s%s.md" % (a.save, suffix(a.universe, a.entry, a.confirm))), "w", encoding="utf-8", newline="\n") as fh:
                 fh.write(text)
         print(text)
         return 0

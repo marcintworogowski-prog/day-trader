@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-18 15:11 (czas PL): PEAD S&P 500, otwarcie R+1, z potwierdzeniem (`--confirm`): NO-GO
+
+- `bot/backtest_pead.py`: nowa flaga `--confirm` (domyślnie wyłączona): sygnał tylko gdy w dniu R zamknięcie co najmniej +2% wobec poprzedniej sesji i obrót co najmniej 1,5x średniej z 50 sesji przed R. Bez flagi oba wcześniejsze raporty wychodzą identyczne (diff, offline). Bot i limity bez zmian.
+- Raport (offline, osobny portfel): `journal/raport/backtest-pead-2026-12-18-sp500-next-open-confirm.md`, z tabelą 7 spółek (tylko informacyjnie). Porównanie: `...-porownanie-confirm.md`.
+- Bez potwierdzenia: 1983 transakcje, +0,67% na transakcję, +5,50% rocznie, Sharpe 10 lat 0,35. Z potwierdzeniem: 1562, +0,77%, +5,13%, Sharpe 10 lat 0,52, obsunięcie -17,86%.
+- Z potwierdzeniem: 3 części na plusie, ponad 300 transakcji, obrót maks. $21,678.73, ale Sharpe 10 lat 0,52 jest poniżej SPY 0,80, więc NO-GO.
+- 7 spółek (TSLA, NVDA, AAPL, MSFT, AMZN, META, GOOGL): razem 11 transakcji, za mało na wnioski.
+- Testy: 596 z 597 OK (lokalnie). Nadal 1 błąd poza zmianą: `test_entry` HTTP 429 zależy od daty.
+- Niepewne: skrypt wymaga Sharpe „lepszy niż SPY”, a kryterium z polecenia to „co najmniej taki”. Nie zmieniałem, bo bez wpływu na wynik (0,52 wobec 0,80).
+
+Gotowe dla koordynatora
+
 ## 2026-12-18 14:59 (czas PL): PEAD tylko S&P 500, wejście na otwarciu R+1: NO-GO
 
 - `bot/backtest_pead.py`: nowe flagi `--universe all|sp500` i `--entry close|next_open` (domyślnie all i close). Bez flag raport identyczny z `backtest-pead-2026-12-12.md` (sprawdzone diffem, offline). Bot, strategia i limity bez zmian.
