@@ -2,6 +2,16 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-18 18:02 ET: raport tygodnia (automat)
+
+- Plik `journal/raport/2026-12-18.md`, Issue "Raport tygodnia 2026-12-18".
+- Tydzień: 0 transakcji, $0.00 (+0.00%), SPY +3.13%. Od startu: 51 transakcji, -$183.97 (-3.68%).
+- Dni sesji bez problemów technicznych: 0 z 5.
+- Do decyzji: Pętla nie działała przed 9:30 w 5 z 5 dni sesji (2026-12-14: pierwszy krok brak, 2026-12-15: pierwszy krok brak, 2026-12-16: pierwszy krok brak, 2026-12-17: pierwszy krok brak, 2026-12-18: pierwszy krok brak).
+- Do decyzji: Tydzień +0.00% wobec SPY +3.13%.
+
+Gotowe dla koordynatora
+
 ## 2026-12-18 15:50 (czas PL): backtest RSI(2) na rynku EU (DAX 40 + AEX 25, EUR): NO-GO
 
 - `bot/backtest_reversion.py`: nowa flaga `--market us|eu` (domyślnie us; raport US bez flagi i z `--market us` identyczny bajt w bajt). Bot i limity bez zmian.
