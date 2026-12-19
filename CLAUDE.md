@@ -62,6 +62,25 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 - Bot nie używa SEC, brokera ani kluczy. E-mail, `trader/` i `repo/` nie mogą
   trafić na GitHuba. Commity tylko z adresem noreply (ustawiony w tym repo).
 
+## News-bot (papier, osobny od bota ORB)
+
+- `bot/news_bot/news_bot.py`: wiadomości z RSS (Yahoo: indeksy i każda spółka z mapy,
+  Google News: 8 zapytań) -> mapa domina `bot/news_map.json` -> kierunek spółki.
+  Wejście tylko gdy zgodne: kierunek wiadomości, trend 1d (zamknięcie vs SMA50),
+  formacja 1h (TA-Lib, wszystkie CDL; neutralne jak DOJI bez kierunku) i świeca 15m
+  (zamknięcie nad maks. / pod min. poprzedniej). Kupno albo sprzedaż krótka.
+  Wiadomości w obie strony dla spółki = pomijana. Stop 1 cent za świecą 15m, cel 2R, maks. 5 sesji.
+- Limity `bot/news_bot/limits.json`: 250 $, maks. 4 x 62,50 $, akcje ułamkowe, koszt
+  0,05% na stronę jako poślizg w cenie. Kontekst SPY, ^VIX, CL=F, GC=F, DX-Y.NYB tylko do odczytu.
+- Wyjątek od "tylko biblioteka standardowa": TA-Lib (`bot/news_bot/requirements.txt`,
+  gotowe paczki Windows i Linux). Reszta news-bota: biblioteka standardowa.
+- Dziennik `journal/news-bot/trades.csv`, log `journal/news-bot/log/`, raport dnia
+  `journal/news-bot/raport/RRRR-MM-DD.md` (z SPY).
+- Próba: `python bot/news_bot/news_bot.py --dry-run --now "2026-12-18 11:00"`,
+  powtórka sesji: `python bot/news_bot/news_bot.py --replay 2026-12-18`.
+- `.github/workflows/news-bot.yml`: TYLKO `workflow_dispatch`, bez harmonogramu
+  (włącza koordynator). Testy: `repo/tests/test_news_bot.py`.
+
 ## Raporty i STATUS.md (stała zasada)
 
 - Po każdym zadaniu, które zmienia repo, dopisz NA GÓRZE `STATUS.md` wpis:
@@ -83,7 +102,7 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 | folder | co |
 | --- | --- |
 | `.claude/skills/` | skille, których używa Claude |
-| `repo/` | sklonowane repo; własne pliki: `repo/tests/test_review.py`, `test_bot.py`, `test_weekly_report.py`, `test_dashboard.py`, `test_loop.py` (nie ma ich na GitHubie) |
+| `repo/` | sklonowane repo; własne pliki: `repo/tests/test_review.py`, `test_bot.py`, `test_weekly_report.py`, `test_dashboard.py`, `test_loop.py`, `test_news_bot.py` (nie ma ich na GitHubie) |
 | `bot/` | bot papierowy, limity, lista akcji |
 | `trader/` | `config.json` i pliki robocze skilli (dane osobowe, nie publikuj) |
 | `journal/trades.csv` | dziennik transakcji |

@@ -1,0 +1,322 @@
+{
+  "_opis": "Mapa domina dla news-bota (tylko papier). Reguła pasuje do nagłówka, gdy KAŻDA grupa w 'match' ma co najmniej jedno trafienie i nie ma żadnego słowa z 'none'. Słowo z gwiazdką na końcu (np. 'tariff*') pasuje do początku wyrazu, bez gwiazdki tylko do całego wyrazu; frazy mogą mieć kilka słów. Efekt: 'sector' (lista z 'sectors'), 'ticker' (jedna spółka) albo 'subject' (spółka, której dotyczy wiadomość: z nazwy w 'companies' albo z kanału Yahoo tej spółki). Kierunek: 'up' = wzrost, 'down' = spadek. Spółki tylko z S&P 500.",
+  "context": ["SPY", "^VIX", "CL=F", "GC=F", "DX-Y.NYB"],
+  "yahoo_general": ["^GSPC", "^DJI", "^IXIC"],
+  "google_queries": [
+    "stock market",
+    "geopolitics",
+    "Federal Reserve",
+    "inflation",
+    "tariffs",
+    "sanctions",
+    "war",
+    "oil prices"
+  ],
+  "sectors": {
+    "energy": ["XOM", "CVX", "COP", "EOG", "OXY", "SLB", "HAL", "DVN"],
+    "defense": ["LMT", "NOC", "RTX", "GD", "LHX"],
+    "airlines": ["DAL", "UAL"],
+    "cruise": ["CCL", "RCL", "NCLH"],
+    "homebuilders": ["DHI", "LEN", "PHM"],
+    "banks": ["JPM", "BAC", "WFC", "C"],
+    "semis": ["NVDA", "AMD", "AVGO", "MU", "AMAT", "LRCX", "QCOM"],
+    "growth_tech": ["TSLA", "AMZN", "META", "NFLX"],
+    "gold_miners": ["NEM"],
+    "steel": ["NUE", "STLD"],
+    "autos": ["GM", "F"],
+    "retail_importers": ["TGT", "BBY", "DLTR"]
+  },
+  "companies": {
+    "AAPL": ["apple", "iphone"],
+    "MSFT": ["microsoft"],
+    "GOOGL": ["alphabet", "google"],
+    "AMZN": ["amazon"],
+    "META": ["meta platforms", "facebook"],
+    "NVDA": ["nvidia"],
+    "TSLA": ["tesla"],
+    "NFLX": ["netflix"],
+    "AMD": ["amd", "advanced micro devices"],
+    "AVGO": ["broadcom"],
+    "MU": ["micron"],
+    "AMAT": ["applied materials"],
+    "LRCX": ["lam research"],
+    "QCOM": ["qualcomm"],
+    "INTC": ["intel"],
+    "ORCL": ["oracle"],
+    "CRM": ["salesforce"],
+    "ADBE": ["adobe"],
+    "XOM": ["exxon", "exxonmobil"],
+    "CVX": ["chevron"],
+    "COP": ["conocophillips"],
+    "EOG": ["eog resources"],
+    "OXY": ["occidental"],
+    "SLB": ["schlumberger", "slb"],
+    "HAL": ["halliburton"],
+    "DVN": ["devon energy"],
+    "LMT": ["lockheed", "lockheed martin"],
+    "NOC": ["northrop", "northrop grumman"],
+    "RTX": ["raytheon", "rtx"],
+    "GD": ["general dynamics"],
+    "LHX": ["l3harris"],
+    "BA": ["boeing"],
+    "DAL": ["delta air lines", "delta airlines"],
+    "UAL": ["united airlines"],
+    "CCL": ["carnival"],
+    "RCL": ["royal caribbean"],
+    "NCLH": ["norwegian cruise"],
+    "DHI": ["d.r. horton", "dr horton"],
+    "LEN": ["lennar"],
+    "PHM": ["pultegroup", "pulte"],
+    "JPM": ["jpmorgan", "jp morgan"],
+    "BAC": ["bank of america"],
+    "WFC": ["wells fargo"],
+    "C": ["citigroup", "citi"],
+    "GS": ["goldman sachs"],
+    "MS": ["morgan stanley"],
+    "NEM": ["newmont"],
+    "NUE": ["nucor"],
+    "STLD": ["steel dynamics"],
+    "GM": ["general motors"],
+    "F": ["ford"],
+    "TGT": ["target corp"],
+    "BBY": ["best buy"],
+    "DLTR": ["dollar tree"],
+    "WMT": ["walmart"],
+    "COST": ["costco"],
+    "HD": ["home depot"],
+    "NKE": ["nike"],
+    "MCD": ["mcdonald's", "mcdonalds"],
+    "DIS": ["disney"],
+    "LLY": ["eli lilly", "lilly"],
+    "PFE": ["pfizer"],
+    "MRK": ["merck"],
+    "JNJ": ["johnson & johnson"],
+    "UNH": ["unitedhealth"],
+    "CAT": ["caterpillar"],
+    "DE": ["deere"],
+    "FDX": ["fedex"],
+    "UPS": ["ups", "united parcel"]
+  },
+  "rules": [
+    {
+      "id": "wojna_eskalacja",
+      "category": "geopolityka",
+      "match": [["war", "missile strike*", "missile attack*", "missiles launched", "fires missiles", "airstrike*", "air strike*", "invasion", "invade*", "military strike*", "drone strike*", "escalat*", "bombing*"]],
+      "none": ["ceasefire", "truce", "peace", "trade war", "price war", "cyber*"],
+      "effects": [
+        {"sector": "defense", "direction": "up"},
+        {"sector": "energy", "direction": "up"},
+        {"sector": "airlines", "direction": "down"},
+        {"sector": "cruise", "direction": "down"}
+      ]
+    },
+    {
+      "id": "rozejm_pokoj",
+      "category": "geopolityka",
+      "match": [["ceasefire", "truce", "peace deal", "peace talks", "peace agreement", "armistice"]],
+      "none": ["trade truce", "tariff*"],
+      "effects": [
+        {"sector": "defense", "direction": "down"},
+        {"sector": "energy", "direction": "down"},
+        {"sector": "airlines", "direction": "up"},
+        {"sector": "cruise", "direction": "up"}
+      ]
+    },
+    {
+      "id": "sankcje_surowce",
+      "category": "geopolityka",
+      "match": [["sanction*"], ["russia*", "iran*", "venezuela*", "oil", "crude"]],
+      "none": ["lift*", "eas*", "remov*", "relief"],
+      "effects": [{"sector": "energy", "direction": "up"}]
+    },
+    {
+      "id": "napiecie_tajwan",
+      "category": "geopolityka",
+      "match": [["taiwan"], ["tension*", "blockade", "drill*", "threat*", "military", "invasion"]],
+      "effects": [
+        {"sector": "semis", "direction": "down"},
+        {"sector": "defense", "direction": "up"}
+      ]
+    },
+    {
+      "id": "szlaki_ropy",
+      "category": "geopolityka",
+      "match": [["strait of hormuz", "hormuz", "red sea", "houthi*"]],
+      "none": ["reopen*", "eas*"],
+      "effects": [
+        {"sector": "energy", "direction": "up"},
+        {"sector": "airlines", "direction": "down"}
+      ]
+    },
+    {
+      "id": "fed_obnizka",
+      "category": "polityka_monetarna",
+      "match": [["fed", "federal reserve", "fomc", "powell", "central bank"], ["rate cut*", "cut* rate*", "cut* interest rate*", "lower* rate*", "dovish", "eas* policy", "eas* monetary"]],
+      "none": ["no rate cut*", "rule* out", "hike*", "hawkish"],
+      "effects": [
+        {"sector": "homebuilders", "direction": "up"},
+        {"sector": "growth_tech", "direction": "up"}
+      ]
+    },
+    {
+      "id": "fed_podwyzka",
+      "category": "polityka_monetarna",
+      "match": [["fed", "federal reserve", "fomc", "powell", "central bank"], ["rate hike*", "rais* rate*", "hik* rate*", "hawkish", "tighten*", "no rate cut*", "higher for longer"]],
+      "none": ["dovish"],
+      "effects": [
+        {"sector": "homebuilders", "direction": "down"},
+        {"sector": "growth_tech", "direction": "down"},
+        {"sector": "banks", "direction": "up"}
+      ]
+    },
+    {
+      "id": "inflacja_wyzsza",
+      "category": "polityka_monetarna",
+      "match": [["inflation", "cpi", "pce", "ppi", "consumer prices", "producer prices"], ["hotter", "higher than expected", "above expectations", "above forecast*", "accelerat*", "surg*", "jump*", "spike*", "sticky", "heat* up"]],
+      "none": ["cool*", "eas*", "slow*", "lower than expected", "below expectations", "soft*"],
+      "effects": [
+        {"sector": "homebuilders", "direction": "down"},
+        {"sector": "growth_tech", "direction": "down"}
+      ]
+    },
+    {
+      "id": "inflacja_nizsza",
+      "category": "polityka_monetarna",
+      "match": [["inflation", "cpi", "pce", "ppi", "consumer prices", "producer prices"], ["cooler", "cools", "cooled", "cooling", "eases", "eased", "easing", "slows", "slowed", "slowing", "below expectations", "lower than expected", "softer"]],
+      "none": ["hotter", "accelerat*", "sticky", "higher than expected"],
+      "effects": [
+        {"sector": "homebuilders", "direction": "up"},
+        {"sector": "growth_tech", "direction": "up"}
+      ]
+    },
+    {
+      "id": "ropa_w_gore",
+      "category": "surowce",
+      "match": [["oil", "crude", "brent", "wti"], ["surg*", "jump*", "soar*", "rall*", "spike*", "climb*", "rise", "rises", "rising", "rose", "gain*", "higher"]],
+      "none": ["fall*", "fell", "drop*", "slump*", "plung*", "tumbl*", "sink*", "sank", "slid*", "lower", "declin*"],
+      "effects": [
+        {"sector": "energy", "direction": "up"},
+        {"sector": "airlines", "direction": "down"},
+        {"sector": "cruise", "direction": "down"}
+      ]
+    },
+    {
+      "id": "ropa_w_dol",
+      "category": "surowce",
+      "match": [["oil", "crude", "brent", "wti"], ["fall*", "fell", "drop*", "slump*", "plung*", "tumbl*", "sink*", "sank", "slid*", "lower", "declin*"]],
+      "none": ["surg*", "jump*", "soar*", "rall*", "spike*", "climb*", "rise", "rises", "rose", "gain*", "higher"],
+      "effects": [
+        {"sector": "energy", "direction": "down"},
+        {"sector": "airlines", "direction": "up"},
+        {"sector": "cruise", "direction": "up"}
+      ]
+    },
+    {
+      "id": "opec_ciecie",
+      "category": "surowce",
+      "match": [["opec*"], ["output cut*", "production cut*", "cut* output", "cut* production", "curb* output", "curb* supply"]],
+      "effects": [{"sector": "energy", "direction": "up"}]
+    },
+    {
+      "id": "zloto_w_gore",
+      "category": "surowce",
+      "match": [["gold"], ["record", "surg*", "jump*", "soar*", "rall*", "climb*", "all-time high", "rises", "rose"]],
+      "none": ["fall*", "fell", "drop*", "slump*", "plung*", "tumbl*", "slid*"],
+      "effects": [{"sector": "gold_miners", "direction": "up"}]
+    },
+    {
+      "id": "zloto_w_dol",
+      "category": "surowce",
+      "match": [["gold"], ["fall*", "fell", "drop*", "slump*", "plung*", "tumbl*", "slid*"]],
+      "none": ["record", "surg*", "jump*", "soar*", "rall*"],
+      "effects": [{"sector": "gold_miners", "direction": "down"}]
+    },
+    {
+      "id": "cla_nowe",
+      "category": "cla",
+      "match": [["tariff*", "duties", "trade war"], ["impos*", "new", "rais*", "hike*", "threat*", "announc*", "slap*", "escalat*", "expand*", "steep*"]],
+      "none": ["cut*", "lower*", "remov*", "lift*", "paus*", "delay*", "exempt*", "truce", "deal", "roll* back", "struck down", "strike* down", "energy tariff*", "electricity", "power tariff*", "utilit*", "feed-in"],
+      "effects": [
+        {"sector": "retail_importers", "direction": "down"},
+        {"sector": "autos", "direction": "down"},
+        {"sector": "steel", "direction": "up"},
+        {"ticker": "AAPL", "direction": "down"}
+      ]
+    },
+    {
+      "id": "cla_ulga",
+      "category": "cla",
+      "match": [["tariff*", "duties", "trade war"], ["cut*", "lower*", "remov*", "lift*", "paus*", "delay*", "exempt*", "truce", "trade deal", "roll* back", "struck down", "strike* down"]],
+      "none": ["impos*", "slap*", "escalat*", "threat*", "energy tariff*", "electricity", "power tariff*", "utilit*", "feed-in"],
+      "effects": [
+        {"sector": "retail_importers", "direction": "up"},
+        {"sector": "autos", "direction": "up"},
+        {"sector": "steel", "direction": "down"},
+        {"ticker": "AAPL", "direction": "up"}
+      ]
+    },
+    {
+      "id": "eksport_chipow",
+      "category": "cla",
+      "match": [["export control*", "export ban*", "export restriction*", "chip ban*", "chip curb*"]],
+      "none": ["eas*", "lift*", "loosen*", "relax*"],
+      "effects": [{"sector": "semis", "direction": "down"}]
+    },
+    {
+      "id": "wyniki_powyzej",
+      "category": "wyniki",
+      "match": [["beat*", "tops", "topped", "surpass*", "exceed*", "better than expected", "better-than-expected"], ["estimate*", "expectation*", "forecast*", "consensus", "views", "earnings", "profit", "revenue", "quarter*", "results"]],
+      "none": ["miss", "misses", "missed"],
+      "effects": [{"subject": true, "direction": "up"}]
+    },
+    {
+      "id": "wyniki_ponizej",
+      "category": "wyniki",
+      "match": [["miss", "misses", "missed", "falls short", "fell short", "worse than expected", "worse-than-expected", "disappoint*"], ["estimate*", "expectation*", "forecast*", "consensus", "views", "earnings", "profit", "revenue", "quarter*", "results", "sales"]],
+      "none": ["beat*", "tops", "topped"],
+      "effects": [{"subject": true, "direction": "down"}]
+    },
+    {
+      "id": "prognoza_w_gore",
+      "category": "wyniki",
+      "match": [["rais*", "lift*", "boost*", "hike*", "upbeat", "strong"], ["guidance", "outlook", "forecast"]],
+      "none": ["cut*", "lower*", "slash*", "weak"],
+      "effects": [{"subject": true, "direction": "up"}]
+    },
+    {
+      "id": "prognoza_w_dol",
+      "category": "wyniki",
+      "match": [["cut*", "lower*", "slash*", "reduc*", "trim*", "withdraw*", "weak", "warns", "profit warning"], ["guidance", "outlook", "forecast", "profit", "sales"]],
+      "none": ["rais*", "boost*", "upbeat"],
+      "effects": [{"subject": true, "direction": "down"}]
+    },
+    {
+      "id": "rekomendacja_w_gore",
+      "category": "analitycy",
+      "match": [["upgrad*", "initiat* with buy", "initiat* at buy", "to buy from", "to outperform", "to overweight"]],
+      "none": ["downgrad*"],
+      "effects": [{"subject": true, "direction": "up"}]
+    },
+    {
+      "id": "rekomendacja_w_dol",
+      "category": "analitycy",
+      "match": [["downgrad*", "to sell from", "to underperform", "to underweight", "initiat* with sell", "initiat* at sell"]],
+      "none": ["upgrad*"],
+      "effects": [{"subject": true, "direction": "down"}]
+    },
+    {
+      "id": "cena_docelowa_w_gore",
+      "category": "analitycy",
+      "match": [["price target"], ["rais*", "boost*", "lift*", "hike*", "increas*", "ups"]],
+      "none": ["cut*", "lower*", "slash*", "reduc*", "trim*"],
+      "effects": [{"subject": true, "direction": "up"}]
+    },
+    {
+      "id": "cena_docelowa_w_dol",
+      "category": "analitycy",
+      "match": [["price target"], ["cut*", "lower*", "slash*", "reduc*", "trim*"]],
+      "none": ["rais*", "boost*", "lift*", "hike*"],
+      "effects": [{"subject": true, "direction": "down"}]
+    }
+  ]
+}

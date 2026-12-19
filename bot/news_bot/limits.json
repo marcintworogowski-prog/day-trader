@@ -1,0 +1,22 @@
+{
+  "_opis": "Limity news-bota. TYLKO PAPIER: paper musi być true. Koszt 0,05% na stronę liczony jako poślizg w cenie wykonania (kupno drożej, sprzedaż taniej).",
+  "paper": true,
+  "budget_usd": 250,
+  "max_positions": 4,
+  "position_usd": 62.5,
+  "fractional": true,
+  "qty_decimals": 4,
+  "cost_pct_per_side": 0.05,
+  "allow_short": true,
+  "reward_risk": 2.0,
+  "max_sessions": 5,
+  "stop_offset_usd": 0.01,
+  "min_stop_pct": 0.1,
+  "no_entries_before": "09:45",
+  "no_entries_after": "15:30",
+  "one_trade_per_ticker_per_day": true,
+  "news_max_age_hours": 6,
+  "sma_days": 50,
+  "pattern_lookback_1h": 2,
+  "step_minutes": 15
+}

@@ -1,0 +1,3 @@
+# News-bot: jedyne zależności spoza biblioteki standardowej (TA-Lib ciągnie numpy).
+# Gotowe paczki (wheel) dla Windows i Linux, bez kompilacji biblioteki C.
+TA-Lib==0.8.4

@@ -1,0 +1,62 @@
+name: news-bot
+
+# TYLKO PAPIER: bez brokera, bez kluczy API, bez sekretów.
+# Tylko ręczne uruchomienie (workflow_dispatch). Harmonogram (schedule) celowo
+# nie jest ustawiony: włącza go koordynator po przeglądzie. Uwaga na przyszłość:
+# zadanie GitHub trwa maks. 6 h, a sesja NYSE 6,5 h, więc pełny dzień będzie
+# wymagał dwóch startów (jak w paper-bot.yml).
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Próba: nic nie zapisuje i nie commituje"
+        type: boolean
+        default: true
+      now:
+        description: 'Tylko z próbą: jeden krok w tym czasie NY, "RRRR-MM-DD HH:MM" (puste = pętla od teraz)'
+        type: string
+        default: ""
+      replay:
+        description: "Tylko z próbą: powtórka całej sesji RRRR-MM-DD co 15 min (puste = bez powtórki)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-bot${{ inputs.dry_run && '-dry' || '' }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: TA-Lib (gotowa paczka, bez kompilacji)
+        run: python -m pip install --only-binary=:all: -r bot/news_bot/requirements.txt
+      - name: Git identity (noreply)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: News-bot
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+          NOW: ${{ inputs.now }}
+          REPLAY: ${{ inputs.replay }}
+        run: |
+          if [ -n "$DRY_RUN" ] && [ -n "$REPLAY" ]; then
+            python bot/news_bot/news_bot.py --replay "$REPLAY"
+          elif [ -n "$DRY_RUN" ] && [ -n "$NOW" ]; then
+            python bot/news_bot/news_bot.py --dry-run --now "$NOW"
+          elif [ -n "$DRY_RUN" ]; then
+            python bot/news_bot/news_bot.py --loop --dry-run
+          else
+            python bot/news_bot/news_bot.py --loop --commit
+          fi

@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-19 16:50 (czas PL): nowy news-bot papierowy (bot/news_bot/), tylko ręczny start
+
+- Nowe: `bot/news_bot/` (news_bot.py, domino.py, candles.py, feeds.py, limits.json, requirements.txt), `bot/news_map.json` (25 reguł: geopolityka, Fed, inflacja, surowce, cła, wyniki, analitycy; 69 spółek z S&P 500), `.github/workflows/news-bot.yml` (tylko workflow_dispatch), `journal/news-bot/trades.csv`. Bot ORB, raport tygodnia i backtesty bez zmian.
+- Wejście tylko przy zgodności: wiadomość + trend 1d (SMA50) + formacja 1h (TA-Lib, 61 funkcji CDL) + świeca 15m; kupno lub krótka, stop za świecą 15m, cel 2R, maks. 5 sesji; 250 $, 4 x 62,50 $, ułamki, koszt 0,05%/stronę w cenie.
+- TA-Lib 0.8.4: gotowa paczka na Windows (zainstalowana) i Linux (manylinux, sprawdzona przez pip download); na GitHub Actions nieuruchomione.
+- Powtórka pt 2026-12-18 (bez zapisu): 4 wejścia: GD kupno 10:45, NOC kupno 11:30 (obie otwarte), NKE krótka 13:00 (cel, +1,08 $), NEM krótka 14:15 (stop, -0,20 $).
+- Testy: 671 z 672 OK (37 nowych w `repo/tests/test_news_bot.py`); 1 błąd poza zmianą: `test_entry` HTTP 429 zależy od daty. Testy w `repo/` nie trafiają na GitHuba.
+- Niepewne: dużo spółek pomijanych przez wiadomości w obie strony (np. energia); słowa kluczowe dają fałszywe trafienia; Yahoo RSS spółki trzyma ok. 20 ostatnich wiadomości, więc powtórka starszego dnia widzi mniej; Google raz odpowiedział HTTP 429 (dodana 1 ponowna próba).
+- Do decyzji: harmonogram (sesja 6,5 h > limit zadania 6 h, potrzebne 2 starty); czy "poślizg w cenie" to ten sam koszt 0,05% (tak przyjąłem).
+
+Gotowe dla koordynatora
+
 ## 2026-12-18 18:02 ET: raport tygodnia (automat)
 
 - Plik `journal/raport/2026-12-18.md`, Issue "Raport tygodnia 2026-12-18".
