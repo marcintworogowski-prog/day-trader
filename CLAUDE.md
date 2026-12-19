@@ -74,12 +74,17 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
   0,05% na stronę jako poślizg w cenie. Kontekst SPY, ^VIX, CL=F, GC=F, DX-Y.NYB tylko do odczytu.
 - Wyjątek od "tylko biblioteka standardowa": TA-Lib (`bot/news_bot/requirements.txt`,
   gotowe paczki Windows i Linux). Reszta news-bota: biblioteka standardowa.
-- Dziennik `journal/news-bot/trades.csv`, log `journal/news-bot/log/`, raport dnia
-  `journal/news-bot/raport/RRRR-MM-DD.md` (z SPY).
-- Próba: `python bot/news_bot/news_bot.py --dry-run --now "2026-12-18 11:00"`,
+- Dziennik `journal/news-bot/trades.csv` (wszystkie transakcje), otwarte pozycje
+  w `journal/news-bot/state.json` (nadrzędny dla otwartych; commit bota), log
+  `journal/news-bot/log/`, raport dnia `journal/news-bot/raport/RRRR-MM-DD.md` (z SPY).
+- Próba: `python bot/news_bot/news_bot.py --scheduled --dry-run --now "2026-12-18 11:00"`,
   powtórka sesji: `python bot/news_bot/news_bot.py --replay 2026-12-18`.
-- `.github/workflows/news-bot.yml`: TYLKO `workflow_dispatch`, bez harmonogramu
-  (włącza koordynator). Testy: `repo/tests/test_news_bot.py`.
+- `.github/workflows/news-bot.yml`: krótkie starty, cron `*/15 13-21 * * 1-5` UTC,
+  jeden krok (`--scheduled --commit`). Kod sam sprawdza sesję NYSE (America/New_York,
+  święta, krótsze sesje); pierwszy start do 45 min po zamknięciu robi krok końcowy
+  i raport dzienny (raz). Concurrency `news-bot` bez nakładania. Push odrzucony:
+  jeden `pull --rebase` i ponowny push, bez force. Ręcznie: `workflow_dispatch`
+  z `dry_run` (domyślnie true) i `now`. Testy: `repo/tests/test_news_bot.py`.
 
 ## Raporty i STATUS.md (stała zasada)
 

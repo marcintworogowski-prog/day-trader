@@ -1,11 +1,15 @@
 name: news-bot
 
 # TYLKO PAPIER: bez brokera, bez kluczy API, bez sekretów.
-# Tylko ręczne uruchomienie (workflow_dispatch). Harmonogram (schedule) celowo
-# nie jest ustawiony: włącza go koordynator po przeglądzie. Uwaga na przyszłość:
-# zadanie GitHub trwa maks. 6 h, a sesja NYSE 6,5 h, więc pełny dzień będzie
-# wymagał dwóch startów (jak w paper-bot.yml).
+# Krótkie starty co 15 min, pon-pt 13:00-21:45 UTC (obejmuje sesję NYSE w czasie
+# letnim i zimowym). Bot sam sprawdza w kodzie, czy NYSE jest otwarta (strefa
+# America/New_York, święta i krótsze sesje z kalendarza trader-entry): poza sesją
+# kończy się bez zmian, a pierwszy start po zamknięciu robi krok końcowy i raport
+# dzienny. Stan otwartych pozycji: journal/news-bot/state.json, zapisywany
+# commitem bota. GitHub potrafi spóźnić albo pominąć start.
 on:
+  schedule:
+    - cron: "*/15 13-21 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -13,11 +17,7 @@ on:
         type: boolean
         default: true
       now:
-        description: 'Tylko z próbą: jeden krok w tym czasie NY, "RRRR-MM-DD HH:MM" (puste = pętla od teraz)'
-        type: string
-        default: ""
-      replay:
-        description: "Tylko z próbą: powtórka całej sesji RRRR-MM-DD co 15 min (puste = bez powtórki)"
+        description: 'Tylko z próbą: udawany czas NY "RRRR-MM-DD HH:MM" (puste = teraz)'
         type: string
         default: ""
 
@@ -25,13 +25,14 @@ permissions:
   contents: write
 
 concurrency:
-  group: news-bot${{ inputs.dry_run && '-dry' || '' }}
+  # jeden start naraz; następny czeka, zamiast nakładać się na trwający
+  group: news-bot
   cancel-in-progress: false
 
 jobs:
-  run:
+  step:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v5
         with:
@@ -40,23 +41,23 @@ jobs:
         with:
           python-version: "3.12"
       - name: TA-Lib (gotowa paczka, bez kompilacji)
-        run: python -m pip install --only-binary=:all: -r bot/news_bot/requirements.txt
+        run: |
+          python -m pip install --only-binary=:all: -r bot/news_bot/requirements.txt
+          python -c "import talib; print('TA-Lib', talib.__version__, 'funkcje CDL:', len([f for f in talib.get_functions() if f.startswith('CDL')]))"
       - name: Git identity (noreply)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      - name: News-bot
+      - name: News-bot, jeden krok
         env:
+          # start z harmonogramu nie ma wejść: dry_run puste = prawdziwy krok papierowy
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
           NOW: ${{ inputs.now }}
-          REPLAY: ${{ inputs.replay }}
         run: |
-          if [ -n "$DRY_RUN" ] && [ -n "$REPLAY" ]; then
-            python bot/news_bot/news_bot.py --replay "$REPLAY"
-          elif [ -n "$DRY_RUN" ] && [ -n "$NOW" ]; then
-            python bot/news_bot/news_bot.py --dry-run --now "$NOW"
-          elif [ -n "$DRY_RUN" ]; then
-            python bot/news_bot/news_bot.py --loop --dry-run
+          if [ -n "$DRY_RUN" ]; then
+            args=(--scheduled --dry-run)
+            if [ -n "$NOW" ]; then args+=(--now "$NOW"); fi
+            python bot/news_bot/news_bot.py "${args[@]}"
           else
-            python bot/news_bot/news_bot.py --loop --commit
+            python bot/news_bot/news_bot.py --scheduled --commit
           fi

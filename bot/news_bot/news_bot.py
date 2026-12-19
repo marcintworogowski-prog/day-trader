@@ -5,14 +5,15 @@
     python bot/news_bot/news_bot.py --dry-run                          # jeden krok, bez zapisu
     python bot/news_bot/news_bot.py --dry-run --now "2026-12-18 11:00" # krok w danym czasie NY
     python bot/news_bot/news_bot.py --replay 2026-12-18                # cała sesja co 15 min, bez zapisu
-    python bot/news_bot/news_bot.py --loop [--commit]                  # krok co 15 min do końca sesji
+    python bot/news_bot/news_bot.py --scheduled [--commit]             # start z harmonogramu (co 15 min)
 
 Krok: (1) wyjścia otwartych pozycji (stop / cel / maks. 5 sesji) na świecach 15m,
 (2) wiadomości z RSS -> mapa domina (bot/news_map.json) -> spółki z kierunkiem,
 (3) dla każdej: trend 1d (zamknięcie vs SMA50), formacja 1h (TA-Lib CDL),
 potwierdzenie 15m; wejście tylko gdy wszystkie cztery są zgodne,
 (4) kontekst rynku (SPY, ^VIX, CL=F, GC=F, DX-Y.NYB, tylko do odczytu),
-(5) dziennik journal/news-bot/trades.csv, log dnia i raport dnia.
+(5) dziennik journal/news-bot/trades.csv, otwarte pozycje w state.json, log dnia
+i raport dnia (po zamknięciu sesji raport końcowy).
 
 Wejście po zamknięciu świecy potwierdzenia 15m; stop za tą świecą (1 cent za
 minimum przy kupnie, za maksimum przy krótkiej), cel 2R. Koszt 0,05% na stronę
@@ -30,7 +31,6 @@ import json
 import os
 import subprocess
 import sys
-import time
 import urllib.parse
 from decimal import Decimal, ROUND_CEILING, ROUND_DOWN, ROUND_FLOOR
 
@@ -453,7 +453,7 @@ def spy_change(market, start_day, end_utc):
     return (last / base - 1) * 100
 
 
-def report(rows, day, now_utc, cfg, market, context):
+def report(rows, day, now_utc, cfg, market, context, final=False):
     budget = float(cfg["budget_usd"])
     closed_today = [r for r in rows if r.get("czas_wyjscia", "").startswith(day.isoformat())]
     opened_today = [r for r in rows if r["czas"].startswith(day.isoformat())]
@@ -469,7 +469,9 @@ def report(rows, day, now_utc, cfg, market, context):
         return "brak danych" if x is None else "%+.2f%%" % x
 
     out = ["# News-bot (papier): raport %s" % day.isoformat(), "",
-           "Stan na %s ET. Tylko papier, bez brokera." % entry.to_eastern(now_utc).strftime("%Y-%m-%d %H:%M"), "",
+           "%s %s ET. Tylko papier, bez brokera." % (
+               "Raport końcowy sesji," if final else "Stan w trakcie sesji,",
+               entry.to_eastern(now_utc).strftime("%Y-%m-%d %H:%M")), "",
            "## Wynik", "",
            "| | bot | SPY |", "| --- | --- | --- |",
            "| dziś | %+.2f $ (%+.2f%% budżetu %.0f $) | %s |" % (day_usd, day_usd / budget * 100, budget, pct(spy_day)),
@@ -514,7 +516,7 @@ def make_logger(lines, now_et):
     return log
 
 
-def run_once(now_utc, cfg, dmap, rows, market, newsfeed, dry, root=JOURNAL_DIR):
+def run_once(now_utc, cfg, dmap, rows, market, newsfeed, dry, root=JOURNAL_DIR, final=False):
     now_et = entry.to_eastern(now_utc)
     lines = []
     log = make_logger(lines, now_et)
@@ -531,14 +533,16 @@ def run_once(now_utc, cfg, dmap, rows, market, newsfeed, dry, root=JOURNAL_DIR):
     for e in market.errors + newsfeed.errors:
         log("błąd danych: " + e)
     market.errors, newsfeed.errors = [], []
+    if final:
+        log("koniec sesji: raport dzienny")
     if not dry and entry.session(now_et.date()):
-        write_journal(journal_path(root), rows)
+        save_rows(root, rows, now_et, final)
         os.makedirs(os.path.join(root, "log"), exist_ok=True)
         with open(os.path.join(root, "log", now_et.date().isoformat() + ".txt"), "a", encoding="utf-8") as fh:
             fh.write("\n".join(lines) + "\n")
         os.makedirs(os.path.join(root, "raport"), exist_ok=True)
         with open(os.path.join(root, "raport", now_et.date().isoformat() + ".md"), "w", encoding="utf-8") as fh:
-            fh.write(report(rows, now_et.date(), now_utc, cfg, market, ctx))
+            fh.write(report(rows, now_et.date(), now_utc, cfg, market, ctx, final))
     return results
 
 
@@ -573,58 +577,150 @@ def replay(day, cfg, dmap, rows):
     return signals
 
 
-def next_slot(now_utc, minutes=15):
-    et = entry.to_eastern(now_utc)
-    base = et.replace(second=0, microsecond=0, minute=et.minute - et.minute % minutes)
-    slot = base + datetime.timedelta(seconds=STEP_OFFSET)
-    while slot <= et:
-        slot += datetime.timedelta(minutes=minutes)
-    return entry.eastern_to_utc(slot)
+# ---------------------------------------------------------------- stan (journal/news-bot/state.json)
+
+def state_path(root=JOURNAL_DIR):
+    return os.path.join(root, "state.json")
 
 
-def git_commit(day):
-    def git(*args):
-        return subprocess.run(["git"] + list(args), cwd=PROJECT, capture_output=True, text=True)
+def empty_state():
+    return {"paper": True, "open": [], "last_step": "", "final_report_day": ""}
+
+
+def read_state(path):
+    """Stan bota. Brak pliku = pusty stan; zepsuty plik = BotError (nie nadpisujemy po cichu)."""
+    if not os.path.exists(path):
+        return empty_state()
+    try:
+        with open(path, encoding="utf-8-sig") as fh:
+            st = json.load(fh)
+    except (OSError, ValueError) as e:
+        raise BotError("nie mogę odczytać stanu %s: %s" % (path, e))
+    if not isinstance(st, dict) or not isinstance(st.get("open"), list):
+        raise BotError("%s: stan musi mieć listę \"open\"" % path)
+    for r in st["open"]:
+        missing = [k for k in ("czas", "spolka", "kierunek", "wejscie", "stop", "cel", "ilosc") if not r.get(k)]
+        if missing:
+            raise BotError("%s: pozycja bez pól %s" % (path, ", ".join(missing)))
+    out = empty_state()
+    out.update(st)
+    return out
+
+
+def write_state(path, st):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(st, fh, ensure_ascii=False, indent=2, sort_keys=True)
+        fh.write("\n")
+    os.replace(tmp, path)
+
+
+def load_rows(root=JOURNAL_DIR):
+    """Zamknięte transakcje z trades.csv + otwarte pozycje ze state.json (stan jest nadrzędny).
+    Bez state.json otwarte pozycje są brane z trades.csv."""
+    rows = read_journal(journal_path(root))
+    if not os.path.exists(state_path(root)):
+        return rows
+    st = read_state(state_path(root))
+    closed = [r for r in rows if not is_open(r)]
+    opened = [{k: str(r.get(k, "")) for k in COLUMNS} for r in st["open"]]
+    return sorted(closed + opened, key=lambda r: r["czas"])
+
+
+def save_rows(root, rows, now_et, final=False):
+    write_journal(journal_path(root), rows)
+    st = read_state(state_path(root))
+    st["paper"] = True
+    st["open"] = [{k: r.get(k, "") for k in COLUMNS} for r in rows if is_open(r)]
+    st["last_step"] = now_et.strftime("%Y-%m-%d %H:%M")
+    if final:
+        st["final_report_day"] = now_et.date().isoformat()
+    write_state(state_path(root), st)
+
+
+# ---------------------------------------------------------------- sesja NYSE
+
+try:
+    from zoneinfo import ZoneInfo
+    NY = ZoneInfo("America/New_York")
+except Exception:              # brak bazy stref (np. Windows bez tzdata): reguła DST z trader-entry
+    NY = None
+FINAL_MINUTES = 45             # tyle po zamknięciu start jeszcze robi krok końcowy i raport
+
+
+def to_ny(now_utc):
+    """Naiwny UTC -> naiwny czas Nowego Jorku (strefa America/New_York)."""
+    if NY is None:
+        return entry.to_eastern(now_utc)
+    return now_utc.replace(tzinfo=datetime.timezone.utc).astimezone(NY).replace(tzinfo=None)
+
+
+def phase(now_utc):
+    """(faza, opis): closed (brak sesji), before, open, final (do 45 min po zamknięciu), after."""
+    et = to_ny(now_utc)
+    day = et.date()
+    if day.year not in entry.CALENDAR_YEARS:
+        return "closed", "kalendarz NYSE w trader-entry nie obejmuje %d: trzeba go uzupełnić" % day.year
+    ok, why = entry.trading_day(day)
+    if not ok:
+        return "closed", why
+    o, c = entry.session(day)
+    open_dt, close_dt = datetime.datetime.combine(day, o), datetime.datetime.combine(day, c)
+    if et < open_dt:
+        return "before", "przed otwarciem %s" % entry.hm(o)
+    if et < close_dt:
+        return "open", "sesja do %s" % entry.hm(c)
+    if et < close_dt + datetime.timedelta(minutes=FINAL_MINUTES):
+        return "final", "po zamknięciu %s" % entry.hm(c)
+    return "after", "po sesji"
+
+
+# ---------------------------------------------------------------- start z harmonogramu
+
+def _git(*args):
+    return subprocess.run(["git"] + list(args), cwd=PROJECT, capture_output=True, text=True)
+
+
+def commit_and_push(day, git=_git):
+    """Commit journal/news-bot i push. Przy odrzuconym push: jeden pull --rebase i jeszcze
+    jeden push. Bez force push. Zwraca opis; nieudany push = BotError."""
     git("add", "journal/news-bot")
     if git("diff", "--cached", "--quiet").returncode == 0:
-        return
-    git("commit", "-m", "news-bot: dziennik %s" % day)
-    for _ in range(3):
-        if git("pull", "--rebase").returncode == 0 and git("push").returncode == 0:
-            return
-        time.sleep(5)
-    print("push nie wyszedł")
+        return "bez zmian w journal/news-bot"
+    r = git("commit", "-m", "news-bot: dziennik %s" % day)
+    if r.returncode != 0:
+        raise BotError("commit nie wyszedł: %s" % (r.stderr or r.stdout).strip())
+    if git("push").returncode == 0:
+        return "commit i push"
+    r = git("pull", "--rebase")
+    if r.returncode != 0:
+        git("rebase", "--abort")
+        raise BotError("pull --rebase nie wyszedł: %s" % (r.stderr or r.stdout).strip())
+    r = git("push")
+    if r.returncode != 0:
+        raise BotError("push nie wyszedł po pull --rebase: %s" % (r.stderr or r.stdout).strip())
+    return "commit i push (po pull --rebase)"
 
 
-def loop(cfg, dmap, dry, commit, max_minutes, sleep=time.sleep):
-    started = entry.utc_now()
-    root = JOURNAL_DIR
-    rows = read_journal(journal_path(root))    # próba: kopia w pamięci przez całą pętlę
-    while True:
-        now = entry.utc_now()
-        et = entry.to_eastern(now)
-        sess = entry.session(et.date())
-        if not sess:
-            print("brak sesji dziś (%s), koniec" % et.date())
-            return
-        close = session_close_utc(et.date())
-        first = entry.eastern_to_utc(datetime.datetime.combine(et.date(), sess[0]) + datetime.timedelta(minutes=15, seconds=STEP_OFFSET))
-        if now < first:
-            print("czekam na pierwszy krok %s ET" % entry.to_eastern(first).strftime("%H:%M:%S"))
-            sleep((first - now).total_seconds())
-            continue
-        if not dry:
-            rows = read_journal(journal_path(root))
-        market, nf = fresh_inputs(dmap, now)
-        run_once(now, cfg, dmap, rows, market, nf, dry, root)
-        if commit and not dry:
-            git_commit(et.date())
-        nxt = next_slot(entry.utc_now(), int(cfg.get("step_minutes", 15)))
-        if nxt > close + datetime.timedelta(seconds=STEP_OFFSET) or \
-                (nxt - started).total_seconds() / 60 > max_minutes:
-            print("koniec pętli")
-            return
-        sleep(max(0, (nxt - entry.utc_now()).total_seconds()))
+def scheduled(now_utc, cfg, dmap, dry, commit, root=JOURNAL_DIR, inputs=None, git=_git):
+    """Krótki start (co 15 min): krok tylko w sesji NYSE; po zamknięciu jeden krok końcowy
+    z raportem dziennym. Zwraca fazę."""
+    ph, why = phase(now_utc)
+    day = to_ny(now_utc).date()
+    print("NYSE: %s (%s), %s ET" % (ph, why, to_ny(now_utc).strftime("%Y-%m-%d %H:%M")))
+    if ph in ("closed", "before", "after"):
+        return ph
+    st = read_state(state_path(root))
+    if ph == "final" and st.get("final_report_day") == day.isoformat():
+        print("raport końcowy %s już jest" % day)
+        return "done"
+    rows = load_rows(root)
+    market, nf = (inputs or fresh_inputs)(dmap, now_utc)
+    run_once(now_utc, cfg, dmap, rows, market, nf, dry, root, final=(ph == "final"))
+    if commit and not dry:
+        print(commit_and_push(day, git))
+    return ph
 
 
 def main(argv=None):
@@ -632,20 +728,20 @@ def main(argv=None):
     ap.add_argument("--dry-run", action="store_true", help="nic nie zapisuje")
     ap.add_argument("--now", help='czas NY, np. "2026-12-18 11:00" (tylko z --dry-run)')
     ap.add_argument("--replay", help="dzień sesji RRRR-MM-DD: wszystkie kroki co 15 min, bez zapisu")
-    ap.add_argument("--loop", action="store_true", help="krok co 15 min do końca sesji")
-    ap.add_argument("--commit", action="store_true", help="z --loop: commit i push journal/news-bot")
-    ap.add_argument("--max-minutes", type=int, default=350)
+    ap.add_argument("--scheduled", action="store_true",
+                    help="start z harmonogramu: krok tylko w sesji NYSE, po zamknięciu raport dzienny")
+    ap.add_argument("--commit", action="store_true", help="z --scheduled: commit i push journal/news-bot")
     a = ap.parse_args(argv)
     try:
         cfg = read_limits()
         dmap = domino.load_map(MAP)
         if a.now and not a.dry_run:
             raise BotError("--now tylko z --dry-run")
-        rows = read_journal(journal_path())
+        rows = load_rows()
         if a.replay:
             replay(datetime.date.fromisoformat(a.replay), cfg, dmap, rows)
-        elif a.loop:
-            loop(cfg, dmap, a.dry_run, a.commit, a.max_minutes)
+        elif a.scheduled:
+            scheduled(entry.parse_now(a.now) if a.now else entry.utc_now(), cfg, dmap, a.dry_run, a.commit)
         else:
             now = entry.parse_now(a.now) if a.now else entry.utc_now()
             market, nf = fresh_inputs(dmap, now)
