@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-19 17:03 (czas PL): news-bot: krótkie starty co 15 min, kontrola sesji NYSE, state.json
+
+- `news-bot.yml`: cron `*/15 13-21 * * 1-5` UTC + `workflow_dispatch` (dry_run domyślnie true, opcjonalnie `now`); concurrency `news-bot` bez nakładania; 1 krok na start (`--scheduled --commit`), limit 12 min.
+- Kod: faza sesji z America/New_York i kalendarza NYSE (święta, krótsze sesje); poza sesją nic nie robi; do 45 min po zamknięciu jeden krok końcowy z raportem dziennym (raz). Otwarte pozycje w `journal/news-bot/state.json` (commit bota); odrzucony push: jeden pull --rebase, bez force. Usunięta pętla `--loop`.
+- Actions: run 50508251824 (dry_run=true): TA-Lib 0.8.4 zainstalowany (61 funkcji CDL), sobota = closed, sukces. Run 50508359488 (dry_run, now 2026-12-18 11:00): pełny krok, wejście GD jak lokalnie, bez błędów danych, sukces.
+- Wcześniejszy run 50507301277 (push, stara wersja pliku z c2dd63e): błąd pliku workflow, 0 zadań; nowa wersja go nie powtarza.
+- Testy: 685 z 686 OK (51 w `test_news_bot.py`, nowe: godziny sesji lato/zima, święta, krótsza sesja, strefa, stan, push, krok końcowy); 1 błąd poza zmianą: `test_entry` HTTP 429 zależy od daty.
+- Uwaga: harmonogram jest WŁĄCZONY od tego pushu, pierwszy prawdziwy krok papierowy w pon 2026-12-21. Repo publiczne, minuty Actions bez opłat. GitHub może spóźniać starty.
+
+Gotowe dla koordynatora
+
 ## 2026-12-19 16:50 (czas PL): nowy news-bot papierowy (bot/news_bot/), tylko ręczny start
 
 - Nowe: `bot/news_bot/` (news_bot.py, domino.py, candles.py, feeds.py, limits.json, requirements.txt), `bot/news_map.json` (25 reguł: geopolityka, Fed, inflacja, surowce, cła, wyniki, analitycy; 69 spółek z S&P 500), `.github/workflows/news-bot.yml` (tylko workflow_dispatch), `journal/news-bot/trades.csv`. Bot ORB, raport tygodnia i backtesty bez zmian.
