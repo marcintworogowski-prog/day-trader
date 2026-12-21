@@ -1,0 +1,3 @@
+16:31 poza oknem wejść; otwarte: 0
+16:31 kontekst: SPY 731.54 (+0.57%), ^VIX 16.97 (-2.42%), CL=F 81.72 (+0.58%), GC=F 3634.70 (-1.17%), DX-Y.NYB 106.20 (-0.09%)
+16:31 koniec sesji: raport dzienny
