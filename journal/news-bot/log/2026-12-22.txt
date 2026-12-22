@@ -1,0 +1,32 @@
+14:50 AAPL: wiadomości w obie strony, pomijam
+14:50 AMZN: wiadomości w obie strony, pomijam
+14:50 BBY: wiadomości w obie strony, pomijam
+14:50 CCL: wiadomości w obie strony, pomijam
+14:50 COP: wiadomości w obie strony, pomijam
+14:50 CVX: wiadomości w obie strony, pomijam
+14:50 DAL: wiadomości w obie strony, pomijam
+14:50 DHI: wiadomości w obie strony, pomijam
+14:50 DLTR: wiadomości w obie strony, pomijam
+14:50 DVN: wiadomości w obie strony, pomijam
+14:50 EOG: wiadomości w obie strony, pomijam
+14:50 F: wiadomości w obie strony, pomijam
+14:50 GM: wiadomości w obie strony, pomijam
+14:50 HAL: wiadomości w obie strony, pomijam
+14:50 LEN: wiadomości w obie strony, pomijam
+14:50 META: wiadomości w obie strony, pomijam
+14:50 NCLH: wiadomości w obie strony, pomijam
+14:50 NEM: wiadomości w obie strony, pomijam
+14:50 NFLX: wiadomości w obie strony, pomijam
+14:50 NUE: wiadomości w obie strony, pomijam
+14:50 OXY: wiadomości w obie strony, pomijam
+14:50 PHM: wiadomości w obie strony, pomijam
+14:50 QCOM: wiadomości w obie strony, pomijam
+14:50 RCL: wiadomości w obie strony, pomijam
+14:50 SLB: wiadomości w obie strony, pomijam
+14:50 STLD: wiadomości w obie strony, pomijam
+14:50 TGT: wiadomości w obie strony, pomijam
+14:50 TSLA: wiadomości w obie strony, pomijam
+14:50 UAL: wiadomości w obie strony, pomijam
+14:50 XOM: wiadomości w obie strony, pomijam
+14:50 wiadomości w oknie: 639, kandydaci: 17, wejścia: 0
+14:50 kontekst: SPY 727.64 (-0.52%), ^VIX 17.44 (+2.59%), CL=F 84.42 (+3.03%), GC=F 3613.30 (-0.62%), DX-Y.NYB 106.12 (-0.03%)
