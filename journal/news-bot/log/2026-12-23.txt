@@ -1,0 +1,31 @@
+14:29 AAPL: wiadomości w obie strony, pomijam
+14:29 AMZN: wiadomości w obie strony, pomijam
+14:29 BBY: wiadomości w obie strony, pomijam
+14:29 CCL: wiadomości w obie strony, pomijam
+14:29 COP: wiadomości w obie strony, pomijam
+14:29 CVX: wiadomości w obie strony, pomijam
+14:29 DAL: wiadomości w obie strony, pomijam
+14:29 DHI: wiadomości w obie strony, pomijam
+14:29 DLTR: wiadomości w obie strony, pomijam
+14:29 DVN: wiadomości w obie strony, pomijam
+14:29 EOG: wiadomości w obie strony, pomijam
+14:29 F: wiadomości w obie strony, pomijam
+14:29 GM: wiadomości w obie strony, pomijam
+14:29 HAL: wiadomości w obie strony, pomijam
+14:29 LEN: wiadomości w obie strony, pomijam
+14:29 META: wiadomości w obie strony, pomijam
+14:29 NCLH: wiadomości w obie strony, pomijam
+14:29 NFLX: wiadomości w obie strony, pomijam
+14:29 NUE: wiadomości w obie strony, pomijam
+14:29 OXY: wiadomości w obie strony, pomijam
+14:29 PHM: wiadomości w obie strony, pomijam
+14:29 RCL: wiadomości w obie strony, pomijam
+14:29 SLB: wiadomości w obie strony, pomijam
+14:29 STLD: wiadomości w obie strony, pomijam
+14:29 TGT: wiadomości w obie strony, pomijam
+14:29 TSLA: wiadomości w obie strony, pomijam
+14:29 UAL: wiadomości w obie strony, pomijam
+14:29 XOM: wiadomości w obie strony, pomijam
+14:29 WEJŚCIE QCOM sprzedaż krótka 0.3852 szt. po 162.23, stop 162.66, cel 161.37 | Trump signals veto on chip export controls, warns of trade war
+14:29 wiadomości w oknie: 643, kandydaci: 19, wejścia: 1
+14:29 kontekst: SPY 732.60 (+0.15%), ^VIX 15.82 (-6.94%), CL=F 80.85 (-4.14%), GC=F 3622.20 (+0.41%), DX-Y.NYB 106.35 (+0.18%)
