@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-25 23:52 (czas PL): news-bot: pętla co 15 min w jednym zadaniu, zapasowe starty, licznik kroków
+
+- `news-bot.yml` + `news_bot.py --loop`: czeka na otwarcie (do 90 min), krok co 15 min z commitem i pushem, po zamknięciu krok końcowy z raportem (raz), koniec najpóźniej po 340 min (limit zadania 350). Cron `7,37 13-20 * * 1-5` UTC, zapasowy start czeka w kolejce `news-bot`; brak kroku, gdy ostatni był mniej niż 10 min temu.
+- Raport dnia: "kroki dziś: X z Y oczekiwanych" (Y = 27, w krótszej sesji 15). Próby mają osobną grupę `news-bot-dry`, żeby nie wypchnęły z kolejki zapasowego startu.
+- Strategia, `news_map.json`, `limits.json` i pozycja QCOM w state.json bez zmian.
+- Testy: 703 z 704 OK (69 w `test_news_bot.py`, 18 nowych); 1 znany błąd poza zmianą: `test_entry` HTTP 429 zależy od daty.
+- Actions: run 51859991594 (dry_run=true): sukces, NYSE zamknięta (święto), 0 kroków. Run 51859996588 (dry_run, now 2026-12-24 12:15): 4 kroki, raport końcowy, 0 błędów.
+- Niepewne: w dniach 21-25.12 pierwszy start w sesji przychodził dopiero 19:13-19:50 UTC. Jeśli nowy cron też się tak spóźni, pętla obejmie tylko koniec sesji; pokaże to licznik w pon 2026-12-28. Prawdziwa pętla z pushem nie działała jeszcze na Actions.
+- QCOM: w próbie stop (162.66) był już trafiony, więc w poniedziałek pierwszy krok zapewne zamknie pozycję (ok. -0,20 $).
+
+Gotowe dla koordynatora
+
 ## 2026-12-19 17:03 (czas PL): news-bot: krótkie starty co 15 min, kontrola sesji NYSE, state.json
 
 - `news-bot.yml`: cron `*/15 13-21 * * 1-5` UTC + `workflow_dispatch` (dry_run domyślnie true, opcjonalnie `now`); concurrency `news-bot` bez nakładania; 1 krok na start (`--scheduled --commit`), limit 12 min.
