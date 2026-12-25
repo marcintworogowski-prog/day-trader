@@ -77,14 +77,20 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 - Dziennik `journal/news-bot/trades.csv` (wszystkie transakcje), otwarte pozycje
   w `journal/news-bot/state.json` (nadrzędny dla otwartych; commit bota), log
   `journal/news-bot/log/`, raport dnia `journal/news-bot/raport/RRRR-MM-DD.md` (z SPY).
-- Próba: `python bot/news_bot/news_bot.py --scheduled --dry-run --now "2026-12-18 11:00"`,
+- Próba: `python bot/news_bot/news_bot.py --scheduled --dry-run --now "2026-12-18 11:00"` (jeden krok),
+  `python bot/news_bot/news_bot.py --loop --dry-run --now "2026-12-24 12:15"` (pętla bez czekania, na kopii),
   powtórka sesji: `python bot/news_bot/news_bot.py --replay 2026-12-18`.
-- `.github/workflows/news-bot.yml`: krótkie starty, cron `*/15 13-21 * * 1-5` UTC,
-  jeden krok (`--scheduled --commit`). Kod sam sprawdza sesję NYSE (America/New_York,
-  święta, krótsze sesje); pierwszy start do 45 min po zamknięciu robi krok końcowy
-  i raport dzienny (raz). Concurrency `news-bot` bez nakładania. Push odrzucony:
-  jeden `pull --rebase` i ponowny push, bez force. Ręcznie: `workflow_dispatch`
-  z `dry_run` (domyślnie true) i `now`. Testy: `repo/tests/test_news_bot.py`.
+- `.github/workflows/news-bot.yml`: pętla w jednym zadaniu (`--loop --commit`), cron
+  `7,37 13-20 * * 1-5` UTC. Start do 90 min przed otwarciem czeka na otwarcie, w sesji krok
+  co 15 min (kwadrans + 40 s) z commitem i pushem po każdym, po zamknięciu (do 45 min) krok
+  końcowy i raport dzienny (raz). Kończy się sama najpóźniej po 340 min (limit zadania 350).
+  Zapasowy start czeka w kolejce `concurrency` `news-bot` i przejmuje; nie robi kroku, gdy
+  `last_step` w state.json ma mniej niż 10 min. Kod sam sprawdza sesję NYSE (America/New_York,
+  święta, krótsze sesje). Push odrzucony: jeden `pull --rebase` i ponowny push, bez force.
+  Ręcznie: `workflow_dispatch` z `dry_run` (domyślnie true, osobna grupa `news-bot-dry`)
+  i `now`. Testy: `repo/tests/test_news_bot.py`.
+- Raport dnia ma linię "kroki dziś: X z Y oczekiwanych": kwadranse z krokiem (`steps`
+  w state.json), Y = 27 w pełnej sesji (26 kwadransów + krok końcowy), 15 w krótszej.
 
 ## Raporty i STATUS.md (stała zasada)
 

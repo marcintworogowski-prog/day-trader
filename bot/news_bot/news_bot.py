@@ -5,7 +5,14 @@
     python bot/news_bot/news_bot.py --dry-run                          # jeden krok, bez zapisu
     python bot/news_bot/news_bot.py --dry-run --now "2026-12-18 11:00" # krok w danym czasie NY
     python bot/news_bot/news_bot.py --replay 2026-12-18                # cała sesja co 15 min, bez zapisu
-    python bot/news_bot/news_bot.py --scheduled [--commit]             # start z harmonogramu (co 15 min)
+    python bot/news_bot/news_bot.py --scheduled [--commit]             # jeden krok, tylko w sesji NYSE
+    python bot/news_bot/news_bot.py --loop --commit                    # pętla (GitHub Actions): krok co 15 min
+    python bot/news_bot/news_bot.py --loop --dry-run --now "2026-12-24 12:15"  # próba pętli bez czekania, na kopii
+
+Pętla: start do 90 min przed otwarciem czeka na otwarcie; w sesji krok co 15 min
+(pełny kwadrans + 40 s), po każdym commit i push; po zamknięciu krok końcowy z raportem
+dnia i koniec. Sama kończy się najpóźniej po 340 min, dalej przejmuje następny start
+z kolejki. Nowy start nie robi kroku, gdy ostatni był mniej niż 10 min temu.
 
 Krok: (1) wyjścia otwartych pozycji (stop / cel / maks. 5 sesji) na świecach 15m,
 (2) wiadomości z RSS -> mapa domina (bot/news_map.json) -> spółki z kierunkiem,
@@ -23,14 +30,19 @@ otwarcia za stopem albo celem: wykonanie po cenie otwarcia.
 """
 
 import argparse
+import contextlib
 import csv
 import datetime
 import importlib.util
 import io
 import json
 import os
+import shutil
 import subprocess
 import sys
+import tempfile
+import time
+import traceback
 import urllib.parse
 from decimal import Decimal, ROUND_CEILING, ROUND_DOWN, ROUND_FLOOR
 
@@ -59,10 +71,18 @@ INTERVAL_SEC = {"15m": 900, "1h": 3600}
 RANGES = {"15m": "1mo", "1h": "3mo", "1d": "1y"}
 CENT = Decimal("0.01")
 STEP_OFFSET = 40          # sekund po pełnych 15 minutach
+STEP_SEC = 15 * 60        # odstęp kroków pętli
+LOOP_MINUTES = 340        # pętla kończy się sama (limit zadania w workflow: 350 min)
+WAIT_OPEN_MINUTES = 90    # tyle najwyżej start czeka na otwarcie
+MIN_GAP_MINUTES = 10      # nowy start nie dubluje kroku młodszego niż to
 
 
 class BotError(Exception):
     pass
+
+
+class PushError(BotError):
+    """Krok zapisany lokalnie, ale commit nie trafił na GitHuba."""
 
 
 # ---------------------------------------------------------------- limity
@@ -453,7 +473,7 @@ def spy_change(market, start_day, end_utc):
     return (last / base - 1) * 100
 
 
-def report(rows, day, now_utc, cfg, market, context, final=False):
+def report(rows, day, now_utc, cfg, market, context, final=False, steps=None):
     budget = float(cfg["budget_usd"])
     closed_today = [r for r in rows if r.get("czas_wyjscia", "").startswith(day.isoformat())]
     opened_today = [r for r in rows if r["czas"].startswith(day.isoformat())]
@@ -479,6 +499,8 @@ def report(rows, day, now_utc, cfg, market, context, final=False):
            "",
            "Zamknięte dziś: %d, otwarte dziś: %d, otwarte teraz: %d z %d." % (
                len(closed_today), len(opened_today), len(open_now), cfg["max_positions"]), ""]
+    if steps is not None:
+        out.extend(["kroki dziś: %d z %d oczekiwanych" % (steps, len(expected_slots(day))), ""])
 
     def table(title, items, with_exit):
         out.extend(["## " + title, ""])
@@ -537,12 +559,13 @@ def run_once(now_utc, cfg, dmap, rows, market, newsfeed, dry, root=JOURNAL_DIR, 
         log("koniec sesji: raport dzienny")
     if not dry and entry.session(now_et.date()):
         save_rows(root, rows, now_et, final)
+        steps = len(steps_done(read_state(state_path(root)), now_et.date()))
         os.makedirs(os.path.join(root, "log"), exist_ok=True)
         with open(os.path.join(root, "log", now_et.date().isoformat() + ".txt"), "a", encoding="utf-8") as fh:
             fh.write("\n".join(lines) + "\n")
         os.makedirs(os.path.join(root, "raport"), exist_ok=True)
         with open(os.path.join(root, "raport", now_et.date().isoformat() + ".md"), "w", encoding="utf-8") as fh:
-            fh.write(report(rows, now_et.date(), now_utc, cfg, market, ctx, final))
+            fh.write(report(rows, now_et.date(), now_utc, cfg, market, ctx, final, steps))
     return results
 
 
@@ -584,7 +607,7 @@ def state_path(root=JOURNAL_DIR):
 
 
 def empty_state():
-    return {"paper": True, "open": [], "last_step": "", "final_report_day": ""}
+    return {"paper": True, "open": [], "last_step": "", "final_report_day": "", "steps_day": "", "steps": []}
 
 
 def read_state(path):
@@ -636,7 +659,43 @@ def save_rows(root, rows, now_et, final=False):
     st["last_step"] = now_et.strftime("%Y-%m-%d %H:%M")
     if final:
         st["final_report_day"] = now_et.date().isoformat()
+    slot = step_slot(now_et, final)
+    if slot:
+        st["steps"] = sorted(set(steps_done(st, now_et.date())) | {slot})
+        st["steps_day"] = now_et.date().isoformat()
     write_state(state_path(root), st)
+
+
+# ---------------------------------------------------------------- licznik kroków
+
+def expected_slots(day):
+    """Kwadranse, w których sesja powinna mieć krok: od otwarcia co 15 min i krok końcowy
+    o zamknięciu (pełna sesja 27, krótsza do 13:00: 15). Bez sesji: pusta lista."""
+    sess = entry.session(day)
+    if not sess:
+        return []
+    t, close = (datetime.datetime.combine(day, x) for x in sess)
+    out = []
+    while t <= close:
+        out.append(t.strftime("%H:%M"))
+        t += datetime.timedelta(seconds=STEP_SEC)
+    return out
+
+
+def step_slot(now_et, final=False):
+    """Kwadrans, do którego należy krok (krok końcowy = godzina zamknięcia), albo None poza sesją.
+    Dwa kroki w jednym kwadransie liczą się raz."""
+    slots = expected_slots(now_et.date())
+    if not slots:
+        return None
+    if final:
+        return slots[-1]
+    slot = now_et.replace(minute=now_et.minute // 15 * 15).strftime("%H:%M")
+    return slot if slot in slots[:-1] else None
+
+
+def steps_done(st, day):
+    return list(st.get("steps") or []) if st.get("steps_day") == day.isoformat() else []
 
 
 # ---------------------------------------------------------------- sesja NYSE
@@ -691,21 +750,25 @@ def commit_and_push(day, git=_git):
     r = git("commit", "-m", "news-bot: dziennik %s" % day)
     if r.returncode != 0:
         raise BotError("commit nie wyszedł: %s" % (r.stderr or r.stdout).strip())
+    return push(git)
+
+
+def push(git=_git):
     if git("push").returncode == 0:
         return "commit i push"
     r = git("pull", "--rebase")
     if r.returncode != 0:
         git("rebase", "--abort")
-        raise BotError("pull --rebase nie wyszedł: %s" % (r.stderr or r.stdout).strip())
+        raise PushError("pull --rebase nie wyszedł: %s" % (r.stderr or r.stdout).strip())
     r = git("push")
     if r.returncode != 0:
-        raise BotError("push nie wyszedł po pull --rebase: %s" % (r.stderr or r.stdout).strip())
+        raise PushError("push nie wyszedł po pull --rebase: %s" % (r.stderr or r.stdout).strip())
     return "commit i push (po pull --rebase)"
 
 
 def scheduled(now_utc, cfg, dmap, dry, commit, root=JOURNAL_DIR, inputs=None, git=_git):
-    """Krótki start (co 15 min): krok tylko w sesji NYSE; po zamknięciu jeden krok końcowy
-    z raportem dziennym. Zwraca fazę."""
+    """Jeden krok, tylko w sesji NYSE; po zamknięciu jeden krok końcowy z raportem dziennym.
+    Zwraca fazę ("done": raport końcowy już był)."""
     ph, why = phase(now_utc)
     day = to_ny(now_utc).date()
     print("NYSE: %s (%s), %s ET" % (ph, why, to_ny(now_utc).strftime("%Y-%m-%d %H:%M")))
@@ -719,8 +782,137 @@ def scheduled(now_utc, cfg, dmap, dry, commit, root=JOURNAL_DIR, inputs=None, gi
     market, nf = (inputs or fresh_inputs)(dmap, now_utc)
     run_once(now_utc, cfg, dmap, rows, market, nf, dry, root, final=(ph == "final"))
     if commit and not dry:
-        print(commit_and_push(day, git))
+        print(commit_and_push(to_ny(now_utc).strftime("%Y-%m-%d %H:%M"), git))
     return ph
+
+
+# ---------------------------------------------------------------- pętla
+
+def next_slot(last_utc):
+    """Następny krok po kroku z `last_utc`: początek kolejnego kwadransa + 40 s (naiwny UTC)."""
+    return entry.utc_of(entry.ts_of(last_utc) // STEP_SEC * STEP_SEC + STEP_SEC + STEP_OFFSET)
+
+
+def recent_step(st, now_utc):
+    """Czas UTC ostatniego kroku ze stanu, gdy był mniej niż 10 min temu, inaczej None."""
+    try:
+        last = datetime.datetime.strptime(st.get("last_step") or "", "%Y-%m-%d %H:%M")
+    except ValueError:
+        return None
+    age = to_ny(now_utc) - last
+    if datetime.timedelta(0) <= age < datetime.timedelta(minutes=MIN_GAP_MINUTES):
+        return now_utc - age
+    return None
+
+
+def loop(cfg, dmap, commit, root=JOURNAL_DIR, inputs=None, git=_git, clock=entry.utc_now, sleep=time.sleep,
+         max_minutes=LOOP_MINUTES):
+    """Pętla jednego uruchomienia. Zwraca (liczba kroków, liczba błędów, powód końca)."""
+    deadline = clock() + datetime.timedelta(minutes=max_minutes)
+    steps = errors = 0
+    first, unpushed = True, False
+    while True:
+        now = clock()
+        ph, why = phase(now)
+        if ph in ("closed", "after"):
+            end = "NYSE: %s (%s)" % (ph, why)
+            break
+        if ph == "before":
+            opens = entry.eastern_to_utc(datetime.datetime.combine(
+                to_ny(now).date(), entry.session(to_ny(now).date())[0]))
+            if opens - now > datetime.timedelta(minutes=WAIT_OPEN_MINUTES):
+                end = "do otwarcia ponad %d min, przejmie następny start" % WAIT_OPEN_MINUTES
+                break
+            print("czekam na otwarcie %s ET" % to_ny(opens).strftime("%H:%M"), flush=True)
+            slot = opens + datetime.timedelta(seconds=STEP_OFFSET)
+        else:
+            last = recent_step(read_state(state_path(root)), now) if first and ph == "open" else None
+            if last:
+                print("ostatni krok %s ET był mniej niż %d min temu, nie dubluję" % (
+                    to_ny(last).strftime("%H:%M"), MIN_GAP_MINUTES), flush=True)
+                slot = max(next_slot(last), last + datetime.timedelta(minutes=MIN_GAP_MINUTES))
+            else:
+                try:
+                    done = scheduled(now, cfg, dmap, False, commit, root, inputs, git)
+                    steps += done != "done"
+                    unpushed = False
+                except PushError as e:       # krok jest zapisany lokalnie, wypchnie go następny
+                    steps += 1
+                    unpushed = True
+                    print("BŁĄD: %s" % e, flush=True)
+                except Exception as e:       # jeden zły krok nie kończy pętli
+                    errors += 1
+                    print("BŁĄD kroku: %s" % e, flush=True)
+                    if not isinstance(e, BotError):
+                        traceback.print_exc()
+                if ph == "final" and read_state(state_path(root))["final_report_day"] == to_ny(now).date().isoformat():
+                    end = "sesja zakończona, raport dzienny gotowy"
+                    break
+                slot = next_slot(now)
+        first = False
+        if max(slot, clock()) > deadline:
+            end = "limit %d min, dalej przejmie następny start" % max_minutes
+            break
+        wait = (slot - clock()).total_seconds()
+        if wait > 0:
+            print("następny krok %s ET" % to_ny(slot).strftime("%H:%M:%S"), flush=True)
+            sleep(wait)
+    if unpushed:                             # ostatnia szansa, żeby stan nie zginął z maszyną
+        sleep(30)
+        try:
+            print(push(git))
+        except PushError as e:
+            errors += 1
+            print("BŁĄD: %s" % e)
+    print("PĘTLA koniec: %s. Kroki: %d, błędy: %d." % (end, steps, errors), flush=True)
+    return steps, errors, end
+
+
+class SimClock:
+    """Udawany zegar próby: sen przesuwa czas, nic nie czeka."""
+
+    def __init__(self, now_utc):
+        self.now = now_utc
+
+    def __call__(self):
+        return self.now
+
+    def sleep(self, seconds):
+        self.now += datetime.timedelta(seconds=seconds)
+
+
+@contextlib.contextmanager
+def journal_copy(root=JOURNAL_DIR):
+    """Kopia trades.csv i state.json w folderze tymczasowym (próba nie rusza dziennika)."""
+    tmp = tempfile.mkdtemp()
+    try:
+        for path in (journal_path(root), state_path(root)):
+            if os.path.exists(path):
+                shutil.copy(path, tmp)
+        yield tmp
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def loop_dry_run(start_utc, cfg, dmap, inputs=None, src=JOURNAL_DIR):
+    """Próba pętli od `start_utc`: udawany zegar, kopia dziennika, bez commita. Dane rynkowe
+    i wiadomości pobierane raz."""
+    got = []
+
+    def once(dm, now):
+        if not got:
+            got.append((inputs or fresh_inputs)(dm, now))
+        return got[0]
+
+    clock = SimClock(start_utc)
+    with journal_copy(src) as tmp:
+        print("PRÓBA pętli na kopii dziennika: bez czekania, bez zapisu i bez commita.")
+        res = loop(cfg, dmap, False, tmp, once, None, clock, clock.sleep)
+        path = os.path.join(tmp, "raport", to_ny(clock()).date().isoformat() + ".md")
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as fh:
+                print("=== raport próby\n" + fh.read())
+    return res
 
 
 def main(argv=None):
@@ -729,8 +921,11 @@ def main(argv=None):
     ap.add_argument("--now", help='czas NY, np. "2026-12-18 11:00" (tylko z --dry-run)')
     ap.add_argument("--replay", help="dzień sesji RRRR-MM-DD: wszystkie kroki co 15 min, bez zapisu")
     ap.add_argument("--scheduled", action="store_true",
-                    help="start z harmonogramu: krok tylko w sesji NYSE, po zamknięciu raport dzienny")
-    ap.add_argument("--commit", action="store_true", help="z --scheduled: commit i push journal/news-bot")
+                    help="jeden krok, tylko w sesji NYSE; po zamknięciu raport dzienny")
+    ap.add_argument("--loop", action="store_true",
+                    help="pętla: czeka na otwarcie (do 90 min), krok co 15 min, raport po sesji, maks. 340 min; "
+                         "z --dry-run bez --now tylko jeden krok")
+    ap.add_argument("--commit", action="store_true", help="z --scheduled / --loop: commit i push journal/news-bot")
     a = ap.parse_args(argv)
     try:
         cfg = read_limits()
@@ -740,7 +935,11 @@ def main(argv=None):
         rows = load_rows()
         if a.replay:
             replay(datetime.date.fromisoformat(a.replay), cfg, dmap, rows)
-        elif a.scheduled:
+        elif a.loop and not a.dry_run:
+            return 2 if loop(cfg, dmap, a.commit)[1] else 0
+        elif a.loop and a.now:
+            return 2 if loop_dry_run(entry.parse_now(a.now), cfg, dmap)[1] else 0
+        elif a.scheduled or a.loop:
             scheduled(entry.parse_now(a.now) if a.now else entry.utc_now(), cfg, dmap, a.dry_run, a.commit)
         else:
             now = entry.parse_now(a.now) if a.now else entry.utc_now()

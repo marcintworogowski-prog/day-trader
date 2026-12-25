@@ -1,15 +1,16 @@
 name: news-bot
 
 # TYLKO PAPIER: bez brokera, bez kluczy API, bez sekretów.
-# Krótkie starty co 15 min, pon-pt 13:00-21:45 UTC (obejmuje sesję NYSE w czasie
-# letnim i zimowym). Bot sam sprawdza w kodzie, czy NYSE jest otwarta (strefa
-# America/New_York, święta i krótsze sesje z kalendarza trader-entry): poza sesją
-# kończy się bez zmian, a pierwszy start po zamknięciu robi krok końcowy i raport
-# dzienny. Stan otwartych pozycji: journal/news-bot/state.json, zapisywany
-# commitem bota. GitHub potrafi spóźnić albo pominąć start.
+# Jeden start = pętla do 340 min (bot/news_bot/news_bot.py --loop): przed otwarciem NYSE
+# czeka (do 90 min), w sesji robi krok co 15 min z commitem i pushem, po zamknięciu krok
+# końcowy z raportem dziennym i koniec. Bot sam sprawdza sesję (America/New_York, święta,
+# krótsze sesje); w dzień bez sesji i po sesji kończy się od razu.
+# GitHub opóźnia i pomija starty z harmonogramu, dlatego jest ich dużo, poza pełnymi
+# kwadransami: zapasowy start czeka w kolejce concurrency i przejmuje po końcu pętli.
+# W kolejce mieści się jeden start, nowszy zastępuje starszy (ten ma wtedy "cancelled").
 on:
   schedule:
-    - cron: "*/15 13-21 * * 1-5"
+    - cron: "7,37 13-20 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -17,7 +18,7 @@ on:
         type: boolean
         default: true
       now:
-        description: 'Tylko z próbą: udawany czas NY "RRRR-MM-DD HH:MM" (puste = teraz)'
+        description: 'Tylko z próbą: cała pętla od tego czasu NY "RRRR-MM-DD HH:MM", bez czekania (puste = jeden krok teraz)'
         type: string
         default: ""
 
@@ -25,14 +26,15 @@ permissions:
   contents: write
 
 concurrency:
-  # jeden start naraz; następny czeka, zamiast nakładać się na trwający
-  group: news-bot
+  # jedna pętla naraz; następny start czeka na jej koniec. Próba ma osobną grupę, żeby
+  # nie wypchnęła z kolejki zapasowego startu
+  group: news-bot${{ inputs.dry_run && '-dry' || '' }}
   cancel-in-progress: false
 
 jobs:
-  step:
+  loop:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v5
         with:
@@ -48,16 +50,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      - name: News-bot, jeden krok
+      - name: News-bot, pętla (krok co 15 min)
         env:
-          # start z harmonogramu nie ma wejść: dry_run puste = prawdziwy krok papierowy
+          # start z harmonogramu nie ma wejść: dry_run puste = prawdziwa pętla papierowa
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
           NOW: ${{ inputs.now }}
+          PYTHONUNBUFFERED: "1"
         run: |
           if [ -n "$DRY_RUN" ]; then
-            args=(--scheduled --dry-run)
+            args=(--loop --dry-run)
             if [ -n "$NOW" ]; then args+=(--now "$NOW"); fi
             python bot/news_bot/news_bot.py "${args[@]}"
           else
-            python bot/news_bot/news_bot.py --scheduled --commit
+            python bot/news_bot/news_bot.py --loop --commit
           fi
