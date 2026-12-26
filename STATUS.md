@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-26 09:29 (czas PL): news-bot: ponowna kontrola pętli co 15 min, bez zmian w kodzie
+
+- To samo polecenie przyszło drugi raz; zmiana jest w repo od 2026-12-25 (`dfecac9`). Sprawdzone punkt po punkcie: zgodna z poleceniem, nic nie trzeba było poprawiać.
+- Strategia, `news_map.json`, `limits.json` i pozycja QCOM bez zmian.
+- Testy: 703 z 704 OK; 1 znany błąd poza news-botem: `test_entry` HTTP 429 zależy od daty.
+- Actions: run 51921893611 (dry_run=true): sukces, sobota = NYSE zamknięta, 0 kroków. Pełna próba pętli to nadal run 51859996588 z 25.12 (4 kroki, 0 błędów).
+- Niepewne: prawdziwa pętla z pushem ruszy pierwszy raz w pon 2026-12-28. Starty z harmonogramu 21-25.12 przychodziły najwcześniej o 19:13 UTC; przy takim spóźnieniu pętla obejmie tylko ostatnie ok. 2 h sesji.
+- Do decyzji: workflow `paper-bot` (bot ORB) jest na GitHubie wyłączony ręcznie. Czy tak ma być?
+
+Gotowe dla koordynatora
+
 ## 2026-12-25 21:34 ET: raport tygodnia (automat)
 
 - Plik `journal/raport/2026-12-25.md`, Issue "Raport tygodnia 2026-12-25".
