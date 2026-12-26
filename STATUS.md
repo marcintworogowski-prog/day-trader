@@ -2,6 +2,16 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-25 21:34 ET: raport tygodnia (automat)
+
+- Plik `journal/raport/2026-12-25.md`, Issue "Raport tygodnia 2026-12-25".
+- Tydzień: 0 transakcji, $0.00 (+0.00%), SPY +1.77%. Od startu: 51 transakcji, -$183.97 (-3.68%).
+- Dni sesji bez problemów technicznych: 0 z 4.
+- Do decyzji: Pętla nie działała przed 9:30 w 4 z 4 dni sesji (2026-12-21: pierwszy krok brak, 2026-12-22: pierwszy krok brak, 2026-12-23: pierwszy krok brak, 2026-12-24: pierwszy krok brak).
+- Do decyzji: Tydzień +0.00% wobec SPY +1.77%.
+
+Gotowe dla koordynatora
+
 ## 2026-12-25 23:52 (czas PL): news-bot: pętla co 15 min w jednym zadaniu, zapasowe starty, licznik kroków
 
 - `news-bot.yml` + `news_bot.py --loop`: czeka na otwarcie (do 90 min), krok co 15 min z commitem i pushem, po zamknięciu krok końcowy z raportem (raz), koniec najpóźniej po 340 min (limit zadania 350). Cron `7,37 13-20 * * 1-5` UTC, zapasowy start czeka w kolejce `news-bot`; brak kroku, gdy ostatni był mniej niż 10 min temu.
