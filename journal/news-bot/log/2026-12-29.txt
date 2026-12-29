@@ -34,3 +34,35 @@
 09:45 WEJŚCIE LHX kupno 0.2283 szt. po 273.70, stop 272.18, cel 276.74 | Gaza's recorded war death toll reaches 75,000 as civilians continue to be killed
 09:45 wiadomości w oknie: 552, kandydaci: 15, wejścia: 1
 09:45 kontekst: SPY 738.39 (-0.03%), ^VIX 15.47 (+0.26%), CL=F 80.02 (+0.16%), GC=F 3592.50 (-0.29%), DX-Y.NYB 106.33 (-0.06%)
+10:00 AAPL: wiadomości w obie strony, pomijam
+10:00 AMZN: wiadomości w obie strony, pomijam
+10:00 AVGO: wiadomości w obie strony, pomijam
+10:00 BBY: wiadomości w obie strony, pomijam
+10:00 C: wiadomości w obie strony, pomijam
+10:00 CCL: wiadomości w obie strony, pomijam
+10:00 COP: wiadomości w obie strony, pomijam
+10:00 CVX: wiadomości w obie strony, pomijam
+10:00 DAL: wiadomości w obie strony, pomijam
+10:00 DHI: wiadomości w obie strony, pomijam
+10:00 DLTR: wiadomości w obie strony, pomijam
+10:00 DVN: wiadomości w obie strony, pomijam
+10:00 EOG: wiadomości w obie strony, pomijam
+10:00 F: wiadomości w obie strony, pomijam
+10:00 GM: wiadomości w obie strony, pomijam
+10:00 HAL: wiadomości w obie strony, pomijam
+10:00 LEN: wiadomości w obie strony, pomijam
+10:00 META: wiadomości w obie strony, pomijam
+10:00 NCLH: wiadomości w obie strony, pomijam
+10:00 NFLX: wiadomości w obie strony, pomijam
+10:00 NUE: wiadomości w obie strony, pomijam
+10:00 OXY: wiadomości w obie strony, pomijam
+10:00 PHM: wiadomości w obie strony, pomijam
+10:00 RCL: wiadomości w obie strony, pomijam
+10:00 SLB: wiadomości w obie strony, pomijam
+10:00 STLD: wiadomości w obie strony, pomijam
+10:00 TGT: wiadomości w obie strony, pomijam
+10:00 TSLA: wiadomości w obie strony, pomijam
+10:00 UAL: wiadomości w obie strony, pomijam
+10:00 XOM: wiadomości w obie strony, pomijam
+10:00 wiadomości w oknie: 565, kandydaci: 14, wejścia: 0
+10:00 kontekst: SPY 738.36 (-0.03%), ^VIX 15.48 (+0.32%), CL=F 80.27 (+0.48%), GC=F 3589.20 (-0.39%), DX-Y.NYB 106.43 (+0.03%)
