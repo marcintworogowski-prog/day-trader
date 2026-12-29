@@ -288,3 +288,6 @@
 11:45 WEJŚCIE RTX kupno 0.2982 szt. po 209.53, stop 209.07, cel 210.45 | Rezaei Says Cuba Strike Reveals US 'Despair' Over Iran War
 11:45 wiadomości w oknie: 607, kandydaci: 12, wejścia: 1
 11:45 kontekst: SPY 736.68 (-0.26%), ^VIX 15.62 (+1.23%), CL=F 79.61 (-0.35%), GC=F 3571.30 (-0.88%), DX-Y.NYB 106.66 (+0.25%)
+12:00 komplet pozycji (4), bez nowych wejść
+12:00 kontekst: SPY 736.50 (-0.28%), ^VIX 15.59 (+1.04%), CL=F 79.61 (-0.35%), GC=F 3569.20 (-0.94%), DX-Y.NYB 106.67 (+0.26%)
+12:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
