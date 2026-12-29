@@ -190,3 +190,36 @@
 11:00 wiadomości w oknie: 541, kandydaci: 14, wejścia: 0
 11:00 kontekst: SPY 736.37 (-0.30%), ^VIX 15.56 (+0.84%), CL=F 80.07 (+0.23%), GC=F 3573.30 (-0.83%), DX-Y.NYB 106.45 (+0.05%)
 11:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
+11:15 AAPL: wiadomości w obie strony, pomijam
+11:15 AMZN: wiadomości w obie strony, pomijam
+11:15 AVGO: wiadomości w obie strony, pomijam
+11:15 BBY: wiadomości w obie strony, pomijam
+11:15 C: wiadomości w obie strony, pomijam
+11:15 CCL: wiadomości w obie strony, pomijam
+11:15 COP: wiadomości w obie strony, pomijam
+11:15 CVX: wiadomości w obie strony, pomijam
+11:15 DAL: wiadomości w obie strony, pomijam
+11:15 DHI: wiadomości w obie strony, pomijam
+11:15 DLTR: wiadomości w obie strony, pomijam
+11:15 DVN: wiadomości w obie strony, pomijam
+11:15 EOG: wiadomości w obie strony, pomijam
+11:15 F: wiadomości w obie strony, pomijam
+11:15 GM: wiadomości w obie strony, pomijam
+11:15 HAL: wiadomości w obie strony, pomijam
+11:15 LEN: wiadomości w obie strony, pomijam
+11:15 META: wiadomości w obie strony, pomijam
+11:15 NCLH: wiadomości w obie strony, pomijam
+11:15 NFLX: wiadomości w obie strony, pomijam
+11:15 NUE: wiadomości w obie strony, pomijam
+11:15 OXY: wiadomości w obie strony, pomijam
+11:15 PHM: wiadomości w obie strony, pomijam
+11:15 RCL: wiadomości w obie strony, pomijam
+11:15 SLB: wiadomości w obie strony, pomijam
+11:15 STLD: wiadomości w obie strony, pomijam
+11:15 TGT: wiadomości w obie strony, pomijam
+11:15 TSLA: wiadomości w obie strony, pomijam
+11:15 UAL: wiadomości w obie strony, pomijam
+11:15 XOM: wiadomości w obie strony, pomijam
+11:15 WEJŚCIE AMAT sprzedaż krótka 0.2089 szt. po 299.11, stop 300.82, cel 295.69 | Case-Shiller Moderates, and Notes on Export Controls Act
+11:15 wiadomości w oknie: 592, kandydaci: 14, wejścia: 1
+11:15 kontekst: SPY 736.33 (-0.30%), ^VIX 15.81 (+2.46%), CL=F 79.63 (-0.33%), GC=F 3578.40 (-0.69%), DX-Y.NYB 106.54 (+0.13%)
