@@ -255,3 +255,36 @@
 11:30 XOM: wiadomości w obie strony, pomijam
 11:30 wiadomości w oknie: 606, kandydaci: 13, wejścia: 0
 11:30 kontekst: SPY 736.58 (-0.27%), ^VIX 15.64 (+1.36%), CL=F 79.66 (-0.29%), GC=F 3574.60 (-0.79%), DX-Y.NYB 106.55 (+0.14%)
+11:45 AAPL: wiadomości w obie strony, pomijam
+11:45 AMZN: wiadomości w obie strony, pomijam
+11:45 AVGO: wiadomości w obie strony, pomijam
+11:45 BBY: wiadomości w obie strony, pomijam
+11:45 C: wiadomości w obie strony, pomijam
+11:45 CCL: wiadomości w obie strony, pomijam
+11:45 COP: wiadomości w obie strony, pomijam
+11:45 CVX: wiadomości w obie strony, pomijam
+11:45 DAL: wiadomości w obie strony, pomijam
+11:45 DHI: wiadomości w obie strony, pomijam
+11:45 DLTR: wiadomości w obie strony, pomijam
+11:45 DVN: wiadomości w obie strony, pomijam
+11:45 EOG: wiadomości w obie strony, pomijam
+11:45 F: wiadomości w obie strony, pomijam
+11:45 GM: wiadomości w obie strony, pomijam
+11:45 HAL: wiadomości w obie strony, pomijam
+11:45 LEN: wiadomości w obie strony, pomijam
+11:45 META: wiadomości w obie strony, pomijam
+11:45 NCLH: wiadomości w obie strony, pomijam
+11:45 NFLX: wiadomości w obie strony, pomijam
+11:45 NUE: wiadomości w obie strony, pomijam
+11:45 OXY: wiadomości w obie strony, pomijam
+11:45 PHM: wiadomości w obie strony, pomijam
+11:45 RCL: wiadomości w obie strony, pomijam
+11:45 SLB: wiadomości w obie strony, pomijam
+11:45 STLD: wiadomości w obie strony, pomijam
+11:45 TGT: wiadomości w obie strony, pomijam
+11:45 TSLA: wiadomości w obie strony, pomijam
+11:45 UAL: wiadomości w obie strony, pomijam
+11:45 XOM: wiadomości w obie strony, pomijam
+11:45 WEJŚCIE RTX kupno 0.2982 szt. po 209.53, stop 209.07, cel 210.45 | Rezaei Says Cuba Strike Reveals US 'Despair' Over Iran War
+11:45 wiadomości w oknie: 607, kandydaci: 12, wejścia: 1
+11:45 kontekst: SPY 736.68 (-0.26%), ^VIX 15.62 (+1.23%), CL=F 79.61 (-0.35%), GC=F 3571.30 (-0.88%), DX-Y.NYB 106.66 (+0.25%)
