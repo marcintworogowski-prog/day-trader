@@ -500,3 +500,7 @@
 15:45 poza oknem wejść; otwarte: 4
 15:45 kontekst: SPY 736.14 (-0.33%), ^VIX 15.52 (+0.58%), CL=F 78.75 (-1.43%), GC=F 3554.50 (-1.35%), DX-Y.NYB 106.81 (+0.38%)
 15:45 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
+16:00 WYJŚCIE AMAT sprzedaż krótka po 295.84 (cel): +0.68 $ (+1.09%)
+16:00 poza oknem wejść; otwarte: 3
+16:00 kontekst: SPY 736.21 (-0.32%), ^VIX 15.58 (+0.97%), CL=F 78.77 (-1.40%), GC=F 3556.40 (-1.30%), DX-Y.NYB 106.79 (+0.36%)
+16:00 koniec sesji: raport dzienny

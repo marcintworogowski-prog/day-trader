@@ -1,6 +1,6 @@
 {
-  "final_report_day": "2026-12-21",
-  "last_step": "2026-12-29 15:45",
+  "final_report_day": "2026-12-29",
+  "last_step": "2026-12-29 16:00",
   "open": [
     {
       "cel": "276.74",
@@ -39,25 +39,6 @@
       "wynik_pct": "",
       "wynik_usd": "",
       "zrodlo": "Google News / Yahoo Finance"
-    },
-    {
-      "cel": "295.69",
-      "czas": "2026-12-29 11:15",
-      "czas_wyjscia": "",
-      "formacja_1h": "spadkowe: ADVANCEBLOCK",
-      "ilosc": "0.2089",
-      "kierunek": "sprzedaż krótka",
-      "naglowek": "Case-Shiller Moderates, and Notes on Export Controls Act",
-      "potwierdzenie_15m": "zamknięcie 299.26 pod min. poprzedniej 299.93",
-      "powod_wyjscia": "",
-      "spolka": "AMAT",
-      "stop": "300.82",
-      "trend_1d": "zamknięcie 303.99 vs SMA50 347.38",
-      "wejscie": "299.11",
-      "wyjscie": "",
-      "wynik_pct": "",
-      "wynik_usd": "",
-      "zrodlo": "Yahoo Finance"
     },
     {
       "cel": "139.26",
@@ -106,7 +87,8 @@
     "15:00",
     "15:15",
     "15:30",
-    "15:45"
+    "15:45",
+    "16:00"
   ],
   "steps_day": "2026-12-29"
 }
