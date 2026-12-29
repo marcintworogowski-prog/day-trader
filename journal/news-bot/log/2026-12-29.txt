@@ -1,3 +1,36 @@
 09:36 WYJŚCIE QCOM sprzedaż krótka po 162.75 (stop): -0.20 $ (-0.32%)
 09:36 poza oknem wejść; otwarte: 0
 09:36 kontekst: SPY 738.65 (+0.01%), ^VIX 15.47 (+0.26%), CL=F 80.21 (+0.40%), GC=F 3607.10 (+0.11%), DX-Y.NYB 106.44 (+0.04%)
+09:45 AAPL: wiadomości w obie strony, pomijam
+09:45 AMZN: wiadomości w obie strony, pomijam
+09:45 AVGO: wiadomości w obie strony, pomijam
+09:45 BBY: wiadomości w obie strony, pomijam
+09:45 C: wiadomości w obie strony, pomijam
+09:45 CCL: wiadomości w obie strony, pomijam
+09:45 COP: wiadomości w obie strony, pomijam
+09:45 CVX: wiadomości w obie strony, pomijam
+09:45 DAL: wiadomości w obie strony, pomijam
+09:45 DHI: wiadomości w obie strony, pomijam
+09:45 DLTR: wiadomości w obie strony, pomijam
+09:45 DVN: wiadomości w obie strony, pomijam
+09:45 EOG: wiadomości w obie strony, pomijam
+09:45 F: wiadomości w obie strony, pomijam
+09:45 GM: wiadomości w obie strony, pomijam
+09:45 HAL: wiadomości w obie strony, pomijam
+09:45 LEN: wiadomości w obie strony, pomijam
+09:45 META: wiadomości w obie strony, pomijam
+09:45 NCLH: wiadomości w obie strony, pomijam
+09:45 NFLX: wiadomości w obie strony, pomijam
+09:45 NUE: wiadomości w obie strony, pomijam
+09:45 OXY: wiadomości w obie strony, pomijam
+09:45 PHM: wiadomości w obie strony, pomijam
+09:45 RCL: wiadomości w obie strony, pomijam
+09:45 SLB: wiadomości w obie strony, pomijam
+09:45 STLD: wiadomości w obie strony, pomijam
+09:45 TGT: wiadomości w obie strony, pomijam
+09:45 TSLA: wiadomości w obie strony, pomijam
+09:45 UAL: wiadomości w obie strony, pomijam
+09:45 XOM: wiadomości w obie strony, pomijam
+09:45 WEJŚCIE LHX kupno 0.2283 szt. po 273.70, stop 272.18, cel 276.74 | Gaza's recorded war death toll reaches 75,000 as civilians continue to be killed
+09:45 wiadomości w oknie: 552, kandydaci: 15, wejścia: 1
+09:45 kontekst: SPY 738.39 (-0.03%), ^VIX 15.47 (+0.26%), CL=F 80.02 (+0.16%), GC=F 3592.50 (-0.29%), DX-Y.NYB 106.33 (-0.06%)

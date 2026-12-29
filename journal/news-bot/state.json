@@ -1,10 +1,31 @@
 {
   "final_report_day": "2026-12-21",
-  "last_step": "2026-12-29 09:36",
-  "open": [],
+  "last_step": "2026-12-29 09:45",
+  "open": [
+    {
+      "cel": "276.74",
+      "czas": "2026-12-29 09:45",
+      "czas_wyjscia": "",
+      "formacja_1h": "wzrostowe: HAMMER",
+      "ilosc": "0.2283",
+      "kierunek": "kupno",
+      "naglowek": "Gaza's recorded war death toll reaches 75,000 as civilians continue to be killed",
+      "potwierdzenie_15m": "zamknięcie 273.55 nad maks. poprzedniej 273.48",
+      "powod_wyjscia": "",
+      "spolka": "LHX",
+      "stop": "272.18",
+      "trend_1d": "zamknięcie 273.31 vs SMA50 264.01",
+      "wejscie": "273.70",
+      "wyjscie": "",
+      "wynik_pct": "",
+      "wynik_usd": "",
+      "zrodlo": "Google News / Latin Times"
+    }
+  ],
   "paper": true,
   "steps": [
-    "09:30"
+    "09:30",
+    "09:45"
   ],
   "steps_day": "2026-12-29"
 }
