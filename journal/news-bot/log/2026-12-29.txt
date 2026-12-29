@@ -484,3 +484,5 @@
 13:45 kontekst: SPY 734.65 (-0.53%), ^VIX 15.91 (+3.11%), CL=F 78.94 (-1.19%), GC=F 3561.50 (-1.15%), DX-Y.NYB 106.79 (+0.37%)
 14:00 komplet pozycji (4), bez nowych wejść
 14:00 kontekst: SPY 735.22 (-0.45%), ^VIX 16.01 (+3.76%), CL=F 78.98 (-1.14%), GC=F 3558.40 (-1.24%), DX-Y.NYB 106.77 (+0.35%)
+14:15 komplet pozycji (4), bez nowych wejść
+14:15 kontekst: SPY 735.20 (-0.46%), ^VIX 15.75 (+2.07%), CL=F 78.83 (-1.33%), GC=F 3556.50 (-1.29%), DX-Y.NYB 106.76 (+0.34%)
