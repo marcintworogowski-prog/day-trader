@@ -497,3 +497,6 @@
 15:15 kontekst: SPY 735.96 (-0.35%), ^VIX 15.64 (+1.36%), CL=F 78.83 (-1.33%), GC=F 3554.70 (-1.34%), DX-Y.NYB 106.81 (+0.38%)
 15:30 poza oknem wejść; otwarte: 4
 15:30 kontekst: SPY 736.24 (-0.32%), ^VIX 15.57 (+0.91%), CL=F 78.83 (-1.33%), GC=F 3555.10 (-1.33%), DX-Y.NYB 106.81 (+0.39%)
+15:45 poza oknem wejść; otwarte: 4
+15:45 kontekst: SPY 736.14 (-0.33%), ^VIX 15.52 (+0.58%), CL=F 78.75 (-1.43%), GC=F 3554.50 (-1.35%), DX-Y.NYB 106.81 (+0.38%)
+15:45 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
