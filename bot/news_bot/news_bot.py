@@ -20,7 +20,9 @@ Krok: (1) wyjścia otwartych pozycji (stop / cel / maks. 5 sesji) na świecach 1
 potwierdzenie 15m; wejście tylko gdy wszystkie cztery są zgodne,
 (4) kontekst rynku (SPY, ^VIX, CL=F, GC=F, DX-Y.NYB, tylko do odczytu),
 (5) dziennik journal/news-bot/trades.csv, otwarte pozycje w state.json, log dnia
-i raport dnia (po zamknięciu sesji raport końcowy).
+i raport dnia (po zamknięciu sesji raport końcowy),
+(6) wszystkie dopasowane nagłówki z decyzją: journal/news-bot/naglowki/RRRR-MM-DD.csv
+(tylko zapis, bez wpływu na decyzje; błąd zapisu trafia do logu i nic nie zatrzymuje).
 
 Wejście po zamknięciu świecy potwierdzenia 15m; stop za tą świecą (1 cent za
 minimum przy kupnie, za maksimum przy krótkiej), cel 2R. Koszt 0,05% na stronę
@@ -37,6 +39,7 @@ import importlib.util
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -65,6 +68,8 @@ JOURNAL_DIR = os.path.join(PROJECT, "journal", "news-bot")
 COLUMNS = ["czas", "spolka", "kierunek", "naglowek", "zrodlo", "formacja_1h", "potwierdzenie_15m",
            "trend_1d", "wejscie", "stop", "cel", "ilosc", "wyjscie", "czas_wyjscia", "powod_wyjscia",
            "wynik_usd", "wynik_pct"]
+HEADLINE_COLUMNS = ["czas_et", "spolka", "regula", "kierunek", "naglowek", "zrodlo", "decyzja"]
+BOTH_WAYS = "wiadomości w obie strony"
 SIDE = {"up": "kupno", "down": "sprzedaż krótka"}
 DIR_OF_SIDE = {v: k for k, v in SIDE.items()}
 INTERVAL_SEC = {"15m": 900, "1h": 3600}
@@ -380,8 +385,10 @@ def evaluate(sym, news, market, now_utc, cfg):
     return res
 
 
-def step(rows, now_utc, cfg, dmap, market, newsfeed, log):
-    """Jeden krok na liście wierszy dziennika (zmienia ją w miejscu). Zwraca listę ocen kandydatów."""
+def step(rows, now_utc, cfg, dmap, market, newsfeed, log, trace=None):
+    """Jeden krok na liście wierszy dziennika (zmienia ją w miejscu). Zwraca listę ocen kandydatów.
+    trace: słownik, do którego krok tylko dopisuje, dlaczego pominął spółki ("*" = wszystkie)."""
+    trace = {} if trace is None else trace
     now_et = entry.to_eastern(now_utc)
     day = now_et.date()
     if not entry.session(day):
@@ -410,21 +417,25 @@ def step(rows, now_utc, cfg, dmap, market, newsfeed, log):
     open_rows = [r for r in rows if is_open(r)]
     if not (win and win[0] <= now_et.time() <= win[1]):
         log("poza oknem wejść; otwarte: %d" % len(open_rows))
+        trace["*"] = "inny powód: poza oknem wejść"
         return []
     if len(open_rows) >= int(cfg["max_positions"]):
         log("komplet pozycji (%d), bez nowych wejść" % len(open_rows))
+        trace["*"] = "limit: maks. %d otwartych pozycji" % cfg["max_positions"]
         return []
     items = newsfeed.window(entry.ts_of(now_utc), float(cfg.get("news_max_age_hours", 6)))
     dirs = domino.news_directions(items, dmap)
     for sym, v in sorted(dirs.items()):
         if v["conflict"]:
             log("%s: wiadomości w obie strony, pomijam" % sym)
+            trace[sym] = BOTH_WAYS
     cands = sorted(((s, v) for s, v in dirs.items() if not v["conflict"]),
                    key=lambda sv: -(sv[1]["item"].get("time_ts") or 0))
     today_syms = {r["spolka"] for r in rows if r["czas"].startswith(day.isoformat())}
     results = []
     for sym, news in cands:
         if any(r["spolka"] == sym for r in rows if is_open(r)):
+            trace[sym] = "limit: %s już otwarta" % sym
             continue
         res = evaluate(sym, news, market, now_utc, cfg)
         results.append(res)
@@ -458,6 +469,100 @@ def step(rows, now_utc, cfg, dmap, market, newsfeed, log):
     return results
 
 
+# ---------------------------------------------------------------- dopasowane nagłówki (tylko zapis)
+
+def headlines_path(root, day):
+    return os.path.join(root, "naglowki", day.isoformat() + ".csv")
+
+
+def decision_text(res):
+    """Decyzja z oceny spółki (evaluate + limity). Przy braku zgodności: pierwszy sygnał,
+    który nie potwierdza kierunku wiadomości, w kolejności 1d, 1h, 15m."""
+    if res.get("wiersz"):
+        return "wejście"
+    why = res.get("powod", "")
+    if why.startswith("limity: "):      # bez liczb w nawiasie: zmieniają się co krok, a decyzja nie
+        return "limit: " + re.sub(r" \(.*\)$", "", why[len("limity: "):])
+    if "trend" in res:
+        for key, text in (("trend", "brak zgodności trendu 1d"), ("formacja", "brak formacji 1h"),
+                          ("potw", "brak potwierdzenia 15m")):
+            if res.get(key) != res["news"]:
+                return text
+    return "inny powód: " + (why or "nieznany")
+
+
+def _headline_key(title, sym, rule):
+    return feeds._key(title) or title, sym, rule
+
+
+def headline_rows(now_utc, cfg, dmap, newsfeed, results, trace):
+    """Wszystkie dopasowania nagłówek + spółka + reguła z okna wiadomości, każde raz, z decyzją
+    dla spółki w tym kroku. Najstarsze nagłówki pierwsze."""
+    decisions = dict(trace)
+    decisions.update((r["spolka"], decision_text(r)) for r in results)
+    out = {}
+    items = newsfeed.window(entry.ts_of(now_utc), float(cfg.get("news_max_age_hours", 6)))
+    for item in sorted(items, key=lambda i: i.get("time_ts") or 0):
+        title = " ".join(item["title"].split())
+        for eff in domino.effects_for(item, dmap):
+            sym = eff["ticker"]
+            row = out.setdefault(_headline_key(title, sym, eff["rule"]), {
+                "czas_et": entry.to_eastern(now_utc).strftime("%Y-%m-%d %H:%M"), "spolka": sym,
+                "regula": eff["rule"], "kierunek": eff["direction"], "naglowek": title,
+                "zrodlo": item.get("source", ""),
+                "decyzja": decisions.get(sym) or decisions.get("*") or "inny powód: nieznany"})
+            if eff["direction"] not in row["kierunek"].split("/"):    # reguła w obie strony dla spółki
+                row["kierunek"] += "/" + eff["direction"]
+    return list(out.values())
+
+
+def new_headlines(path, found):
+    """Tylko wiersze, których dziś nie ma, albo z inną decyzją niż ostatnio zapisana."""
+    last = {_headline_key(r["naglowek"], r["spolka"], r["regula"]): r["decyzja"] for r in read_journal(path)}
+    return [r for r in found if last.get(_headline_key(r["naglowek"], r["spolka"], r["regula"])) != r["decyzja"]]
+
+
+def append_headlines(path, new):
+    if not new:
+        return
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=HEADLINE_COLUMNS, lineterminator="\n")
+    if not os.path.exists(path) or not os.path.getsize(path):
+        w.writeheader()
+    w.writerows(new)
+    with open(path, "a", encoding="utf-8", newline="") as fh:
+        fh.write(buf.getvalue())
+
+
+def headline_stats(path):
+    """(różne dopasowane nagłówki dziś, spółki choć raz pominięte przez wiadomości w obie strony)."""
+    rows = read_journal(path)
+    return (len({_headline_key(r["naglowek"], "", "") for r in rows}),
+            len({r["spolka"] for r in rows if r["decyzja"] == BOTH_WAYS}))
+
+
+def record_headlines(root, now_utc, cfg, dmap, newsfeed, results, trace, dry, log):
+    """Zapis nagłówków kroku. Nigdy nie rzuca wyjątku: błąd idzie do logu. Zwraca liczby
+    do raportu albo None. Próba (dry) nic nie zapisuje, pokazuje najwyżej 5 wierszy."""
+    try:
+        path = headlines_path(root, entry.to_eastern(now_utc).date())
+        new = new_headlines(path, headline_rows(now_utc, cfg, dmap, newsfeed, results, trace))
+        if dry:
+            print("nagłówki (próba, bez zapisu): %d nowych wierszy" % len(new))
+            for r in new[:5]:
+                print("  " + " | ".join(r[k] for k in HEADLINE_COLUMNS))
+            return None
+        append_headlines(path, new)
+    except Exception as e:
+        log("błąd zapisu nagłówków: %s: %s" % (type(e).__name__, e))
+    try:
+        return None if dry else headline_stats(path)
+    except Exception as e:
+        log("błąd odczytu nagłówków: %s: %s" % (type(e).__name__, e))
+        return None
+
+
 # ---------------------------------------------------------------- raport dnia
 
 def spy_change(market, start_day, end_utc):
@@ -473,7 +578,7 @@ def spy_change(market, start_day, end_utc):
     return (last / base - 1) * 100
 
 
-def report(rows, day, now_utc, cfg, market, context, final=False, steps=None):
+def report(rows, day, now_utc, cfg, market, context, final=False, steps=None, headlines=None):
     budget = float(cfg["budget_usd"])
     closed_today = [r for r in rows if r.get("czas_wyjscia", "").startswith(day.isoformat())]
     opened_today = [r for r in rows if r["czas"].startswith(day.isoformat())]
@@ -501,6 +606,9 @@ def report(rows, day, now_utc, cfg, market, context, final=False, steps=None):
                len(closed_today), len(opened_today), len(open_now), cfg["max_positions"]), ""]
     if steps is not None:
         out.extend(["kroki dziś: %d z %d oczekiwanych" % (steps, len(expected_slots(day))), ""])
+        out.extend(["nagłówki dziś: " + (
+            "%d dopasowanych; spółki pominięte z powodu wiadomości w obie strony: %d" % headlines
+            if headlines else "brak danych"), ""])
 
     def table(title, items, with_exit):
         out.extend(["## " + title, ""])
@@ -542,7 +650,8 @@ def run_once(now_utc, cfg, dmap, rows, market, newsfeed, dry, root=JOURNAL_DIR, 
     now_et = entry.to_eastern(now_utc)
     lines = []
     log = make_logger(lines, now_et)
-    results = step(rows, now_utc, cfg, dmap, market, newsfeed, log)
+    trace = {}
+    results = step(rows, now_utc, cfg, dmap, market, newsfeed, log, trace)
     for res in results:
         if res.get("wiersz"):
             continue
@@ -557,15 +666,18 @@ def run_once(now_utc, cfg, dmap, rows, market, newsfeed, dry, root=JOURNAL_DIR, 
     market.errors, newsfeed.errors = [], []
     if final:
         log("koniec sesji: raport dzienny")
+    if dry and entry.session(now_et.date()):
+        record_headlines(root, now_utc, cfg, dmap, newsfeed, results, trace, True, log)
     if not dry and entry.session(now_et.date()):
-        save_rows(root, rows, now_et, final)
+        save_rows(root, rows, now_et, final)      # najpierw dziennik i stan, nagłówki dopiero po nich
+        heads = record_headlines(root, now_utc, cfg, dmap, newsfeed, results, trace, False, log)
         steps = len(steps_done(read_state(state_path(root)), now_et.date()))
         os.makedirs(os.path.join(root, "log"), exist_ok=True)
         with open(os.path.join(root, "log", now_et.date().isoformat() + ".txt"), "a", encoding="utf-8") as fh:
             fh.write("\n".join(lines) + "\n")
         os.makedirs(os.path.join(root, "raport"), exist_ok=True)
         with open(os.path.join(root, "raport", now_et.date().isoformat() + ".md"), "w", encoding="utf-8") as fh:
-            fh.write(report(rows, now_et.date(), now_utc, cfg, market, ctx, final, steps))
+            fh.write(report(rows, now_et.date(), now_utc, cfg, market, ctx, final, steps, heads))
     return results
 
 

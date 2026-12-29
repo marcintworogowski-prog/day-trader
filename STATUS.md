@@ -2,6 +2,17 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-29 16:46 (czas PL): news-bot: zapis wszystkich dopasowanych nagłówków
+
+- Nowe: `journal/news-bot/naglowki/RRRR-MM-DD.csv` (czas ET, spółka, reguła, kierunek, nagłówek, źródło, decyzja). Bez powtórek, nowy wiersz tylko przy zmianie decyzji. W raporcie dnia jedna linia z liczbą nagłówków i spółek pominiętych przez wiadomości w obie strony.
+- Decyzje handlowe, `news_map.json`, `limits.json`, `state.json` i workflow bez zmian. Błąd zapisu trafia tylko do logu; zapis idzie w zwykłym commicie kroku.
+- Testy: 726 z 727 OK (8 nowych); 1 znany błąd poza news-botem: `test_entry` HTTP 429 zależy od daty.
+- Próba lokalna, sesja 2026-12-28 na prawdziwych danych, z zapisem i bez: dziennik, stan i log identyczne (7 wejść). Zapis: 67 nagłówków, 2545 wierszy, ok. 0,4 MB.
+- Decyzja jest dla spółki, nie dla pojedynczego nagłówka: przy wejściu "wejście" mają wszystkie nagłówki tej spółki z okna 6 h.
+- Niepewne: pracująca pętla ma stary kod; plik pojawi się dopiero po następnym starcie bota z kolejki. Przy komplecie pozycji i poza oknem wejść wszystkie nagłówki dostają nowy wiersz, stąd dużo wierszy.
+
+Gotowe dla koordynatora
+
 ## 2026-12-29 15:48 (czas PL): news-bot: budzik w chmurze, bez komputera właściciela
 
 - Nowe: `news-bot-starter.yml` + `bot/news_bot/starter.py`, środowisko GitHub `news-bot-zegar` (60 min, bez sekretów). Co ok. godzinę sprawdza kalendarz NYSE i w razie potrzeby uruchamia news-bota dwa razy, potem uruchamia sam siebie; zapasowy cron `23 * * * *`. W `news-bot.yml` doszła tylko nazwa uruchomienia ("(próba)").

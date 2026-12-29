@@ -77,6 +77,10 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 - Dziennik `journal/news-bot/trades.csv` (wszystkie transakcje), otwarte pozycje
   w `journal/news-bot/state.json` (nadrzędny dla otwartych; commit bota), log
   `journal/news-bot/log/`, raport dnia `journal/news-bot/raport/RRRR-MM-DD.md` (z SPY).
+- Dopasowane nagłówki: `journal/news-bot/naglowki/RRRR-MM-DD.csv` (tylko zapis, bez wpływu na
+  decyzje): każdy nagłówek + spółka + reguła raz dziennie, nowy wiersz tylko przy zmianie decyzji.
+  Decyzja dotyczy spółki w danym kroku; przy braku zgodności to pierwszy brakujący sygnał (1d, 1h, 15m).
+  Błąd zapisu idzie tylko do logu dnia.
 - Próba: `python bot/news_bot/news_bot.py --scheduled --dry-run --now "2026-12-18 11:00"` (jeden krok),
   `python bot/news_bot/news_bot.py --loop --dry-run --now "2026-12-24 12:15"` (pętla bez czekania, na kopii),
   powtórka sesji: `python bot/news_bot/news_bot.py --replay 2026-12-18`.
