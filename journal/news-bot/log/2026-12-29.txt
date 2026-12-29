@@ -124,3 +124,36 @@
 10:30 XOM: wiadomości w obie strony, pomijam
 10:30 wiadomości w oknie: 576, kandydaci: 14, wejścia: 0
 10:30 kontekst: SPY 737.36 (-0.16%), ^VIX 15.70 (+1.75%), CL=F 80.09 (+0.25%), GC=F 3577.80 (-0.70%), DX-Y.NYB 106.41 (+0.01%)
+10:45 AAPL: wiadomości w obie strony, pomijam
+10:45 AMZN: wiadomości w obie strony, pomijam
+10:45 AVGO: wiadomości w obie strony, pomijam
+10:45 BBY: wiadomości w obie strony, pomijam
+10:45 C: wiadomości w obie strony, pomijam
+10:45 CCL: wiadomości w obie strony, pomijam
+10:45 COP: wiadomości w obie strony, pomijam
+10:45 CVX: wiadomości w obie strony, pomijam
+10:45 DAL: wiadomości w obie strony, pomijam
+10:45 DHI: wiadomości w obie strony, pomijam
+10:45 DLTR: wiadomości w obie strony, pomijam
+10:45 DVN: wiadomości w obie strony, pomijam
+10:45 EOG: wiadomości w obie strony, pomijam
+10:45 F: wiadomości w obie strony, pomijam
+10:45 GM: wiadomości w obie strony, pomijam
+10:45 HAL: wiadomości w obie strony, pomijam
+10:45 LEN: wiadomości w obie strony, pomijam
+10:45 META: wiadomości w obie strony, pomijam
+10:45 NCLH: wiadomości w obie strony, pomijam
+10:45 NFLX: wiadomości w obie strony, pomijam
+10:45 NUE: wiadomości w obie strony, pomijam
+10:45 OXY: wiadomości w obie strony, pomijam
+10:45 PHM: wiadomości w obie strony, pomijam
+10:45 RCL: wiadomości w obie strony, pomijam
+10:45 SLB: wiadomości w obie strony, pomijam
+10:45 STLD: wiadomości w obie strony, pomijam
+10:45 TGT: wiadomości w obie strony, pomijam
+10:45 TSLA: wiadomości w obie strony, pomijam
+10:45 UAL: wiadomości w obie strony, pomijam
+10:45 XOM: wiadomości w obie strony, pomijam
+10:45 wiadomości w oknie: 549, kandydaci: 13, wejścia: 0
+10:45 kontekst: SPY 737.17 (-0.19%), ^VIX 15.57 (+0.91%), CL=F 80.01 (+0.15%), GC=F 3574.50 (-0.79%), DX-Y.NYB 106.41 (+0.01%)
+10:45 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
