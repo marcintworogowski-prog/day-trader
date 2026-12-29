@@ -223,3 +223,35 @@
 11:15 WEJŚCIE AMAT sprzedaż krótka 0.2089 szt. po 299.11, stop 300.82, cel 295.69 | Case-Shiller Moderates, and Notes on Export Controls Act
 11:15 wiadomości w oknie: 592, kandydaci: 14, wejścia: 1
 11:15 kontekst: SPY 736.33 (-0.30%), ^VIX 15.81 (+2.46%), CL=F 79.63 (-0.33%), GC=F 3578.40 (-0.69%), DX-Y.NYB 106.54 (+0.13%)
+11:30 AAPL: wiadomości w obie strony, pomijam
+11:30 AMZN: wiadomości w obie strony, pomijam
+11:30 AVGO: wiadomości w obie strony, pomijam
+11:30 BBY: wiadomości w obie strony, pomijam
+11:30 C: wiadomości w obie strony, pomijam
+11:30 CCL: wiadomości w obie strony, pomijam
+11:30 COP: wiadomości w obie strony, pomijam
+11:30 CVX: wiadomości w obie strony, pomijam
+11:30 DAL: wiadomości w obie strony, pomijam
+11:30 DHI: wiadomości w obie strony, pomijam
+11:30 DLTR: wiadomości w obie strony, pomijam
+11:30 DVN: wiadomości w obie strony, pomijam
+11:30 EOG: wiadomości w obie strony, pomijam
+11:30 F: wiadomości w obie strony, pomijam
+11:30 GM: wiadomości w obie strony, pomijam
+11:30 HAL: wiadomości w obie strony, pomijam
+11:30 LEN: wiadomości w obie strony, pomijam
+11:30 META: wiadomości w obie strony, pomijam
+11:30 NCLH: wiadomości w obie strony, pomijam
+11:30 NFLX: wiadomości w obie strony, pomijam
+11:30 NUE: wiadomości w obie strony, pomijam
+11:30 OXY: wiadomości w obie strony, pomijam
+11:30 PHM: wiadomości w obie strony, pomijam
+11:30 RCL: wiadomości w obie strony, pomijam
+11:30 SLB: wiadomości w obie strony, pomijam
+11:30 STLD: wiadomości w obie strony, pomijam
+11:30 TGT: wiadomości w obie strony, pomijam
+11:30 TSLA: wiadomości w obie strony, pomijam
+11:30 UAL: wiadomości w obie strony, pomijam
+11:30 XOM: wiadomości w obie strony, pomijam
+11:30 wiadomości w oknie: 606, kandydaci: 13, wejścia: 0
+11:30 kontekst: SPY 736.58 (-0.27%), ^VIX 15.64 (+1.36%), CL=F 79.66 (-0.29%), GC=F 3574.60 (-0.79%), DX-Y.NYB 106.55 (+0.14%)
