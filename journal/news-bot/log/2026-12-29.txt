@@ -329,3 +329,40 @@
 12:15 XOM: wiadomości w obie strony, pomijam
 12:15 wiadomości w oknie: 607, kandydaci: 8, wejścia: 0
 12:15 kontekst: SPY 736.03 (-0.35%), ^VIX 15.70 (+1.75%), CL=F 79.43 (-0.58%), GC=F 3570.30 (-0.91%), DX-Y.NYB 106.70 (+0.28%)
+12:30 AAPL: wiadomości w obie strony, pomijam
+12:30 AMZN: wiadomości w obie strony, pomijam
+12:30 AVGO: wiadomości w obie strony, pomijam
+12:30 BBY: wiadomości w obie strony, pomijam
+12:30 C: wiadomości w obie strony, pomijam
+12:30 CCL: wiadomości w obie strony, pomijam
+12:30 COP: wiadomości w obie strony, pomijam
+12:30 CVX: wiadomości w obie strony, pomijam
+12:30 DAL: wiadomości w obie strony, pomijam
+12:30 DHI: wiadomości w obie strony, pomijam
+12:30 DLTR: wiadomości w obie strony, pomijam
+12:30 DVN: wiadomości w obie strony, pomijam
+12:30 EOG: wiadomości w obie strony, pomijam
+12:30 F: wiadomości w obie strony, pomijam
+12:30 GD: wiadomości w obie strony, pomijam
+12:30 GM: wiadomości w obie strony, pomijam
+12:30 HAL: wiadomości w obie strony, pomijam
+12:30 LEN: wiadomości w obie strony, pomijam
+12:30 LHX: wiadomości w obie strony, pomijam
+12:30 LMT: wiadomości w obie strony, pomijam
+12:30 META: wiadomości w obie strony, pomijam
+12:30 NCLH: wiadomości w obie strony, pomijam
+12:30 NFLX: wiadomości w obie strony, pomijam
+12:30 NOC: wiadomości w obie strony, pomijam
+12:30 NUE: wiadomości w obie strony, pomijam
+12:30 OXY: wiadomości w obie strony, pomijam
+12:30 PHM: wiadomości w obie strony, pomijam
+12:30 RCL: wiadomości w obie strony, pomijam
+12:30 RTX: wiadomości w obie strony, pomijam
+12:30 SLB: wiadomości w obie strony, pomijam
+12:30 STLD: wiadomości w obie strony, pomijam
+12:30 TGT: wiadomości w obie strony, pomijam
+12:30 TSLA: wiadomości w obie strony, pomijam
+12:30 UAL: wiadomości w obie strony, pomijam
+12:30 XOM: wiadomości w obie strony, pomijam
+12:30 wiadomości w oknie: 589, kandydaci: 8, wejścia: 0
+12:30 kontekst: SPY 735.72 (-0.39%), ^VIX 15.83 (+2.59%), CL=F 79.21 (-0.85%), GC=F 3570.70 (-0.90%), DX-Y.NYB 106.72 (+0.30%)
