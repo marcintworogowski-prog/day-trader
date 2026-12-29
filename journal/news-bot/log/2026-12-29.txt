@@ -291,3 +291,41 @@
 12:00 komplet pozycji (4), bez nowych wejść
 12:00 kontekst: SPY 736.50 (-0.28%), ^VIX 15.59 (+1.04%), CL=F 79.61 (-0.35%), GC=F 3569.20 (-0.94%), DX-Y.NYB 106.67 (+0.26%)
 12:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
+12:15 WYJŚCIE RTX kupno po 208.96 (stop): -0.17 $ (-0.27%)
+12:15 AAPL: wiadomości w obie strony, pomijam
+12:15 AMZN: wiadomości w obie strony, pomijam
+12:15 AVGO: wiadomości w obie strony, pomijam
+12:15 BBY: wiadomości w obie strony, pomijam
+12:15 C: wiadomości w obie strony, pomijam
+12:15 CCL: wiadomości w obie strony, pomijam
+12:15 COP: wiadomości w obie strony, pomijam
+12:15 CVX: wiadomości w obie strony, pomijam
+12:15 DAL: wiadomości w obie strony, pomijam
+12:15 DHI: wiadomości w obie strony, pomijam
+12:15 DLTR: wiadomości w obie strony, pomijam
+12:15 DVN: wiadomości w obie strony, pomijam
+12:15 EOG: wiadomości w obie strony, pomijam
+12:15 F: wiadomości w obie strony, pomijam
+12:15 GD: wiadomości w obie strony, pomijam
+12:15 GM: wiadomości w obie strony, pomijam
+12:15 HAL: wiadomości w obie strony, pomijam
+12:15 LEN: wiadomości w obie strony, pomijam
+12:15 LHX: wiadomości w obie strony, pomijam
+12:15 LMT: wiadomości w obie strony, pomijam
+12:15 META: wiadomości w obie strony, pomijam
+12:15 NCLH: wiadomości w obie strony, pomijam
+12:15 NFLX: wiadomości w obie strony, pomijam
+12:15 NOC: wiadomości w obie strony, pomijam
+12:15 NUE: wiadomości w obie strony, pomijam
+12:15 OXY: wiadomości w obie strony, pomijam
+12:15 PHM: wiadomości w obie strony, pomijam
+12:15 RCL: wiadomości w obie strony, pomijam
+12:15 RTX: wiadomości w obie strony, pomijam
+12:15 SLB: wiadomości w obie strony, pomijam
+12:15 STLD: wiadomości w obie strony, pomijam
+12:15 TGT: wiadomości w obie strony, pomijam
+12:15 TSLA: wiadomości w obie strony, pomijam
+12:15 UAL: wiadomości w obie strony, pomijam
+12:15 XOM: wiadomości w obie strony, pomijam
+12:15 wiadomości w oknie: 607, kandydaci: 8, wejścia: 0
+12:15 kontekst: SPY 736.03 (-0.35%), ^VIX 15.70 (+1.75%), CL=F 79.43 (-0.58%), GC=F 3570.30 (-0.91%), DX-Y.NYB 106.70 (+0.28%)
