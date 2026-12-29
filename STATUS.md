@@ -2,6 +2,18 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2026-12-29 15:48 (czas PL): news-bot: budzik w chmurze, bez komputera właściciela
+
+- Nowe: `news-bot-starter.yml` + `bot/news_bot/starter.py`, środowisko GitHub `news-bot-zegar` (60 min, bez sekretów). Co ok. godzinę sprawdza kalendarz NYSE i w razie potrzeby uruchamia news-bota dwa razy, potem uruchamia sam siebie; zapasowy cron `23 * * * *`. W `news-bot.yml` doszła tylko nazwa uruchomienia ("(próba)").
+- Strategia, `news_map.json`, `limits.json` bez zmian, state.json zmienia tylko bot. Zadania Windows ani `scripts/` nie było, nic nie usuwałem.
+- Dziś: bot uruchomiony o 14:36 UTC (nr 17), drugi start czeka w kolejce (nr 18). Commity bota z krokami 09:36 (`982362b`) i 09:45 ET (`1bc098e`).
+- Testy: 718 z 719 OK (15 nowych); 1 znany błąd poza news-botem: `test_entry` HTTP 429 zależy od daty.
+- Próba na GitHubie (zegar 1 min): 3 samodzielne przejścia z rzędu, dorzucony drugi start wchłonięty ("cancelled"), jeden łańcuch, 0 deploymentów. Przywrócone 60 min, budzik nr 6 czeka.
+- Wyłączenie budzika: `gh workflow disable news-bot-starter.yml`, potem `gh run cancel <id czekającego>`. Włączenie: `gh workflow enable news-bot-starter.yml` i `gh workflow run news-bot-starter.yml`.
+- Niepewne: budzik nie uruchomił jeszcze sam news-bota na GitHubie (bot już pracował); pierwszy raz powinien to zrobić w śr 2026-12-30 między 13:15 a 14:30 UTC, jeśli nie wyprzedzi go cron.
+
+Gotowe dla koordynatora
+
 ## 2026-12-26 09:29 (czas PL): news-bot: ponowna kontrola pętli co 15 min, bez zmian w kodzie
 
 - To samo polecenie przyszło drugi raz; zmiana jest w repo od 2026-12-25 (`dfecac9`). Sprawdzone punkt po punkcie: zgodna z poleceniem, nic nie trzeba było poprawiać.

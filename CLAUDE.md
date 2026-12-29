@@ -89,6 +89,16 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
   święta, krótsze sesje). Push odrzucony: jeden `pull --rebase` i ponowny push, bez force.
   Ręcznie: `workflow_dispatch` z `dry_run` (domyślnie true, osobna grupa `news-bot-dry`)
   i `now`. Testy: `repo/tests/test_news_bot.py`.
+- Budzik w chmurze: `.github/workflows/news-bot-starter.yml` + `bot/news_bot/starter.py`. Czeka
+  60 min w środowisku GitHub `news-bot-zegar` (wait_timer, bez sekretów i bez deploymentów),
+  sprawdza kalendarz NYSE i uruchamia `news-bot.yml` dwa razy z `dry_run=false`, gdy sesja trwa
+  albo do otwarcia jest najwyżej 75 min, a żaden prawdziwy news-bot nie pracuje ani nie czeka
+  (próby poznaje po nazwie uruchomienia "(próba)"). Na końcu uruchamia sam siebie; zapasowy cron
+  `23 * * * *`. Jeden łańcuch dzięki `concurrency` (uruchomienia "cancelled" są normalne).
+  Wyłączenie: `gh workflow disable news-bot-starter.yml`, potem `gh run cancel <id czekającego>`.
+  Włączenie: `gh workflow enable news-bot-starter.yml` i `gh workflow run news-bot-starter.yml`.
+  Decyzja na sucho: `python bot/news_bot/starter.py --dry-run --now "2026-12-30 08:30"`.
+  Testy: `repo/tests/test_starter.py`.
 - Raport dnia ma linię "kroki dziś: X z Y oczekiwanych": kwadranse z krokiem (`steps`
   w state.json), Y = 27 w pełnej sesji (26 kwadransów + krok końcowy), 15 w krótszej.
 
@@ -113,7 +123,7 @@ dziennikiem transakcji. Z użytkownikiem rozmawiaj po polsku, prostymi słowami.
 | folder | co |
 | --- | --- |
 | `.claude/skills/` | skille, których używa Claude |
-| `repo/` | sklonowane repo; własne pliki: `repo/tests/test_review.py`, `test_bot.py`, `test_weekly_report.py`, `test_dashboard.py`, `test_loop.py`, `test_news_bot.py` (nie ma ich na GitHubie) |
+| `repo/` | sklonowane repo; własne pliki: `repo/tests/test_review.py`, `test_bot.py`, `test_weekly_report.py`, `test_dashboard.py`, `test_loop.py`, `test_news_bot.py`, `test_starter.py` (nie ma ich na GitHubie) |
 | `bot/` | bot papierowy, limity, lista akcji |
 | `trader/` | `config.json` i pliki robocze skilli (dane osobowe, nie publikuj) |
 | `journal/trades.csv` | dziennik transakcji |
