@@ -1,6 +1,6 @@
 {
   "final_report_day": "2026-12-21",
-  "last_step": "2026-12-29 10:00",
+  "last_step": "2026-12-29 10:15",
   "open": [
     {
       "cel": "276.74",
@@ -20,13 +20,33 @@
       "wynik_pct": "",
       "wynik_usd": "",
       "zrodlo": "Google News / Latin Times"
+    },
+    {
+      "cel": "178.68",
+      "czas": "2026-12-29 10:15",
+      "czas_wyjscia": "",
+      "formacja_1h": "spadkowe: ADVANCEBLOCK; neutralne: SHORTLINE",
+      "ilosc": "0.3431",
+      "kierunek": "sprzedaż krótka",
+      "naglowek": "Strategy (MSTR) Stock Is Under Pressure From New US China Chip Curbs",
+      "potwierdzenie_15m": "zamknięcie 182.26 pod min. poprzedniej 183.34",
+      "powod_wyjscia": "",
+      "spolka": "LRCX",
+      "stop": "183.90",
+      "trend_1d": "zamknięcie 185.93 vs SMA50 210.85",
+      "wejscie": "182.16",
+      "wyjscie": "",
+      "wynik_pct": "",
+      "wynik_usd": "",
+      "zrodlo": "Google News / Yahoo Finance"
     }
   ],
   "paper": true,
   "steps": [
     "09:30",
     "09:45",
-    "10:00"
+    "10:00",
+    "10:15"
   ],
   "steps_day": "2026-12-29"
 }

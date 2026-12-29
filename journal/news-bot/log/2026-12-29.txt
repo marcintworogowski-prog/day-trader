@@ -66,3 +66,29 @@
 10:00 XOM: wiadomości w obie strony, pomijam
 10:00 wiadomości w oknie: 565, kandydaci: 14, wejścia: 0
 10:00 kontekst: SPY 738.36 (-0.03%), ^VIX 15.48 (+0.32%), CL=F 80.27 (+0.48%), GC=F 3589.20 (-0.39%), DX-Y.NYB 106.43 (+0.03%)
+10:15 AMZN: wiadomości w obie strony, pomijam
+10:15 AVGO: wiadomości w obie strony, pomijam
+10:15 C: wiadomości w obie strony, pomijam
+10:15 CCL: wiadomości w obie strony, pomijam
+10:15 COP: wiadomości w obie strony, pomijam
+10:15 CVX: wiadomości w obie strony, pomijam
+10:15 DAL: wiadomości w obie strony, pomijam
+10:15 DHI: wiadomości w obie strony, pomijam
+10:15 DVN: wiadomości w obie strony, pomijam
+10:15 EOG: wiadomości w obie strony, pomijam
+10:15 HAL: wiadomości w obie strony, pomijam
+10:15 LEN: wiadomości w obie strony, pomijam
+10:15 META: wiadomości w obie strony, pomijam
+10:15 NCLH: wiadomości w obie strony, pomijam
+10:15 NFLX: wiadomości w obie strony, pomijam
+10:15 OXY: wiadomości w obie strony, pomijam
+10:15 PHM: wiadomości w obie strony, pomijam
+10:15 RCL: wiadomości w obie strony, pomijam
+10:15 SLB: wiadomości w obie strony, pomijam
+10:15 TSLA: wiadomości w obie strony, pomijam
+10:15 UAL: wiadomości w obie strony, pomijam
+10:15 XOM: wiadomości w obie strony, pomijam
+10:15 WEJŚCIE LRCX sprzedaż krótka 0.3431 szt. po 182.16, stop 183.90, cel 178.68 | Strategy (MSTR) Stock Is Under Pressure From New US China Chip Curbs
+10:15 wiadomości w oknie: 549, kandydaci: 15, wejścia: 1
+10:15 kontekst: SPY 736.94 (-0.22%), ^VIX 15.59 (+1.04%), CL=F 80.30 (+0.51%), GC=F 3588.10 (-0.42%), DX-Y.NYB 106.45 (+0.05%)
+10:15 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
