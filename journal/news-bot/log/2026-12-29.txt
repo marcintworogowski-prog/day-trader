@@ -440,3 +440,41 @@
 13:00 XOM: wiadomości w obie strony, pomijam
 13:00 wiadomości w oknie: 574, kandydaci: 8, wejścia: 0
 13:00 kontekst: SPY 735.94 (-0.36%), ^VIX 15.81 (+2.46%), CL=F 79.33 (-0.70%), GC=F 3562.10 (-1.14%), DX-Y.NYB 106.74 (+0.32%)
+13:15 AAPL: wiadomości w obie strony, pomijam
+13:15 AMZN: wiadomości w obie strony, pomijam
+13:15 AVGO: wiadomości w obie strony, pomijam
+13:15 BBY: wiadomości w obie strony, pomijam
+13:15 C: wiadomości w obie strony, pomijam
+13:15 CCL: wiadomości w obie strony, pomijam
+13:15 COP: wiadomości w obie strony, pomijam
+13:15 CVX: wiadomości w obie strony, pomijam
+13:15 DAL: wiadomości w obie strony, pomijam
+13:15 DHI: wiadomości w obie strony, pomijam
+13:15 DLTR: wiadomości w obie strony, pomijam
+13:15 DVN: wiadomości w obie strony, pomijam
+13:15 EOG: wiadomości w obie strony, pomijam
+13:15 F: wiadomości w obie strony, pomijam
+13:15 GD: wiadomości w obie strony, pomijam
+13:15 GM: wiadomości w obie strony, pomijam
+13:15 HAL: wiadomości w obie strony, pomijam
+13:15 LEN: wiadomości w obie strony, pomijam
+13:15 LHX: wiadomości w obie strony, pomijam
+13:15 LMT: wiadomości w obie strony, pomijam
+13:15 META: wiadomości w obie strony, pomijam
+13:15 NCLH: wiadomości w obie strony, pomijam
+13:15 NFLX: wiadomości w obie strony, pomijam
+13:15 NOC: wiadomości w obie strony, pomijam
+13:15 NUE: wiadomości w obie strony, pomijam
+13:15 OXY: wiadomości w obie strony, pomijam
+13:15 PHM: wiadomości w obie strony, pomijam
+13:15 RCL: wiadomości w obie strony, pomijam
+13:15 RTX: wiadomości w obie strony, pomijam
+13:15 SLB: wiadomości w obie strony, pomijam
+13:15 STLD: wiadomości w obie strony, pomijam
+13:15 TGT: wiadomości w obie strony, pomijam
+13:15 TSLA: wiadomości w obie strony, pomijam
+13:15 UAL: wiadomości w obie strony, pomijam
+13:15 XOM: wiadomości w obie strony, pomijam
+13:15 WEJŚCIE NVDA sprzedaż krótka 0.4464 szt. po 140.00, stop 140.37, cel 139.26 | SanDisk Nearly Tripled in 2026. Can It Survive the New Chip Curbs?
+13:15 wiadomości w oknie: 550, kandydaci: 8, wejścia: 1
+13:15 kontekst: SPY 735.74 (-0.38%), ^VIX 15.72 (+1.88%), CL=F 79.22 (-0.84%), GC=F 3563.20 (-1.11%), DX-Y.NYB 106.74 (+0.32%)
