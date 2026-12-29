@@ -491,3 +491,5 @@
 14:30 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
 14:45 komplet pozycji (4), bez nowych wejść
 14:45 kontekst: SPY 735.77 (-0.38%), ^VIX 15.91 (+3.11%), CL=F 78.87 (-1.28%), GC=F 3552.10 (-1.42%), DX-Y.NYB 106.79 (+0.36%)
+15:00 komplet pozycji (4), bez nowych wejść
+15:00 kontekst: SPY 735.69 (-0.39%), ^VIX 15.63 (+1.30%), CL=F 78.88 (-1.26%), GC=F 3556.40 (-1.30%), DX-Y.NYB 106.81 (+0.38%)
