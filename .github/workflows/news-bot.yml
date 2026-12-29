@@ -1,4 +1,6 @@
 name: news-bot
+# po nazwie budzik (starter.py) odróżnia próbę od prawdziwego bota
+run-name: news-bot${{ inputs.dry_run && ' (próba)' || '' }}
 
 # TYLKO PAPIER: bez brokera, bez kluczy API, bez sekretów.
 # Jeden start = pętla do 340 min (bot/news_bot/news_bot.py --loop): przed otwarciem NYSE

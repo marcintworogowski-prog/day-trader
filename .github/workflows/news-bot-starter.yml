@@ -1,0 +1,52 @@
+name: news-bot-starter
+
+# Budzik news-bota, w całości w chmurze (TYLKO PAPIER, bez sekretów, tylko GITHUB_TOKEN).
+# Zadanie czeka w środowisku "news-bot-zegar" (wait_timer 60 min, nie zajmuje maszyny), potem
+# bot/news_bot/starter.py sprawdza sesję NYSE i w razie potrzeby uruchamia news-bot.yml dwa
+# razy, a na końcu budzik uruchamia sam siebie. Zapasowy cron wskrzesza przerwany łańcuch.
+# Jeden łańcuch: w grupie concurrency jest najwyżej jedno pracujące i jedno czekające
+# uruchomienie; nowsze czekające zastępuje starsze (ma wtedy "cancelled", to normalne).
+#
+# WYŁĄCZENIE: gh workflow disable news-bot-starter.yml, potem gh run cancel <id czekającego>
+# WŁĄCZENIE:  gh workflow enable news-bot-starter.yml, potem gh workflow run news-bot-starter.yml
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: news-bot-starter
+  cancel-in-progress: false
+
+jobs:
+  budzik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: news-bot-zegar
+      deployment: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Sprawdź sesję i uruchom news-bota
+        timeout-minutes: 4
+        run: python3 bot/news_bot/starter.py
+      - name: Nastaw budzik ponownie
+        if: always()
+        timeout-minutes: 3
+        run: |
+          for i in 1 2 3; do
+            if gh workflow run news-bot-starter.yml; then exit 0; fi
+            sleep 20
+          done
+          echo "::error::budzik nie uruchomił się ponownie, wskrzesi go zapasowy cron"
+          exit 1
