@@ -1,3 +1,41 @@
 09:30 poza oknem wejść; otwarte: 3
 09:30 kontekst: SPY 736.25 (-0.00%), ^VIX 15.51 (-0.26%), CL=F 78.76 (-0.22%), GC=F 3554.60 (-0.27%), DX-Y.NYB 106.79 (-0.02%)
 09:30 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
+09:45 WYJŚCIE LHX kupno po 272.04 (stop): -0.38 $ (-0.61%)
+09:45 WYJŚCIE LRCX sprzedaż krótka po 178.77 (cel): +1.16 $ (+1.86%)
+09:45 WYJŚCIE NVDA sprzedaż krótka po 140.47 (stop (luka)): -0.21 $ (-0.34%)
+09:45 AAPL: wiadomości w obie strony, pomijam
+09:45 AMZN: wiadomości w obie strony, pomijam
+09:45 BBY: wiadomości w obie strony, pomijam
+09:45 CCL: wiadomości w obie strony, pomijam
+09:45 COP: wiadomości w obie strony, pomijam
+09:45 CVX: wiadomości w obie strony, pomijam
+09:45 DAL: wiadomości w obie strony, pomijam
+09:45 DHI: wiadomości w obie strony, pomijam
+09:45 DLTR: wiadomości w obie strony, pomijam
+09:45 DVN: wiadomości w obie strony, pomijam
+09:45 EOG: wiadomości w obie strony, pomijam
+09:45 F: wiadomości w obie strony, pomijam
+09:45 GD: wiadomości w obie strony, pomijam
+09:45 GM: wiadomości w obie strony, pomijam
+09:45 HAL: wiadomości w obie strony, pomijam
+09:45 LEN: wiadomości w obie strony, pomijam
+09:45 LHX: wiadomości w obie strony, pomijam
+09:45 LMT: wiadomości w obie strony, pomijam
+09:45 META: wiadomości w obie strony, pomijam
+09:45 NCLH: wiadomości w obie strony, pomijam
+09:45 NFLX: wiadomości w obie strony, pomijam
+09:45 NOC: wiadomości w obie strony, pomijam
+09:45 NUE: wiadomości w obie strony, pomijam
+09:45 OXY: wiadomości w obie strony, pomijam
+09:45 PHM: wiadomości w obie strony, pomijam
+09:45 RCL: wiadomości w obie strony, pomijam
+09:45 RTX: wiadomości w obie strony, pomijam
+09:45 SLB: wiadomości w obie strony, pomijam
+09:45 STLD: wiadomości w obie strony, pomijam
+09:45 TGT: wiadomości w obie strony, pomijam
+09:45 TSLA: wiadomości w obie strony, pomijam
+09:45 UAL: wiadomości w obie strony, pomijam
+09:45 XOM: wiadomości w obie strony, pomijam
+09:45 wiadomości w oknie: 549, kandydaci: 7, wejścia: 0
+09:45 kontekst: SPY 736.71 (+0.06%), ^VIX 15.51 (-0.26%), CL=F 76.78 (-2.72%), GC=F 3556.60 (-0.21%), DX-Y.NYB 106.81 (-0.00%)

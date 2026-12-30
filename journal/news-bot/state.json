@@ -1,68 +1,11 @@
 {
   "final_report_day": "2026-12-29",
-  "last_step": "2026-12-30 09:30",
-  "open": [
-    {
-      "cel": "276.74",
-      "czas": "2026-12-29 09:45",
-      "czas_wyjscia": "",
-      "formacja_1h": "wzrostowe: HAMMER",
-      "ilosc": "0.2283",
-      "kierunek": "kupno",
-      "naglowek": "Gaza's recorded war death toll reaches 75,000 as civilians continue to be killed",
-      "potwierdzenie_15m": "zamknięcie 273.55 nad maks. poprzedniej 273.48",
-      "powod_wyjscia": "",
-      "spolka": "LHX",
-      "stop": "272.18",
-      "trend_1d": "zamknięcie 273.31 vs SMA50 264.01",
-      "wejscie": "273.70",
-      "wyjscie": "",
-      "wynik_pct": "",
-      "wynik_usd": "",
-      "zrodlo": "Google News / Latin Times"
-    },
-    {
-      "cel": "178.68",
-      "czas": "2026-12-29 10:15",
-      "czas_wyjscia": "",
-      "formacja_1h": "spadkowe: ADVANCEBLOCK; neutralne: SHORTLINE",
-      "ilosc": "0.3431",
-      "kierunek": "sprzedaż krótka",
-      "naglowek": "Strategy (MSTR) Stock Is Under Pressure From New US China Chip Curbs",
-      "potwierdzenie_15m": "zamknięcie 182.26 pod min. poprzedniej 183.34",
-      "powod_wyjscia": "",
-      "spolka": "LRCX",
-      "stop": "183.90",
-      "trend_1d": "zamknięcie 185.93 vs SMA50 210.85",
-      "wejscie": "182.16",
-      "wyjscie": "",
-      "wynik_pct": "",
-      "wynik_usd": "",
-      "zrodlo": "Google News / Yahoo Finance"
-    },
-    {
-      "cel": "139.26",
-      "czas": "2026-12-29 13:15",
-      "czas_wyjscia": "",
-      "formacja_1h": "spadkowe: BELTHOLD, ENGULFING; neutralne: LONGLINE",
-      "ilosc": "0.4464",
-      "kierunek": "sprzedaż krótka",
-      "naglowek": "SanDisk Nearly Tripled in 2026. Can It Survive the New Chip Curbs?",
-      "potwierdzenie_15m": "zamknięcie 140.08 pod min. poprzedniej 140.26",
-      "powod_wyjscia": "",
-      "spolka": "NVDA",
-      "stop": "140.37",
-      "trend_1d": "zamknięcie 141.85 vs SMA50 165.70",
-      "wejscie": "140.00",
-      "wyjscie": "",
-      "wynik_pct": "",
-      "wynik_usd": "",
-      "zrodlo": "Yahoo Finance"
-    }
-  ],
+  "last_step": "2026-12-30 09:45",
+  "open": [],
   "paper": true,
   "steps": [
-    "09:30"
+    "09:30",
+    "09:45"
   ],
   "steps_day": "2026-12-30"
 }
