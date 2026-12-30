@@ -111,3 +111,39 @@
 10:15 wiadomości w oknie: 534, kandydaci: 6, wejścia: 0
 10:15 kontekst: SPY 736.11 (-0.02%), ^VIX 15.48 (-0.45%), CL=F 76.81 (-2.69%), GC=F 3568.40 (+0.12%), DX-Y.NYB 106.82 (+0.01%)
 10:15 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
+10:30 AAPL: wiadomości w obie strony, pomijam
+10:30 AMZN: wiadomości w obie strony, pomijam
+10:30 BBY: wiadomości w obie strony, pomijam
+10:30 CCL: wiadomości w obie strony, pomijam
+10:30 COP: wiadomości w obie strony, pomijam
+10:30 CVX: wiadomości w obie strony, pomijam
+10:30 DAL: wiadomości w obie strony, pomijam
+10:30 DHI: wiadomości w obie strony, pomijam
+10:30 DLTR: wiadomości w obie strony, pomijam
+10:30 DVN: wiadomości w obie strony, pomijam
+10:30 EOG: wiadomości w obie strony, pomijam
+10:30 F: wiadomości w obie strony, pomijam
+10:30 GD: wiadomości w obie strony, pomijam
+10:30 GM: wiadomości w obie strony, pomijam
+10:30 HAL: wiadomości w obie strony, pomijam
+10:30 LEN: wiadomości w obie strony, pomijam
+10:30 LHX: wiadomości w obie strony, pomijam
+10:30 LMT: wiadomości w obie strony, pomijam
+10:30 META: wiadomości w obie strony, pomijam
+10:30 NCLH: wiadomości w obie strony, pomijam
+10:30 NFLX: wiadomości w obie strony, pomijam
+10:30 NOC: wiadomości w obie strony, pomijam
+10:30 NUE: wiadomości w obie strony, pomijam
+10:30 OXY: wiadomości w obie strony, pomijam
+10:30 PHM: wiadomości w obie strony, pomijam
+10:30 RCL: wiadomości w obie strony, pomijam
+10:30 RTX: wiadomości w obie strony, pomijam
+10:30 SLB: wiadomości w obie strony, pomijam
+10:30 STLD: wiadomości w obie strony, pomijam
+10:30 TGT: wiadomości w obie strony, pomijam
+10:30 TSLA: wiadomości w obie strony, pomijam
+10:30 UAL: wiadomości w obie strony, pomijam
+10:30 XOM: wiadomości w obie strony, pomijam
+10:30 wiadomości w oknie: 516, kandydaci: 6, wejścia: 0
+10:30 kontekst: SPY 735.24 (-0.14%), ^VIX 15.39 (-1.03%), CL=F 76.82 (-2.67%), GC=F 3561.90 (-0.06%), DX-Y.NYB 106.88 (+0.06%)
+10:30 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
