@@ -679,3 +679,39 @@
 14:15 XOM: wiadomości w obie strony, pomijam
 14:15 wiadomości w oknie: 560, kandydaci: 8, wejścia: 0
 14:15 kontekst: SPY 728.50 (-1.06%), ^VIX 17.00 (+9.32%), CL=F 76.63 (-2.91%), GC=F 3539.80 (-0.68%), DX-Y.NYB 106.93 (+0.12%)
+14:30 AAPL: wiadomości w obie strony, pomijam
+14:30 AMZN: wiadomości w obie strony, pomijam
+14:30 BBY: wiadomości w obie strony, pomijam
+14:30 CCL: wiadomości w obie strony, pomijam
+14:30 COP: wiadomości w obie strony, pomijam
+14:30 CVX: wiadomości w obie strony, pomijam
+14:30 DAL: wiadomości w obie strony, pomijam
+14:30 DHI: wiadomości w obie strony, pomijam
+14:30 DLTR: wiadomości w obie strony, pomijam
+14:30 DVN: wiadomości w obie strony, pomijam
+14:30 EOG: wiadomości w obie strony, pomijam
+14:30 F: wiadomości w obie strony, pomijam
+14:30 GD: wiadomości w obie strony, pomijam
+14:30 GM: wiadomości w obie strony, pomijam
+14:30 HAL: wiadomości w obie strony, pomijam
+14:30 LEN: wiadomości w obie strony, pomijam
+14:30 LHX: wiadomości w obie strony, pomijam
+14:30 LMT: wiadomości w obie strony, pomijam
+14:30 META: wiadomości w obie strony, pomijam
+14:30 NCLH: wiadomości w obie strony, pomijam
+14:30 NFLX: wiadomości w obie strony, pomijam
+14:30 NOC: wiadomości w obie strony, pomijam
+14:30 NUE: wiadomości w obie strony, pomijam
+14:30 OXY: wiadomości w obie strony, pomijam
+14:30 PHM: wiadomości w obie strony, pomijam
+14:30 RCL: wiadomości w obie strony, pomijam
+14:30 RTX: wiadomości w obie strony, pomijam
+14:30 SLB: wiadomości w obie strony, pomijam
+14:30 STLD: wiadomości w obie strony, pomijam
+14:30 TGT: wiadomości w obie strony, pomijam
+14:30 TSLA: wiadomości w obie strony, pomijam
+14:30 UAL: wiadomości w obie strony, pomijam
+14:30 XOM: wiadomości w obie strony, pomijam
+14:30 wiadomości w oknie: 537, kandydaci: 8, wejścia: 0
+14:30 kontekst: SPY 727.42 (-1.20%), ^VIX 17.10 (+9.97%), CL=F 76.63 (-2.91%), GC=F 3539.80 (-0.68%), DX-Y.NYB 106.87 (+0.06%)
+14:30 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
