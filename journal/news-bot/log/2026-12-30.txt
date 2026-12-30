@@ -1,0 +1,3 @@
+09:30 poza oknem wejść; otwarte: 3
+09:30 kontekst: SPY 736.25 (-0.00%), ^VIX 15.51 (-0.26%), CL=F 78.76 (-0.22%), GC=F 3554.60 (-0.27%), DX-Y.NYB 106.79 (-0.02%)
+09:30 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
