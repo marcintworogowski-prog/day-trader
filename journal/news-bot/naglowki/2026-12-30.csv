@@ -4143,3 +4143,57 @@ czas_et,spolka,regula,kierunek,naglowek,zrodlo,decyzja
 2026-12-30 14:00,CCL,ropa_w_dol,up,Oil Prices Fall as U.S. Inventory Build Outweighs Middle East Risks,Google News / WSJ,wiadomości w obie strony
 2026-12-30 14:00,RCL,ropa_w_dol,up,Oil Prices Fall as U.S. Inventory Build Outweighs Middle East Risks,Google News / WSJ,wiadomości w obie strony
 2026-12-30 14:00,NCLH,ropa_w_dol,up,Oil Prices Fall as U.S. Inventory Build Outweighs Middle East Risks,Google News / WSJ,wiadomości w obie strony
+2026-12-30 14:15,DHI,fed_podwyzka,down,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,wiadomości w obie strony
+2026-12-30 14:15,LEN,fed_podwyzka,down,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,wiadomości w obie strony
+2026-12-30 14:15,PHM,fed_podwyzka,down,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,wiadomości w obie strony
+2026-12-30 14:15,TSLA,fed_podwyzka,down,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,wiadomości w obie strony
+2026-12-30 14:15,AMZN,fed_podwyzka,down,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,wiadomości w obie strony
+2026-12-30 14:15,META,fed_podwyzka,down,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,wiadomości w obie strony
+2026-12-30 14:15,NFLX,fed_podwyzka,down,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,wiadomości w obie strony
+2026-12-30 14:15,JPM,fed_podwyzka,up,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,brak zgodności trendu 1d
+2026-12-30 14:15,BAC,fed_podwyzka,up,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,brak zgodności trendu 1d
+2026-12-30 14:15,WFC,fed_podwyzka,up,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,brak zgodności trendu 1d
+2026-12-30 14:15,C,fed_podwyzka,up,Fed Minutes Show All Officials Supported December Rate Hike,Google News / Bloomberg,brak zgodności trendu 1d
+2026-12-30 14:15,NFLX,prognoza_w_dol,down,Netflix (NFLX) Cut Its 2026 Ad Revenue Forecast. Can 15 New Markets Help in 2027?,Yahoo Finance,wiadomości w obie strony
+2026-12-30 14:15,DHI,fed_podwyzka,down,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,wiadomości w obie strony
+2026-12-30 14:15,LEN,fed_podwyzka,down,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,wiadomości w obie strony
+2026-12-30 14:15,PHM,fed_podwyzka,down,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,wiadomości w obie strony
+2026-12-30 14:15,TSLA,fed_podwyzka,down,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,wiadomości w obie strony
+2026-12-30 14:15,AMZN,fed_podwyzka,down,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,wiadomości w obie strony
+2026-12-30 14:15,META,fed_podwyzka,down,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,wiadomości w obie strony
+2026-12-30 14:15,NFLX,fed_podwyzka,down,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,wiadomości w obie strony
+2026-12-30 14:15,JPM,fed_podwyzka,up,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,brak zgodności trendu 1d
+2026-12-30 14:15,BAC,fed_podwyzka,up,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,brak zgodności trendu 1d
+2026-12-30 14:15,WFC,fed_podwyzka,up,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,brak zgodności trendu 1d
+2026-12-30 14:15,C,fed_podwyzka,up,Fed Officials See More Rate Hikes As Inflation Progress Stalls,Google News / Forbes Middle East,brak zgodności trendu 1d
+2026-12-30 14:15,LMT,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,NOC,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,RTX,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,GD,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,LHX,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,XOM,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,CVX,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,COP,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,EOG,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,OXY,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,SLB,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,HAL,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,DVN,wojna_eskalacja,up,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,DAL,wojna_eskalacja,down,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,UAL,wojna_eskalacja,down,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,CCL,wojna_eskalacja,down,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,RCL,wojna_eskalacja,down,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,NCLH,wojna_eskalacja,down,Ambassador Bolton analyses US bombing of Cuba and its global geopolitical consequences - India Today,Google News / India Today,wiadomości w obie strony
+2026-12-30 14:15,XOM,ropa_w_dol,down,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,CVX,ropa_w_dol,down,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,COP,ropa_w_dol,down,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,EOG,ropa_w_dol,down,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,OXY,ropa_w_dol,down,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,SLB,ropa_w_dol,down,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,HAL,ropa_w_dol,down,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,DVN,ropa_w_dol,down,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,DAL,ropa_w_dol,up,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,UAL,ropa_w_dol,up,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,CCL,ropa_w_dol,up,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,RCL,ropa_w_dol,up,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
+2026-12-30 14:15,NCLH,ropa_w_dol,up,Oil prices fall more than 2% as rising U.S. inventories pressure markets,Google News / Oil & Gas 360,wiadomości w obie strony
