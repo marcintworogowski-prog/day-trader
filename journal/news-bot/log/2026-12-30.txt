@@ -504,3 +504,38 @@
 13:00 XOM: wiadomości w obie strony, pomijam
 13:00 wiadomości w oknie: 620, kandydaci: 8, wejścia: 0
 13:00 kontekst: SPY 730.02 (-0.85%), ^VIX 16.54 (+6.37%), CL=F 76.89 (-2.58%), GC=F 3529.50 (-0.97%), DX-Y.NYB 106.93 (+0.12%)
+13:15 AAPL: wiadomości w obie strony, pomijam
+13:15 AMZN: wiadomości w obie strony, pomijam
+13:15 BBY: wiadomości w obie strony, pomijam
+13:15 CCL: wiadomości w obie strony, pomijam
+13:15 COP: wiadomości w obie strony, pomijam
+13:15 CVX: wiadomości w obie strony, pomijam
+13:15 DAL: wiadomości w obie strony, pomijam
+13:15 DHI: wiadomości w obie strony, pomijam
+13:15 DLTR: wiadomości w obie strony, pomijam
+13:15 DVN: wiadomości w obie strony, pomijam
+13:15 EOG: wiadomości w obie strony, pomijam
+13:15 F: wiadomości w obie strony, pomijam
+13:15 GD: wiadomości w obie strony, pomijam
+13:15 GM: wiadomości w obie strony, pomijam
+13:15 HAL: wiadomości w obie strony, pomijam
+13:15 LEN: wiadomości w obie strony, pomijam
+13:15 LHX: wiadomości w obie strony, pomijam
+13:15 LMT: wiadomości w obie strony, pomijam
+13:15 META: wiadomości w obie strony, pomijam
+13:15 NCLH: wiadomości w obie strony, pomijam
+13:15 NFLX: wiadomości w obie strony, pomijam
+13:15 NOC: wiadomości w obie strony, pomijam
+13:15 NUE: wiadomości w obie strony, pomijam
+13:15 OXY: wiadomości w obie strony, pomijam
+13:15 PHM: wiadomości w obie strony, pomijam
+13:15 RCL: wiadomości w obie strony, pomijam
+13:15 RTX: wiadomości w obie strony, pomijam
+13:15 SLB: wiadomości w obie strony, pomijam
+13:15 STLD: wiadomości w obie strony, pomijam
+13:15 TGT: wiadomości w obie strony, pomijam
+13:15 TSLA: wiadomości w obie strony, pomijam
+13:15 UAL: wiadomości w obie strony, pomijam
+13:15 XOM: wiadomości w obie strony, pomijam
+13:15 wiadomości w oknie: 608, kandydaci: 8, wejścia: 0
+13:15 kontekst: SPY 729.53 (-0.92%), ^VIX 16.69 (+7.33%), CL=F 76.97 (-2.48%), GC=F 3528.60 (-1.00%), DX-Y.NYB 106.95 (+0.13%)
