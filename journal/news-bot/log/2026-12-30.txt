@@ -325,3 +325,41 @@
 11:45 XOM: wiadomości w obie strony, pomijam
 11:45 wiadomości w oknie: 610, kandydaci: 7, wejścia: 0
 11:45 kontekst: SPY 731.72 (-0.62%), ^VIX 16.32 (+4.95%), CL=F 76.80 (-2.70%), GC=F 3543.70 (-0.58%), DX-Y.NYB 106.94 (+0.12%)
+12:00 AAPL: wiadomości w obie strony, pomijam
+12:00 AMZN: wiadomości w obie strony, pomijam
+12:00 BBY: wiadomości w obie strony, pomijam
+12:00 CCL: wiadomości w obie strony, pomijam
+12:00 COP: wiadomości w obie strony, pomijam
+12:00 CVX: wiadomości w obie strony, pomijam
+12:00 DAL: wiadomości w obie strony, pomijam
+12:00 DHI: wiadomości w obie strony, pomijam
+12:00 DLTR: wiadomości w obie strony, pomijam
+12:00 DVN: wiadomości w obie strony, pomijam
+12:00 EOG: wiadomości w obie strony, pomijam
+12:00 F: wiadomości w obie strony, pomijam
+12:00 GD: wiadomości w obie strony, pomijam
+12:00 GM: wiadomości w obie strony, pomijam
+12:00 HAL: wiadomości w obie strony, pomijam
+12:00 LEN: wiadomości w obie strony, pomijam
+12:00 LHX: wiadomości w obie strony, pomijam
+12:00 LMT: wiadomości w obie strony, pomijam
+12:00 META: wiadomości w obie strony, pomijam
+12:00 NCLH: wiadomości w obie strony, pomijam
+12:00 NEM: wiadomości w obie strony, pomijam
+12:00 NFLX: wiadomości w obie strony, pomijam
+12:00 NOC: wiadomości w obie strony, pomijam
+12:00 NUE: wiadomości w obie strony, pomijam
+12:00 OXY: wiadomości w obie strony, pomijam
+12:00 PHM: wiadomości w obie strony, pomijam
+12:00 RCL: wiadomości w obie strony, pomijam
+12:00 RTX: wiadomości w obie strony, pomijam
+12:00 SLB: wiadomości w obie strony, pomijam
+12:00 STLD: wiadomości w obie strony, pomijam
+12:00 TGT: wiadomości w obie strony, pomijam
+12:00 TSLA: wiadomości w obie strony, pomijam
+12:00 UAL: wiadomości w obie strony, pomijam
+12:00 XOM: wiadomości w obie strony, pomijam
+12:00 wiadomości w oknie: 518, kandydaci: 5, wejścia: 0
+12:00 kontekst: SPY 731.68 (-0.62%), ^VIX 16.35 (+5.14%), CL=F 76.80 (-2.70%), GC=F 3543.70 (-0.58%), DX-Y.NYB 106.97 (+0.15%)
+12:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
+12:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
