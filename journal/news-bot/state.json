@@ -1,6 +1,6 @@
 {
   "final_report_day": "2026-12-30",
-  "last_step": "2026-12-31 11:30",
+  "last_step": "2026-12-31 11:45",
   "open": [
     {
       "cel": "794.17",
@@ -58,6 +58,25 @@
       "wynik_pct": "",
       "wynik_usd": "",
       "zrodlo": "Yahoo Finance"
+    },
+    {
+      "cel": "169.94",
+      "czas": "2026-12-31 11:45",
+      "czas_wyjscia": "",
+      "formacja_1h": "spadkowe: BELTHOLD, CLOSINGMARUBOZU, MARUBOZU; neutralne: LONGLINE",
+      "ilosc": "0.3633",
+      "kierunek": "sprzedaż krótka",
+      "naglowek": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
+      "potwierdzenie_15m": "zamknięcie 172.10 pod min. poprzedniej 172.62",
+      "powod_wyjscia": "",
+      "spolka": "LRCX",
+      "stop": "173.03",
+      "trend_1d": "zamknięcie 175.84 vs SMA50 207.27",
+      "wejscie": "172.00",
+      "wyjscie": "",
+      "wynik_pct": "",
+      "wynik_usd": "",
+      "zrodlo": "Yahoo Finance"
     }
   ],
   "paper": true,
@@ -70,7 +89,8 @@
     "10:45",
     "11:00",
     "11:15",
-    "11:30"
+    "11:30",
+    "11:45"
   ],
   "steps_day": "2026-12-31"
 }

@@ -287,3 +287,40 @@
 11:30 WEJŚCIE AMAT sprzedaż krótka 0.2186 szt. po 285.88, stop 286.94, cel 283.76 | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
 11:30 wiadomości w oknie: 585, kandydaci: 10, wejścia: 2
 11:30 kontekst: SPY 721.01 (-1.18%), ^VIX 18.61 (+10.64%), CL=F 81.16 (+6.29%), GC=F 3581.80 (+1.36%), DX-Y.NYB 107.28 (+0.26%)
+11:45 AAPL: wiadomości w obie strony, pomijam
+11:45 AMZN: wiadomości w obie strony, pomijam
+11:45 BBY: wiadomości w obie strony, pomijam
+11:45 CCL: wiadomości w obie strony, pomijam
+11:45 COP: wiadomości w obie strony, pomijam
+11:45 CVX: wiadomości w obie strony, pomijam
+11:45 DAL: wiadomości w obie strony, pomijam
+11:45 DHI: wiadomości w obie strony, pomijam
+11:45 DLTR: wiadomości w obie strony, pomijam
+11:45 DVN: wiadomości w obie strony, pomijam
+11:45 EOG: wiadomości w obie strony, pomijam
+11:45 F: wiadomości w obie strony, pomijam
+11:45 GD: wiadomości w obie strony, pomijam
+11:45 GM: wiadomości w obie strony, pomijam
+11:45 HAL: wiadomości w obie strony, pomijam
+11:45 LEN: wiadomości w obie strony, pomijam
+11:45 LHX: wiadomości w obie strony, pomijam
+11:45 LMT: wiadomości w obie strony, pomijam
+11:45 META: wiadomości w obie strony, pomijam
+11:45 NCLH: wiadomości w obie strony, pomijam
+11:45 NFLX: wiadomości w obie strony, pomijam
+11:45 NOC: wiadomości w obie strony, pomijam
+11:45 NUE: wiadomości w obie strony, pomijam
+11:45 OXY: wiadomości w obie strony, pomijam
+11:45 PHM: wiadomości w obie strony, pomijam
+11:45 RCL: wiadomości w obie strony, pomijam
+11:45 RTX: wiadomości w obie strony, pomijam
+11:45 SLB: wiadomości w obie strony, pomijam
+11:45 STLD: wiadomości w obie strony, pomijam
+11:45 TGT: wiadomości w obie strony, pomijam
+11:45 TSLA: wiadomości w obie strony, pomijam
+11:45 UAL: wiadomości w obie strony, pomijam
+11:45 WFC: wiadomości w obie strony, pomijam
+11:45 XOM: wiadomości w obie strony, pomijam
+11:45 WEJŚCIE LRCX sprzedaż krótka 0.3633 szt. po 172.00, stop 173.03, cel 169.94 | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
+11:45 wiadomości w oknie: 584, kandydaci: 8, wejścia: 1
+11:45 kontekst: SPY 721.19 (-1.15%), ^VIX 18.87 (+12.19%), CL=F 81.16 (+6.29%), GC=F 3581.80 (+1.36%), DX-Y.NYB 107.31 (+0.29%)

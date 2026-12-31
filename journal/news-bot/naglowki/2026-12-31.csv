@@ -5908,3 +5908,237 @@ czas_et,spolka,regula,kierunek,naglowek,zrodlo,decyzja
 2026-12-31 11:30,CCL,ropa_w_gore,down,US Stocks Slip As Oil Prices Rise,Google News / Finimize,wiadomości w obie strony
 2026-12-31 11:30,RCL,ropa_w_gore,down,US Stocks Slip As Oil Prices Rise,Google News / Finimize,wiadomości w obie strony
 2026-12-31 11:30,NCLH,ropa_w_gore,down,US Stocks Slip As Oil Prices Rise,Google News / Finimize,wiadomości w obie strony
+2026-12-31 11:45,NVDA,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,limit: NVDA już otwarta
+2026-12-31 11:45,AMAT,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,limit: AMAT już otwarta
+2026-12-31 11:45,LRCX,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,wejście
+2026-12-31 11:45,QCOM,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 11:45,LMT,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,NOC,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,RTX,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,GD,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,LHX,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,XOM,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,CVX,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,COP,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,EOG,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,OXY,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,SLB,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,HAL,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,DVN,wojna_eskalacja,up,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,DAL,wojna_eskalacja,down,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,UAL,wojna_eskalacja,down,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,CCL,wojna_eskalacja,down,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,RCL,wojna_eskalacja,down,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,NCLH,wojna_eskalacja,down,"Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",Google News / 1470 & 100.3 WMBD,wiadomości w obie strony
+2026-12-31 11:45,DHI,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,wiadomości w obie strony
+2026-12-31 11:45,LEN,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,wiadomości w obie strony
+2026-12-31 11:45,PHM,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,wiadomości w obie strony
+2026-12-31 11:45,TSLA,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,wiadomości w obie strony
+2026-12-31 11:45,AMZN,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,wiadomości w obie strony
+2026-12-31 11:45,META,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,wiadomości w obie strony
+2026-12-31 11:45,NFLX,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,wiadomości w obie strony
+2026-12-31 11:45,JPM,fed_podwyzka,up,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak zgodności trendu 1d
+2026-12-31 11:45,BAC,fed_podwyzka,up,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak zgodności trendu 1d
+2026-12-31 11:45,WFC,fed_podwyzka,up,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,wiadomości w obie strony
+2026-12-31 11:45,C,fed_podwyzka,up,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak zgodności trendu 1d
+2026-12-31 11:45,LMT,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,NOC,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,RTX,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,GD,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,LHX,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,XOM,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,CVX,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,COP,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,EOG,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,OXY,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,SLB,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,HAL,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,DVN,wojna_eskalacja,up,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,DAL,wojna_eskalacja,down,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,UAL,wojna_eskalacja,down,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,CCL,wojna_eskalacja,down,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,RCL,wojna_eskalacja,down,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,NCLH,wojna_eskalacja,down,What is the documentary film War Photographer about?,Google News / Britannica,wiadomości w obie strony
+2026-12-31 11:45,DHI,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,wiadomości w obie strony
+2026-12-31 11:45,LEN,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,wiadomości w obie strony
+2026-12-31 11:45,PHM,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,wiadomości w obie strony
+2026-12-31 11:45,TSLA,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,wiadomości w obie strony
+2026-12-31 11:45,AMZN,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,wiadomości w obie strony
+2026-12-31 11:45,META,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,wiadomości w obie strony
+2026-12-31 11:45,NFLX,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,wiadomości w obie strony
+2026-12-31 11:45,JPM,fed_podwyzka,up,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak zgodności trendu 1d
+2026-12-31 11:45,BAC,fed_podwyzka,up,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak zgodności trendu 1d
+2026-12-31 11:45,WFC,fed_podwyzka,up,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,wiadomości w obie strony
+2026-12-31 11:45,C,fed_podwyzka,up,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak zgodności trendu 1d
+2026-12-31 11:45,LMT,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,NOC,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,RTX,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,GD,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,LHX,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,XOM,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,CVX,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,COP,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,EOG,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,OXY,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,SLB,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,HAL,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,DVN,rozejm_pokoj,down,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,DAL,rozejm_pokoj,up,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,UAL,rozejm_pokoj,up,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,CCL,rozejm_pokoj,up,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,RCL,rozejm_pokoj,up,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,NCLH,rozejm_pokoj,up,"Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country",Google News / Il Sole 24 ORE,wiadomości w obie strony
+2026-12-31 11:45,DHI,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:45,LEN,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:45,PHM,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:45,TSLA,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:45,AMZN,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:45,META,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:45,NFLX,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:45,JPM,fed_podwyzka,up,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 11:45,BAC,fed_podwyzka,up,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 11:45,WFC,fed_podwyzka,up,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:45,C,fed_podwyzka,up,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 11:45,LMT,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,NOC,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,RTX,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,GD,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,LHX,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,XOM,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,CVX,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,COP,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,EOG,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,OXY,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,SLB,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,HAL,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,DVN,wojna_eskalacja,up,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,DAL,wojna_eskalacja,down,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,UAL,wojna_eskalacja,down,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,CCL,wojna_eskalacja,down,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,RCL,wojna_eskalacja,down,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,NCLH,wojna_eskalacja,down,The framers agreed: A president shouldn't have the power to start war,Google News / upi,wiadomości w obie strony
+2026-12-31 11:45,TGT,cla_nowe,down,What Donald Trump's new 50% tariffs could mean for Ontario,Google News / Inside Halton,wiadomości w obie strony
+2026-12-31 11:45,BBY,cla_nowe,down,What Donald Trump's new 50% tariffs could mean for Ontario,Google News / Inside Halton,wiadomości w obie strony
+2026-12-31 11:45,DLTR,cla_nowe,down,What Donald Trump's new 50% tariffs could mean for Ontario,Google News / Inside Halton,wiadomości w obie strony
+2026-12-31 11:45,GM,cla_nowe,down,What Donald Trump's new 50% tariffs could mean for Ontario,Google News / Inside Halton,wiadomości w obie strony
+2026-12-31 11:45,F,cla_nowe,down,What Donald Trump's new 50% tariffs could mean for Ontario,Google News / Inside Halton,wiadomości w obie strony
+2026-12-31 11:45,NUE,cla_nowe,up,What Donald Trump's new 50% tariffs could mean for Ontario,Google News / Inside Halton,wiadomości w obie strony
+2026-12-31 11:45,STLD,cla_nowe,up,What Donald Trump's new 50% tariffs could mean for Ontario,Google News / Inside Halton,wiadomości w obie strony
+2026-12-31 11:45,AAPL,cla_nowe,down,What Donald Trump's new 50% tariffs could mean for Ontario,Google News / Inside Halton,wiadomości w obie strony
+2026-12-31 11:45,XOM,ropa_w_gore,up,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,CVX,ropa_w_gore,up,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,COP,ropa_w_gore,up,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,EOG,ropa_w_gore,up,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,OXY,ropa_w_gore,up,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,SLB,ropa_w_gore,up,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,HAL,ropa_w_gore,up,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,DVN,ropa_w_gore,up,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,DAL,ropa_w_gore,down,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,UAL,ropa_w_gore,down,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,CCL,ropa_w_gore,down,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,RCL,ropa_w_gore,down,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,NCLH,ropa_w_gore,down,"Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",Google News / Investor's Business Daily,wiadomości w obie strony
+2026-12-31 11:45,TGT,cla_nowe,down,"Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",Google News / CEO Economy,wiadomości w obie strony
+2026-12-31 11:45,BBY,cla_nowe,down,"Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",Google News / CEO Economy,wiadomości w obie strony
+2026-12-31 11:45,DLTR,cla_nowe,down,"Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",Google News / CEO Economy,wiadomości w obie strony
+2026-12-31 11:45,GM,cla_nowe,down,"Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",Google News / CEO Economy,wiadomości w obie strony
+2026-12-31 11:45,F,cla_nowe,down,"Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",Google News / CEO Economy,wiadomości w obie strony
+2026-12-31 11:45,NUE,cla_nowe,up,"Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",Google News / CEO Economy,wiadomości w obie strony
+2026-12-31 11:45,STLD,cla_nowe,up,"Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",Google News / CEO Economy,wiadomości w obie strony
+2026-12-31 11:45,AAPL,cla_nowe,down,"Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",Google News / CEO Economy,wiadomości w obie strony
+2026-12-31 11:45,XOM,ropa_w_gore,up,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,CVX,ropa_w_gore,up,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,COP,ropa_w_gore,up,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,EOG,ropa_w_gore,up,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,OXY,ropa_w_gore,up,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,SLB,ropa_w_gore,up,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,HAL,ropa_w_gore,up,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,DVN,ropa_w_gore,up,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,DAL,ropa_w_gore,down,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,UAL,ropa_w_gore,down,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,CCL,ropa_w_gore,down,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,RCL,ropa_w_gore,down,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,NCLH,ropa_w_gore,down,Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran,Google News / New York Post,wiadomości w obie strony
+2026-12-31 11:45,LMT,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,NOC,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,RTX,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,GD,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,LHX,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,XOM,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,CVX,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,COP,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,EOG,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,OXY,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,SLB,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,HAL,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,DVN,wojna_eskalacja,up,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,DAL,wojna_eskalacja,down,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,UAL,wojna_eskalacja,down,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,CCL,wojna_eskalacja,down,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,RCL,wojna_eskalacja,down,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,NCLH,wojna_eskalacja,down,My Turn: War on Cuba hits close to home,Google News / Greenfield Recorder,wiadomości w obie strony
+2026-12-31 11:45,XOM,ropa_w_gore,up,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,CVX,ropa_w_gore,up,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,COP,ropa_w_gore,up,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,EOG,ropa_w_gore,up,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,OXY,ropa_w_gore,up,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,SLB,ropa_w_gore,up,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,HAL,ropa_w_gore,up,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,DVN,ropa_w_gore,up,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,DAL,ropa_w_gore,down,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,UAL,ropa_w_gore,down,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,CCL,ropa_w_gore,down,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,RCL,ropa_w_gore,down,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,NCLH,ropa_w_gore,down,Crude Prices Soar as the US May Resume Attacks on Iran,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 11:45,XOM,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,CVX,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,COP,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,EOG,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,OXY,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,SLB,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,HAL,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,DVN,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,DAL,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,UAL,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,CCL,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,RCL,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,NCLH,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more (SPY)",Google News / Seeking Alpha,wiadomości w obie strony
+2026-12-31 11:45,XOM,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,CVX,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,COP,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,EOG,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,OXY,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,SLB,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,HAL,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,DVN,ropa_w_gore,up,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,DAL,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,UAL,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,CCL,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,RCL,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,NCLH,ropa_w_gore,down,"Midday Need to Know: Oil prices spike, copper surges & more",Google News / TradingView,wiadomości w obie strony
+2026-12-31 11:45,TGT,cla_nowe,down,Trump imposes new 15% tariff on copper imports starting Jan. 1,Google News / Investment Executive,wiadomości w obie strony
+2026-12-31 11:45,BBY,cla_nowe,down,Trump imposes new 15% tariff on copper imports starting Jan. 1,Google News / Investment Executive,wiadomości w obie strony
+2026-12-31 11:45,DLTR,cla_nowe,down,Trump imposes new 15% tariff on copper imports starting Jan. 1,Google News / Investment Executive,wiadomości w obie strony
+2026-12-31 11:45,GM,cla_nowe,down,Trump imposes new 15% tariff on copper imports starting Jan. 1,Google News / Investment Executive,wiadomości w obie strony
+2026-12-31 11:45,F,cla_nowe,down,Trump imposes new 15% tariff on copper imports starting Jan. 1,Google News / Investment Executive,wiadomości w obie strony
+2026-12-31 11:45,NUE,cla_nowe,up,Trump imposes new 15% tariff on copper imports starting Jan. 1,Google News / Investment Executive,wiadomości w obie strony
+2026-12-31 11:45,STLD,cla_nowe,up,Trump imposes new 15% tariff on copper imports starting Jan. 1,Google News / Investment Executive,wiadomości w obie strony
+2026-12-31 11:45,AAPL,cla_nowe,down,Trump imposes new 15% tariff on copper imports starting Jan. 1,Google News / Investment Executive,wiadomości w obie strony
+2026-12-31 11:45,LMT,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,NOC,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,RTX,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,GD,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,LHX,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,XOM,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,CVX,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,COP,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,EOG,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,OXY,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,SLB,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,HAL,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,DVN,rozejm_pokoj,down,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,DAL,rozejm_pokoj,up,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,UAL,rozejm_pokoj,up,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,CCL,rozejm_pokoj,up,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,RCL,rozejm_pokoj,up,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 11:45,NCLH,rozejm_pokoj,up,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
