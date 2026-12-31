@@ -5225,3 +5225,252 @@ czas_et,spolka,regula,kierunek,naglowek,zrodlo,decyzja
 2026-12-31 10:45,NUE,cla_nowe,up,Copper prices surge 8% after U.S. announces tariff on refined imports,Google News / Qazinform,wiadomości w obie strony
 2026-12-31 10:45,STLD,cla_nowe,up,Copper prices surge 8% after U.S. announces tariff on refined imports,Google News / Qazinform,wiadomości w obie strony
 2026-12-31 10:45,AAPL,cla_nowe,down,Copper prices surge 8% after U.S. announces tariff on refined imports,Google News / Qazinform,wiadomości w obie strony
+2026-12-31 11:00,QCOM,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,limit: QCOM już była dziś
+2026-12-31 11:00,XOM,ropa_w_gore,up,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,CVX,ropa_w_gore,up,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,COP,ropa_w_gore,up,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,EOG,ropa_w_gore,up,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,OXY,ropa_w_gore,up,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,SLB,ropa_w_gore,up,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,HAL,ropa_w_gore,up,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,DVN,ropa_w_gore,up,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,DAL,ropa_w_gore,down,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,UAL,ropa_w_gore,down,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,CCL,ropa_w_gore,down,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,RCL,ropa_w_gore,down,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,NCLH,ropa_w_gore,down,Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026 -- Update,Google News / marketscreener.com,wiadomości w obie strony
+2026-12-31 11:00,LMT,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,NOC,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,RTX,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,GD,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,LHX,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,XOM,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,CVX,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,COP,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,EOG,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,OXY,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,SLB,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,HAL,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,DVN,wojna_eskalacja,up,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,DAL,wojna_eskalacja,down,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,UAL,wojna_eskalacja,down,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,CCL,wojna_eskalacja,down,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,RCL,wojna_eskalacja,down,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,NCLH,wojna_eskalacja,down,The United States’s year at war,Google News / FOX21 News Colorado,wiadomości w obie strony
+2026-12-31 11:00,LMT,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,NOC,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,RTX,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,GD,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,LHX,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,XOM,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,CVX,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,COP,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,EOG,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,OXY,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,SLB,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,HAL,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,DVN,wojna_eskalacja,up,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,DAL,wojna_eskalacja,down,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,UAL,wojna_eskalacja,down,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,CCL,wojna_eskalacja,down,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,RCL,wojna_eskalacja,down,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,NCLH,wojna_eskalacja,down,"Editorial: Trump, war and national priorities",Google News / Addison Independent,wiadomości w obie strony
+2026-12-31 11:00,GS,prognoza_w_dol,down,HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes,Yahoo Finance,limit: GS już otwarta
+2026-12-31 11:00,LMT,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,NOC,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,RTX,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,GD,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,LHX,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,XOM,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,CVX,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,COP,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,EOG,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,OXY,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,SLB,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,HAL,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,DVN,wojna_eskalacja,up,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,DAL,wojna_eskalacja,down,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,UAL,wojna_eskalacja,down,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,CCL,wojna_eskalacja,down,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,RCL,wojna_eskalacja,down,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,NCLH,wojna_eskalacja,down,No War on Cuba! National Days of Action,Google News / CODEPINK - Women for Peace,wiadomości w obie strony
+2026-12-31 11:00,TGT,cla_ulga,up,India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1,Google News / Vinetur,wiadomości w obie strony
+2026-12-31 11:00,BBY,cla_ulga,up,India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1,Google News / Vinetur,wiadomości w obie strony
+2026-12-31 11:00,DLTR,cla_ulga,up,India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1,Google News / Vinetur,wiadomości w obie strony
+2026-12-31 11:00,GM,cla_ulga,up,India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1,Google News / Vinetur,wiadomości w obie strony
+2026-12-31 11:00,F,cla_ulga,up,India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1,Google News / Vinetur,wiadomości w obie strony
+2026-12-31 11:00,NUE,cla_ulga,down,India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1,Google News / Vinetur,wiadomości w obie strony
+2026-12-31 11:00,STLD,cla_ulga,down,India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1,Google News / Vinetur,wiadomości w obie strony
+2026-12-31 11:00,AAPL,cla_ulga,up,India Will Cut Tariffs on British Alcoholic Drinks Starting Jan. 1,Google News / Vinetur,wiadomości w obie strony
+2026-12-31 11:00,XOM,ropa_w_gore,up,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,CVX,ropa_w_gore,up,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,COP,ropa_w_gore,up,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,EOG,ropa_w_gore,up,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,OXY,ropa_w_gore,up,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,SLB,ropa_w_gore,up,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,HAL,ropa_w_gore,up,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,DVN,ropa_w_gore,up,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,DAL,ropa_w_gore,down,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,UAL,ropa_w_gore,down,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,CCL,ropa_w_gore,down,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,RCL,ropa_w_gore,down,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,NCLH,ropa_w_gore,down,Oil Jumps on Iran Tensions,Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,DHI,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,LEN,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,PHM,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,TSLA,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,AMZN,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,META,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,NFLX,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,JPM,fed_podwyzka,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 11:00,BAC,fed_podwyzka,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 11:00,WFC,fed_podwyzka,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 11:00,C,fed_podwyzka,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 11:00,XOM,ropa_w_gore,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,CVX,ropa_w_gore,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,COP,ropa_w_gore,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,EOG,ropa_w_gore,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,OXY,ropa_w_gore,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,SLB,ropa_w_gore,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,HAL,ropa_w_gore,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,DVN,ropa_w_gore,up,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,DAL,ropa_w_gore,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,UAL,ropa_w_gore,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,CCL,ropa_w_gore,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,RCL,ropa_w_gore,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,NCLH,ropa_w_gore,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,wiadomości w obie strony
+2026-12-31 11:00,XOM,ropa_w_gore,up,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,CVX,ropa_w_gore,up,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,COP,ropa_w_gore,up,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,EOG,ropa_w_gore,up,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,OXY,ropa_w_gore,up,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,SLB,ropa_w_gore,up,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,HAL,ropa_w_gore,up,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,DVN,ropa_w_gore,up,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,DAL,ropa_w_gore,down,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,UAL,ropa_w_gore,down,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,CCL,ropa_w_gore,down,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,RCL,ropa_w_gore,down,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,NCLH,ropa_w_gore,down,Trump Drives Markets With Oil and Copper Jump,Google News / WSJ,wiadomości w obie strony
+2026-12-31 11:00,DHI,fed_podwyzka,down,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:00,LEN,fed_podwyzka,down,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:00,PHM,fed_podwyzka,down,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:00,TSLA,fed_podwyzka,down,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:00,AMZN,fed_podwyzka,down,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:00,META,fed_podwyzka,down,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:00,NFLX,fed_podwyzka,down,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,wiadomości w obie strony
+2026-12-31 11:00,JPM,fed_podwyzka,up,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 11:00,BAC,fed_podwyzka,up,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 11:00,WFC,fed_podwyzka,up,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 11:00,C,fed_podwyzka,up,Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 11:00,LMT,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,NOC,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,RTX,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,GD,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,LHX,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,XOM,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,CVX,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,COP,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,EOG,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,OXY,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,SLB,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,HAL,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,DVN,wojna_eskalacja,up,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,DAL,wojna_eskalacja,down,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,UAL,wojna_eskalacja,down,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,CCL,wojna_eskalacja,down,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,RCL,wojna_eskalacja,down,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,NCLH,wojna_eskalacja,down,Trump ‘Seriously Weighing’ a Return to War Against Iran,Google News / National Review,wiadomości w obie strony
+2026-12-31 11:00,XOM,ropa_w_gore,up,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,CVX,ropa_w_gore,up,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,COP,ropa_w_gore,up,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,EOG,ropa_w_gore,up,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,OXY,ropa_w_gore,up,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,SLB,ropa_w_gore,up,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,HAL,ropa_w_gore,up,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,DVN,ropa_w_gore,up,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,DAL,ropa_w_gore,down,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,UAL,ropa_w_gore,down,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,CCL,ropa_w_gore,down,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,RCL,ropa_w_gore,down,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,NCLH,ropa_w_gore,down,Iran warns US against renewed strikes as oil prices jump,Google News / The Hill,wiadomości w obie strony
+2026-12-31 11:00,TGT,cla_nowe,down,Copper price soars in New York as Trump imposes tariff on refined metal,Google News / Mining.com,wiadomości w obie strony
+2026-12-31 11:00,BBY,cla_nowe,down,Copper price soars in New York as Trump imposes tariff on refined metal,Google News / Mining.com,wiadomości w obie strony
+2026-12-31 11:00,DLTR,cla_nowe,down,Copper price soars in New York as Trump imposes tariff on refined metal,Google News / Mining.com,wiadomości w obie strony
+2026-12-31 11:00,GM,cla_nowe,down,Copper price soars in New York as Trump imposes tariff on refined metal,Google News / Mining.com,wiadomości w obie strony
+2026-12-31 11:00,F,cla_nowe,down,Copper price soars in New York as Trump imposes tariff on refined metal,Google News / Mining.com,wiadomości w obie strony
+2026-12-31 11:00,NUE,cla_nowe,up,Copper price soars in New York as Trump imposes tariff on refined metal,Google News / Mining.com,wiadomości w obie strony
+2026-12-31 11:00,STLD,cla_nowe,up,Copper price soars in New York as Trump imposes tariff on refined metal,Google News / Mining.com,wiadomości w obie strony
+2026-12-31 11:00,AAPL,cla_nowe,down,Copper price soars in New York as Trump imposes tariff on refined metal,Google News / Mining.com,wiadomości w obie strony
+2026-12-31 11:00,LMT,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,NOC,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,RTX,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,GD,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,LHX,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,XOM,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,CVX,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,COP,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,EOG,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,OXY,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,SLB,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,HAL,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,DVN,wojna_eskalacja,up,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,DAL,wojna_eskalacja,down,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,UAL,wojna_eskalacja,down,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,CCL,wojna_eskalacja,down,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,RCL,wojna_eskalacja,down,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,NCLH,wojna_eskalacja,down,Russia Is Reviving World War II Airfields Near Estonia—Could They Become Drone Bases?,Google News / UNITED24 Media,wiadomości w obie strony
+2026-12-31 11:00,LMT,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,NOC,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,RTX,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,GD,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,LHX,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,XOM,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,CVX,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,COP,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,EOG,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,OXY,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,SLB,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,HAL,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,DVN,wojna_eskalacja,up,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,DAL,wojna_eskalacja,down,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,UAL,wojna_eskalacja,down,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,CCL,wojna_eskalacja,down,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,RCL,wojna_eskalacja,down,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,NCLH,wojna_eskalacja,down,Trump sends war powers notification on Cuba to Congress,Google News / NBC News,wiadomości w obie strony
+2026-12-31 11:00,LMT,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,NOC,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,RTX,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,GD,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,LHX,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,XOM,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,CVX,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,COP,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,EOG,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,OXY,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,SLB,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,HAL,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,DVN,wojna_eskalacja,up,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,DAL,wojna_eskalacja,down,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,UAL,wojna_eskalacja,down,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,CCL,wojna_eskalacja,down,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,RCL,wojna_eskalacja,down,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,NCLH,wojna_eskalacja,down,"A year of war, from Iran to Ukraine",Google News / 11Alive.com,wiadomości w obie strony
+2026-12-31 11:00,LMT,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,NOC,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,RTX,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,GD,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,LHX,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,XOM,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,CVX,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,COP,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,EOG,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,OXY,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,SLB,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,HAL,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,DVN,wojna_eskalacja,up,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,DAL,wojna_eskalacja,down,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,UAL,wojna_eskalacja,down,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,CCL,wojna_eskalacja,down,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,RCL,wojna_eskalacja,down,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony
+2026-12-31 11:00,NCLH,wojna_eskalacja,down,Iran Says It Is Ready For War As Trump Weighs New Strikes,Google News / tovima.com,wiadomości w obie strony

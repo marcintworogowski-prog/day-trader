@@ -178,3 +178,39 @@
 10:45 WEJŚCIE GS sprzedaż krótka 0.0782 szt. po 798.33, stop 800.41, cel 794.17 | HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Ex
 10:45 wiadomości w oknie: 562, kandydaci: 12, wejścia: 1
 10:45 kontekst: SPY 723.49 (-0.84%), ^VIX 18.06 (+7.37%), CL=F 81.27 (+6.43%), GC=F 3603.20 (+1.97%), DX-Y.NYB 107.20 (+0.19%)
+11:00 AAPL: wiadomości w obie strony, pomijam
+11:00 AMZN: wiadomości w obie strony, pomijam
+11:00 BBY: wiadomości w obie strony, pomijam
+11:00 CCL: wiadomości w obie strony, pomijam
+11:00 COP: wiadomości w obie strony, pomijam
+11:00 CVX: wiadomości w obie strony, pomijam
+11:00 DAL: wiadomości w obie strony, pomijam
+11:00 DHI: wiadomości w obie strony, pomijam
+11:00 DLTR: wiadomości w obie strony, pomijam
+11:00 DVN: wiadomości w obie strony, pomijam
+11:00 EOG: wiadomości w obie strony, pomijam
+11:00 F: wiadomości w obie strony, pomijam
+11:00 GD: wiadomości w obie strony, pomijam
+11:00 GM: wiadomości w obie strony, pomijam
+11:00 HAL: wiadomości w obie strony, pomijam
+11:00 LEN: wiadomości w obie strony, pomijam
+11:00 LHX: wiadomości w obie strony, pomijam
+11:00 LMT: wiadomości w obie strony, pomijam
+11:00 META: wiadomości w obie strony, pomijam
+11:00 NCLH: wiadomości w obie strony, pomijam
+11:00 NFLX: wiadomości w obie strony, pomijam
+11:00 NOC: wiadomości w obie strony, pomijam
+11:00 NUE: wiadomości w obie strony, pomijam
+11:00 OXY: wiadomości w obie strony, pomijam
+11:00 PHM: wiadomości w obie strony, pomijam
+11:00 RCL: wiadomości w obie strony, pomijam
+11:00 RTX: wiadomości w obie strony, pomijam
+11:00 SLB: wiadomości w obie strony, pomijam
+11:00 STLD: wiadomości w obie strony, pomijam
+11:00 TGT: wiadomości w obie strony, pomijam
+11:00 TSLA: wiadomości w obie strony, pomijam
+11:00 UAL: wiadomości w obie strony, pomijam
+11:00 XOM: wiadomości w obie strony, pomijam
+11:00 wiadomości w oknie: 534, kandydaci: 11, wejścia: 0
+11:00 kontekst: SPY 723.35 (-0.86%), ^VIX 18.38 (+9.27%), CL=F 81.27 (+6.43%), GC=F 3603.20 (+1.97%), DX-Y.NYB 107.20 (+0.19%)
+11:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
