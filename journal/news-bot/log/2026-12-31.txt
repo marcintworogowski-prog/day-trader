@@ -360,3 +360,41 @@
 12:15 kontekst: SPY 720.44 (-1.26%), ^VIX 18.49 (+9.93%), CL=F 80.95 (+6.01%), GC=F 3593.50 (+1.70%), DX-Y.NYB 107.37 (+0.34%)
 12:30 komplet pozycji (4), bez nowych wejść
 12:30 kontekst: SPY 720.84 (-1.20%), ^VIX 18.76 (+11.53%), CL=F 80.94 (+6.00%), GC=F 3593.70 (+1.70%), DX-Y.NYB 107.39 (+0.36%)
+12:45 WYJŚCIE GS sprzedaż krótka po 794.57 (cel): +0.29 $ (+0.47%)
+12:45 WYJŚCIE AMAT sprzedaż krótka po 283.91 (cel): +0.43 $ (+0.69%)
+12:45 AAPL: wiadomości w obie strony, pomijam
+12:45 AMZN: wiadomości w obie strony, pomijam
+12:45 BBY: wiadomości w obie strony, pomijam
+12:45 CCL: wiadomości w obie strony, pomijam
+12:45 COP: wiadomości w obie strony, pomijam
+12:45 CVX: wiadomości w obie strony, pomijam
+12:45 DAL: wiadomości w obie strony, pomijam
+12:45 DHI: wiadomości w obie strony, pomijam
+12:45 DLTR: wiadomości w obie strony, pomijam
+12:45 DVN: wiadomości w obie strony, pomijam
+12:45 EOG: wiadomości w obie strony, pomijam
+12:45 F: wiadomości w obie strony, pomijam
+12:45 GD: wiadomości w obie strony, pomijam
+12:45 GM: wiadomości w obie strony, pomijam
+12:45 HAL: wiadomości w obie strony, pomijam
+12:45 LEN: wiadomości w obie strony, pomijam
+12:45 LHX: wiadomości w obie strony, pomijam
+12:45 LMT: wiadomości w obie strony, pomijam
+12:45 META: wiadomości w obie strony, pomijam
+12:45 NCLH: wiadomości w obie strony, pomijam
+12:45 NFLX: wiadomości w obie strony, pomijam
+12:45 NOC: wiadomości w obie strony, pomijam
+12:45 NUE: wiadomości w obie strony, pomijam
+12:45 OXY: wiadomości w obie strony, pomijam
+12:45 PHM: wiadomości w obie strony, pomijam
+12:45 RCL: wiadomości w obie strony, pomijam
+12:45 RTX: wiadomości w obie strony, pomijam
+12:45 SLB: wiadomości w obie strony, pomijam
+12:45 STLD: wiadomości w obie strony, pomijam
+12:45 TGT: wiadomości w obie strony, pomijam
+12:45 TSLA: wiadomości w obie strony, pomijam
+12:45 UAL: wiadomości w obie strony, pomijam
+12:45 WFC: wiadomości w obie strony, pomijam
+12:45 XOM: wiadomości w obie strony, pomijam
+12:45 wiadomości w oknie: 568, kandydaci: 4, wejścia: 0
+12:45 kontekst: SPY 719.01 (-1.45%), ^VIX 18.75 (+11.47%), CL=F 80.94 (+6.00%), GC=F 3593.70 (+1.70%), DX-Y.NYB 107.44 (+0.41%)
