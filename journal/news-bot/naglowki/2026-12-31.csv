@@ -4758,3 +4758,127 @@ czas_et,spolka,regula,kierunek,naglowek,zrodlo,decyzja
 2026-12-31 10:00,NUE,cla_nowe,up,Trump slaps 15% tariff on copper imports starting New Year’s Day — here’s what could get more expensive,Google News / New York Post,wiadomości w obie strony
 2026-12-31 10:00,STLD,cla_nowe,up,Trump slaps 15% tariff on copper imports starting New Year’s Day — here’s what could get more expensive,Google News / New York Post,wiadomości w obie strony
 2026-12-31 10:00,AAPL,cla_nowe,down,Trump slaps 15% tariff on copper imports starting New Year’s Day — here’s what could get more expensive,Google News / New York Post,wiadomości w obie strony
+2026-12-31 10:15,QCOM,eksport_chipow,down,New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes,Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 10:15,QCOM,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 10:15,XOM,ropa_w_gore,up,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,CVX,ropa_w_gore,up,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,COP,ropa_w_gore,up,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,EOG,ropa_w_gore,up,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,OXY,ropa_w_gore,up,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,SLB,ropa_w_gore,up,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,HAL,ropa_w_gore,up,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,DVN,ropa_w_gore,up,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,DAL,ropa_w_gore,down,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,UAL,ropa_w_gore,down,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,CCL,ropa_w_gore,down,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,RCL,ropa_w_gore,down,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,NCLH,ropa_w_gore,down,"Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years",Google News / TradingView,wiadomości w obie strony
+2026-12-31 10:15,XOM,ropa_w_gore,up,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,CVX,ropa_w_gore,up,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,COP,ropa_w_gore,up,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,EOG,ropa_w_gore,up,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,OXY,ropa_w_gore,up,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,SLB,ropa_w_gore,up,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,HAL,ropa_w_gore,up,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,DVN,ropa_w_gore,up,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,DAL,ropa_w_gore,down,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,UAL,ropa_w_gore,down,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,CCL,ropa_w_gore,down,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,RCL,ropa_w_gore,down,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,NCLH,ropa_w_gore,down,"Oil benchmarks post mixed weekly performance amid Mideast tensions, rising US stocks",Google News / Anadolu Ajansı,wiadomości w obie strony
+2026-12-31 10:15,XOM,ropa_w_gore,up,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,CVX,ropa_w_gore,up,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,COP,ropa_w_gore,up,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,EOG,ropa_w_gore,up,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,OXY,ropa_w_gore,up,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,SLB,ropa_w_gore,up,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,HAL,ropa_w_gore,up,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,DVN,ropa_w_gore,up,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,DAL,ropa_w_gore,down,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,UAL,ropa_w_gore,down,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,CCL,ropa_w_gore,down,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,RCL,ropa_w_gore,down,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,NCLH,ropa_w_gore,down,Oil prices surge 6% amid reports US is weighing new Iran strikes,Google News / The Irish Times,wiadomości w obie strony
+2026-12-31 10:15,LMT,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,NOC,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,RTX,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,GD,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,LHX,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,XOM,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,CVX,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,COP,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,EOG,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,OXY,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,SLB,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,HAL,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,DVN,rozejm_pokoj,down,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,DAL,rozejm_pokoj,up,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,UAL,rozejm_pokoj,up,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,CCL,rozejm_pokoj,up,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,RCL,rozejm_pokoj,up,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,NCLH,rozejm_pokoj,up,"Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",Google News / Reuters,wiadomości w obie strony
+2026-12-31 10:15,TGT,cla_nowe,down,‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs,Google News / South China Morning Post,wiadomości w obie strony
+2026-12-31 10:15,BBY,cla_nowe,down,‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs,Google News / South China Morning Post,wiadomości w obie strony
+2026-12-31 10:15,DLTR,cla_nowe,down,‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs,Google News / South China Morning Post,wiadomości w obie strony
+2026-12-31 10:15,GM,cla_nowe,down,‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs,Google News / South China Morning Post,wiadomości w obie strony
+2026-12-31 10:15,F,cla_nowe,down,‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs,Google News / South China Morning Post,wiadomości w obie strony
+2026-12-31 10:15,NUE,cla_nowe,up,‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs,Google News / South China Morning Post,wiadomości w obie strony
+2026-12-31 10:15,STLD,cla_nowe,up,‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs,Google News / South China Morning Post,wiadomości w obie strony
+2026-12-31 10:15,AAPL,cla_nowe,down,‘Immediate squeeze’: why China is exposed to the impact of new US copper tariffs,Google News / South China Morning Post,wiadomości w obie strony
+2026-12-31 10:15,XOM,ropa_w_gore,up,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,CVX,ropa_w_gore,up,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,COP,ropa_w_gore,up,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,EOG,ropa_w_gore,up,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,OXY,ropa_w_gore,up,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,SLB,ropa_w_gore,up,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,HAL,ropa_w_gore,up,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,DVN,ropa_w_gore,up,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,DAL,ropa_w_gore,down,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,UAL,ropa_w_gore,down,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,CCL,ropa_w_gore,down,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,RCL,ropa_w_gore,down,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,NCLH,ropa_w_gore,down,"European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays",Google News / www.marketscreener.com,wiadomości w obie strony
+2026-12-31 10:15,LMT,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,NOC,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,RTX,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,GD,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,LHX,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,XOM,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,CVX,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,COP,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,EOG,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,OXY,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,SLB,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,HAL,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,DVN,wojna_eskalacja,up,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,DAL,wojna_eskalacja,down,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,UAL,wojna_eskalacja,down,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,CCL,wojna_eskalacja,down,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,RCL,wojna_eskalacja,down,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,NCLH,wojna_eskalacja,down,Pezeshkian says Iran faces ‘full-scale economic war’,Google News / Middle East Eye,wiadomości w obie strony
+2026-12-31 10:15,XOM,ropa_w_gore,up,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,CVX,ropa_w_gore,up,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,COP,ropa_w_gore,up,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,EOG,ropa_w_gore,up,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,OXY,ropa_w_gore,up,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,SLB,ropa_w_gore,up,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,HAL,ropa_w_gore,up,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,DVN,ropa_w_gore,up,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,DAL,ropa_w_gore,down,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,UAL,ropa_w_gore,down,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,CCL,ropa_w_gore,down,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,RCL,ropa_w_gore,down,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,NCLH,ropa_w_gore,down,"Stocks struggle as rocky year ends, oil surges on Iran worries",Google News / AFP.com,wiadomości w obie strony
+2026-12-31 10:15,XOM,ropa_w_gore,up,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,CVX,ropa_w_gore,up,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,COP,ropa_w_gore,up,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,EOG,ropa_w_gore,up,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,OXY,ropa_w_gore,up,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,SLB,ropa_w_gore,up,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,HAL,ropa_w_gore,up,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,DVN,ropa_w_gore,up,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,DAL,ropa_w_gore,down,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,UAL,ropa_w_gore,down,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,CCL,ropa_w_gore,down,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,RCL,ropa_w_gore,down,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
+2026-12-31 10:15,NCLH,ropa_w_gore,down,Stocks Retreat as Crude Prices and Bond Yields Jump,Google News / Barchart.com,wiadomości w obie strony
