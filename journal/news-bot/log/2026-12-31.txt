@@ -687,3 +687,40 @@
 14:45 XOM: wiadomości w obie strony, pomijam
 14:45 wiadomości w oknie: 500, kandydaci: 5, wejścia: 0
 14:45 kontekst: SPY 721.08 (-1.17%), ^VIX 18.53 (+10.17%), CL=F 80.98 (+6.05%), GC=F 3590.30 (+1.60%), DX-Y.NYB 107.45 (+0.42%)
+15:00 AAPL: wiadomości w obie strony, pomijam
+15:00 AMZN: wiadomości w obie strony, pomijam
+15:00 BBY: wiadomości w obie strony, pomijam
+15:00 CCL: wiadomości w obie strony, pomijam
+15:00 COP: wiadomości w obie strony, pomijam
+15:00 CVX: wiadomości w obie strony, pomijam
+15:00 DAL: wiadomości w obie strony, pomijam
+15:00 DHI: wiadomości w obie strony, pomijam
+15:00 DLTR: wiadomości w obie strony, pomijam
+15:00 DVN: wiadomości w obie strony, pomijam
+15:00 EOG: wiadomości w obie strony, pomijam
+15:00 F: wiadomości w obie strony, pomijam
+15:00 GD: wiadomości w obie strony, pomijam
+15:00 GM: wiadomości w obie strony, pomijam
+15:00 HAL: wiadomości w obie strony, pomijam
+15:00 LEN: wiadomości w obie strony, pomijam
+15:00 LHX: wiadomości w obie strony, pomijam
+15:00 LMT: wiadomości w obie strony, pomijam
+15:00 META: wiadomości w obie strony, pomijam
+15:00 NCLH: wiadomości w obie strony, pomijam
+15:00 NFLX: wiadomości w obie strony, pomijam
+15:00 NOC: wiadomości w obie strony, pomijam
+15:00 NUE: wiadomości w obie strony, pomijam
+15:00 OXY: wiadomości w obie strony, pomijam
+15:00 PHM: wiadomości w obie strony, pomijam
+15:00 RCL: wiadomości w obie strony, pomijam
+15:00 RTX: wiadomości w obie strony, pomijam
+15:00 SLB: wiadomości w obie strony, pomijam
+15:00 STLD: wiadomości w obie strony, pomijam
+15:00 TGT: wiadomości w obie strony, pomijam
+15:00 TSLA: wiadomości w obie strony, pomijam
+15:00 UAL: wiadomości w obie strony, pomijam
+15:00 WFC: wiadomości w obie strony, pomijam
+15:00 XOM: wiadomości w obie strony, pomijam
+15:00 wiadomości w oknie: 432, kandydaci: 5, wejścia: 0
+15:00 kontekst: SPY 721.89 (-1.06%), ^VIX 18.47 (+9.81%), CL=F 80.98 (+6.05%), GC=F 3590.30 (+1.60%), DX-Y.NYB 107.44 (+0.42%)
+15:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
