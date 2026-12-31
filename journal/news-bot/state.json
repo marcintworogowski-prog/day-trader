@@ -1,6 +1,6 @@
 {
-  "final_report_day": "2026-12-30",
-  "last_step": "2026-12-31 15:45",
+  "final_report_day": "2026-12-31",
+  "last_step": "2026-12-31 16:00",
   "open": [
     {
       "cel": "169.94",
@@ -16,25 +16,6 @@
       "stop": "173.03",
       "trend_1d": "zamknięcie 175.84 vs SMA50 207.27",
       "wejscie": "172.00",
-      "wyjscie": "",
-      "wynik_pct": "",
-      "wynik_usd": "",
-      "zrodlo": "Yahoo Finance"
-    },
-    {
-      "cel": "676.47",
-      "czas": "2026-12-31 12:00",
-      "czas_wyjscia": "",
-      "formacja_1h": "spadkowe: BELTHOLD",
-      "ilosc": "0.0915",
-      "kierunek": "sprzedaż krótka",
-      "naglowek": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
-      "potwierdzenie_15m": "zamknięcie 682.68 pod min. poprzedniej 682.98",
-      "powod_wyjscia": "",
-      "spolka": "MU",
-      "stop": "685.26",
-      "trend_1d": "zamknięcie 698.22 vs SMA50 765.08",
-      "wejscie": "682.33",
       "wyjscie": "",
       "wynik_pct": "",
       "wynik_usd": "",
@@ -68,7 +49,8 @@
     "15:00",
     "15:15",
     "15:30",
-    "15:45"
+    "15:45",
+    "16:00"
   ],
   "steps_day": "2026-12-31"
 }

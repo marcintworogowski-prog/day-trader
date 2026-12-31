@@ -764,3 +764,7 @@
 15:30 kontekst: SPY 723.46 (-0.84%), ^VIX 18.08 (+7.49%), CL=F 80.70 (+5.68%), GC=F 3587.80 (+1.53%), DX-Y.NYB 107.47 (+0.44%)
 15:45 poza oknem wejść; otwarte: 2
 15:45 kontekst: SPY 722.71 (-0.95%), ^VIX 17.97 (+6.84%), CL=F 80.70 (+5.68%), GC=F 3587.80 (+1.53%), DX-Y.NYB 107.46 (+0.43%)
+16:00 WYJŚCIE MU sprzedaż krótka po 676.81 (cel): +0.51 $ (+0.81%)
+16:00 poza oknem wejść; otwarte: 1
+16:00 kontekst: SPY 723.09 (-0.89%), ^VIX 17.95 (+6.72%), CL=F 80.70 (+5.68%), GC=F 3587.80 (+1.53%), DX-Y.NYB 107.46 (+0.43%)
+16:00 koniec sesji: raport dzienny
