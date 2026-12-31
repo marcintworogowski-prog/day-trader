@@ -1,14 +1,35 @@
 {
   "final_report_day": "2026-12-30",
-  "last_step": "2026-12-31 10:30",
-  "open": [],
+  "last_step": "2026-12-31 10:45",
+  "open": [
+    {
+      "cel": "794.17",
+      "czas": "2026-12-31 10:45",
+      "czas_wyjscia": "",
+      "formacja_1h": "spadkowe: SHOOTINGSTAR",
+      "ilosc": "0.0782",
+      "kierunek": "sprzedaż krótka",
+      "naglowek": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
+      "potwierdzenie_15m": "zamknięcie 798.74 pod min. poprzedniej 798.91",
+      "powod_wyjscia": "",
+      "spolka": "GS",
+      "stop": "800.41",
+      "trend_1d": "zamknięcie 803.22 vs SMA50 850.87",
+      "wejscie": "798.33",
+      "wyjscie": "",
+      "wynik_pct": "",
+      "wynik_usd": "",
+      "zrodlo": "Yahoo Finance"
+    }
+  ],
   "paper": true,
   "steps": [
     "09:30",
     "09:45",
     "10:00",
     "10:15",
-    "10:30"
+    "10:30",
+    "10:45"
   ],
   "steps_day": "2026-12-31"
 }
