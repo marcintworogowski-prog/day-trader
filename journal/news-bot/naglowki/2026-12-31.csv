@@ -6142,3 +6142,193 @@ czas_et,spolka,regula,kierunek,naglowek,zrodlo,decyzja
 2026-12-31 11:45,CCL,rozejm_pokoj,up,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
 2026-12-31 11:45,RCL,rozejm_pokoj,up,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
 2026-12-31 11:45,NCLH,rozejm_pokoj,up,"Putin New Year Address 2027: War Support Praised, No Truce Mentioned",Google News / ClashReport,wiadomości w obie strony
+2026-12-31 12:00,NVDA,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,MU,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,wejście
+2026-12-31 12:00,LRCX,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,limit: LRCX już otwarta
+2026-12-31 12:00,QCOM,eksport_chipow,down,"AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",Yahoo Finance,limit: maks. 4 otwartych pozycji
+2026-12-31 12:00,DHI,fed_podwyzka,down,Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027,Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027,Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027,Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027,Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027,Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027,Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027,Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,"Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",Google News / Livemint,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,"Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",Google News / Livemint,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,"Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",Google News / Livemint,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,"Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",Google News / Livemint,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,"Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",Google News / Livemint,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,"Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",Google News / Livemint,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,"Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",Google News / Livemint,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,Bitcoin Price Climbs Past $51K as Zcash and Dash Lead Gains Despite Hawkish Federal Reserve Minutes and Progress on Quantum-Resistant Upgrades,Google News / Crowdfund Insider,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Bitcoin Price Climbs Past $51K as Zcash and Dash Lead Gains Despite Hawkish Federal Reserve Minutes and Progress on Quantum-Resistant Upgrades,Google News / Crowdfund Insider,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Bitcoin Price Climbs Past $51K as Zcash and Dash Lead Gains Despite Hawkish Federal Reserve Minutes and Progress on Quantum-Resistant Upgrades,Google News / Crowdfund Insider,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Bitcoin Price Climbs Past $51K as Zcash and Dash Lead Gains Despite Hawkish Federal Reserve Minutes and Progress on Quantum-Resistant Upgrades,Google News / Crowdfund Insider,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Bitcoin Price Climbs Past $51K as Zcash and Dash Lead Gains Despite Hawkish Federal Reserve Minutes and Progress on Quantum-Resistant Upgrades,Google News / Crowdfund Insider,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Bitcoin Price Climbs Past $51K as Zcash and Dash Lead Gains Despite Hawkish Federal Reserve Minutes and Progress on Quantum-Resistant Upgrades,Google News / Crowdfund Insider,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Bitcoin Price Climbs Past $51K as Zcash and Dash Lead Gains Despite Hawkish Federal Reserve Minutes and Progress on Quantum-Resistant Upgrades,Google News / Crowdfund Insider,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Fed rate hike fears drag gold towards worst annual loss since 2013,Google News / Reuters,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls,Google News / Crowdfund Insider,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls,Google News / Crowdfund Insider,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls,Google News / Crowdfund Insider,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls,Google News / Crowdfund Insider,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls,Google News / Crowdfund Insider,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls,Google News / Crowdfund Insider,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls,Google News / Crowdfund Insider,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,"Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak zgodności trendu 1d
+2026-12-31 12:00,JPM,fed_podwyzka,up,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak zgodności trendu 1d
+2026-12-31 12:00,BAC,fed_podwyzka,up,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak zgodności trendu 1d
+2026-12-31 12:00,WFC,fed_podwyzka,up,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,wiadomości w obie strony
+2026-12-31 12:00,C,fed_podwyzka,up,"Is the Federal Reserve's stance less hawkish than expected? The ""Wall Street Oracle"" bets on another double-digit gain for U.S. stocks.",Google News / 富途牛牛,brak zgodności trendu 1d
+2026-12-31 12:00,LMT,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,NOC,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,RTX,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,GD,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,LHX,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,XOM,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,CVX,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,COP,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,EOG,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,OXY,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,SLB,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,HAL,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,DVN,wojna_eskalacja,up,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,DAL,wojna_eskalacja,down,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,UAL,wojna_eskalacja,down,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,CCL,wojna_eskalacja,down,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,RCL,wojna_eskalacja,down,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,NCLH,wojna_eskalacja,down,"Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",Google News / The New York Times,wiadomości w obie strony
+2026-12-31 12:00,DHI,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations,Google News / Vocal,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,RAW: FILE: FED RESERVE MEETING MINUTES POINT TO RATE HIKES,Google News / Local 3 News,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,RAW: FILE: FED RESERVE MEETING MINUTES POINT TO RATE HIKES,Google News / Local 3 News,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,RAW: FILE: FED RESERVE MEETING MINUTES POINT TO RATE HIKES,Google News / Local 3 News,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,RAW: FILE: FED RESERVE MEETING MINUTES POINT TO RATE HIKES,Google News / Local 3 News,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,RAW: FILE: FED RESERVE MEETING MINUTES POINT TO RATE HIKES,Google News / Local 3 News,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,RAW: FILE: FED RESERVE MEETING MINUTES POINT TO RATE HIKES,Google News / Local 3 News,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,RAW: FILE: FED RESERVE MEETING MINUTES POINT TO RATE HIKES,Google News / Local 3 News,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?,Google News / CryptoRank,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,inflacja_wyzsza,down,"US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",Google News / Bloomberg.com,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,inflacja_wyzsza,down,"US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",Google News / Bloomberg.com,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,inflacja_wyzsza,down,"US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",Google News / Bloomberg.com,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,inflacja_wyzsza,down,"US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",Google News / Bloomberg.com,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,inflacja_wyzsza,down,"US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",Google News / Bloomberg.com,brak zgodności trendu 1d
+2026-12-31 12:00,META,inflacja_wyzsza,down,"US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",Google News / Bloomberg.com,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,inflacja_wyzsza,down,"US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",Google News / Bloomberg.com,brak zgodności trendu 1d
+2026-12-31 12:00,DHI,fed_podwyzka,down,Fed could hike rates again in January before giving the stock market a break,Google News / Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Fed could hike rates again in January before giving the stock market a break,Google News / Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Fed could hike rates again in January before giving the stock market a break,Google News / Yahoo Finance,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Fed could hike rates again in January before giving the stock market a break,Google News / Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Fed could hike rates again in January before giving the stock market a break,Google News / Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Fed could hike rates again in January before giving the stock market a break,Google News / Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Fed could hike rates again in January before giving the stock market a break,Google News / Yahoo Finance,brak zgodności trendu 1d
+2026-12-31 12:00,LMT,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,NOC,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,RTX,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,GD,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,LHX,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,XOM,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,CVX,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,COP,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,EOG,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,OXY,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,SLB,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,HAL,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,DVN,wojna_eskalacja,up,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,DAL,wojna_eskalacja,down,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,UAL,wojna_eskalacja,down,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,CCL,wojna_eskalacja,down,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,RCL,wojna_eskalacja,down,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,NCLH,wojna_eskalacja,down,The War on Low Gas Prices,Google News / Foundation for Economic Education,wiadomości w obie strony
+2026-12-31 12:00,DHI,fed_podwyzka,down,Fed Reserve signals gradual interest rate hikes in 2027,Google News / Fox Business,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Fed Reserve signals gradual interest rate hikes in 2027,Google News / Fox Business,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Fed Reserve signals gradual interest rate hikes in 2027,Google News / Fox Business,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Fed Reserve signals gradual interest rate hikes in 2027,Google News / Fox Business,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Fed Reserve signals gradual interest rate hikes in 2027,Google News / Fox Business,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Fed Reserve signals gradual interest rate hikes in 2027,Google News / Fox Business,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Fed Reserve signals gradual interest rate hikes in 2027,Google News / Fox Business,brak zgodności trendu 1d
+2026-12-31 12:00,LMT,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,NOC,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,RTX,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,GD,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,LHX,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,XOM,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,CVX,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,COP,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,EOG,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,OXY,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,SLB,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,HAL,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,DVN,wojna_eskalacja,up,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,DAL,wojna_eskalacja,down,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,UAL,wojna_eskalacja,down,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,CCL,wojna_eskalacja,down,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,RCL,wojna_eskalacja,down,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,NCLH,wojna_eskalacja,down,What’s in a name? Iran’s tug of war over what to call its children,Google News / Iran International,wiadomości w obie strony
+2026-12-31 12:00,XOM,szlaki_ropy,up,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,CVX,szlaki_ropy,up,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,COP,szlaki_ropy,up,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,EOG,szlaki_ropy,up,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,OXY,szlaki_ropy,up,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,SLB,szlaki_ropy,up,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,HAL,szlaki_ropy,up,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,DVN,szlaki_ropy,up,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,DAL,szlaki_ropy,down,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,UAL,szlaki_ropy,down,"Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",Google News / CNBC,wiadomości w obie strony
+2026-12-31 12:00,TGT,cla_nowe,down,Copper prices jump after Trump imposes new tariff,Google News / Yahoo Finance,wiadomości w obie strony
+2026-12-31 12:00,BBY,cla_nowe,down,Copper prices jump after Trump imposes new tariff,Google News / Yahoo Finance,wiadomości w obie strony
+2026-12-31 12:00,DLTR,cla_nowe,down,Copper prices jump after Trump imposes new tariff,Google News / Yahoo Finance,wiadomości w obie strony
+2026-12-31 12:00,GM,cla_nowe,down,Copper prices jump after Trump imposes new tariff,Google News / Yahoo Finance,wiadomości w obie strony
+2026-12-31 12:00,F,cla_nowe,down,Copper prices jump after Trump imposes new tariff,Google News / Yahoo Finance,wiadomości w obie strony
+2026-12-31 12:00,NUE,cla_nowe,up,Copper prices jump after Trump imposes new tariff,Google News / Yahoo Finance,wiadomości w obie strony
+2026-12-31 12:00,STLD,cla_nowe,up,Copper prices jump after Trump imposes new tariff,Google News / Yahoo Finance,wiadomości w obie strony
+2026-12-31 12:00,AAPL,cla_nowe,down,Copper prices jump after Trump imposes new tariff,Google News / Yahoo Finance,wiadomości w obie strony
+2026-12-31 12:00,TGT,cla_nowe,down,Watch Trump Announces 15% Tariff on Refined Copper,Google News / Bloomberg.com,wiadomości w obie strony
+2026-12-31 12:00,BBY,cla_nowe,down,Watch Trump Announces 15% Tariff on Refined Copper,Google News / Bloomberg.com,wiadomości w obie strony
+2026-12-31 12:00,DLTR,cla_nowe,down,Watch Trump Announces 15% Tariff on Refined Copper,Google News / Bloomberg.com,wiadomości w obie strony
+2026-12-31 12:00,GM,cla_nowe,down,Watch Trump Announces 15% Tariff on Refined Copper,Google News / Bloomberg.com,wiadomości w obie strony
+2026-12-31 12:00,F,cla_nowe,down,Watch Trump Announces 15% Tariff on Refined Copper,Google News / Bloomberg.com,wiadomości w obie strony
+2026-12-31 12:00,NUE,cla_nowe,up,Watch Trump Announces 15% Tariff on Refined Copper,Google News / Bloomberg.com,wiadomości w obie strony
+2026-12-31 12:00,STLD,cla_nowe,up,Watch Trump Announces 15% Tariff on Refined Copper,Google News / Bloomberg.com,wiadomości w obie strony
+2026-12-31 12:00,AAPL,cla_nowe,down,Watch Trump Announces 15% Tariff on Refined Copper,Google News / Bloomberg.com,wiadomości w obie strony
+2026-12-31 12:00,DHI,fed_podwyzka,down,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak potwierdzenia 15m
+2026-12-31 12:00,LEN,fed_podwyzka,down,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak potwierdzenia 15m
+2026-12-31 12:00,PHM,fed_podwyzka,down,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak potwierdzenia 15m
+2026-12-31 12:00,TSLA,fed_podwyzka,down,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak zgodności trendu 1d
+2026-12-31 12:00,AMZN,fed_podwyzka,down,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak zgodności trendu 1d
+2026-12-31 12:00,META,fed_podwyzka,down,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak zgodności trendu 1d
+2026-12-31 12:00,NFLX,fed_podwyzka,down,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak zgodności trendu 1d
+2026-12-31 12:00,JPM,fed_podwyzka,up,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak zgodności trendu 1d
+2026-12-31 12:00,BAC,fed_podwyzka,up,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak zgodności trendu 1d
+2026-12-31 12:00,WFC,fed_podwyzka,up,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,wiadomości w obie strony
+2026-12-31 12:00,C,fed_podwyzka,up,Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes,Google News / Arise News,brak zgodności trendu 1d

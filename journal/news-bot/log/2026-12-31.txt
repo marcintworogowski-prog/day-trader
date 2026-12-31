@@ -324,3 +324,35 @@
 11:45 WEJŚCIE LRCX sprzedaż krótka 0.3633 szt. po 172.00, stop 173.03, cel 169.94 | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
 11:45 wiadomości w oknie: 584, kandydaci: 8, wejścia: 1
 11:45 kontekst: SPY 721.19 (-1.15%), ^VIX 18.87 (+12.19%), CL=F 81.16 (+6.29%), GC=F 3581.80 (+1.36%), DX-Y.NYB 107.31 (+0.29%)
+12:00 WYJŚCIE NVDA sprzedaż krótka po 135.25 (stop): -0.24 $ (-0.39%)
+12:00 AAPL: wiadomości w obie strony, pomijam
+12:00 BBY: wiadomości w obie strony, pomijam
+12:00 CCL: wiadomości w obie strony, pomijam
+12:00 COP: wiadomości w obie strony, pomijam
+12:00 CVX: wiadomości w obie strony, pomijam
+12:00 DAL: wiadomości w obie strony, pomijam
+12:00 DLTR: wiadomości w obie strony, pomijam
+12:00 DVN: wiadomości w obie strony, pomijam
+12:00 EOG: wiadomości w obie strony, pomijam
+12:00 F: wiadomości w obie strony, pomijam
+12:00 GD: wiadomości w obie strony, pomijam
+12:00 GM: wiadomości w obie strony, pomijam
+12:00 HAL: wiadomości w obie strony, pomijam
+12:00 LHX: wiadomości w obie strony, pomijam
+12:00 LMT: wiadomości w obie strony, pomijam
+12:00 NCLH: wiadomości w obie strony, pomijam
+12:00 NOC: wiadomości w obie strony, pomijam
+12:00 NUE: wiadomości w obie strony, pomijam
+12:00 OXY: wiadomości w obie strony, pomijam
+12:00 RCL: wiadomości w obie strony, pomijam
+12:00 RTX: wiadomości w obie strony, pomijam
+12:00 SLB: wiadomości w obie strony, pomijam
+12:00 STLD: wiadomości w obie strony, pomijam
+12:00 TGT: wiadomości w obie strony, pomijam
+12:00 UAL: wiadomości w obie strony, pomijam
+12:00 WFC: wiadomości w obie strony, pomijam
+12:00 XOM: wiadomości w obie strony, pomijam
+12:00 WEJŚCIE MU sprzedaż krótka 0.0915 szt. po 682.33, stop 685.26, cel 676.47 | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
+12:00 wiadomości w oknie: 553, kandydaci: 15, wejścia: 1
+12:00 kontekst: SPY 721.33 (-1.13%), ^VIX 18.67 (+11.00%), CL=F 81.16 (+6.29%), GC=F 3581.80 (+1.36%), DX-Y.NYB 107.35 (+0.33%)
+12:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
