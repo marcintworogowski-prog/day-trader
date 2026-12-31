@@ -356,3 +356,5 @@
 12:00 wiadomości w oknie: 553, kandydaci: 15, wejścia: 1
 12:00 kontekst: SPY 721.33 (-1.13%), ^VIX 18.67 (+11.00%), CL=F 81.16 (+6.29%), GC=F 3581.80 (+1.36%), DX-Y.NYB 107.35 (+0.33%)
 12:00 błąd danych: https://news.google.com/rss/search: HTTP Error 429: Too Many Requests
+12:15 komplet pozycji (4), bez nowych wejść
+12:15 kontekst: SPY 720.44 (-1.26%), ^VIX 18.49 (+9.93%), CL=F 80.95 (+6.01%), GC=F 3593.50 (+1.70%), DX-Y.NYB 107.37 (+0.34%)
