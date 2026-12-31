@@ -1,10 +1,31 @@
 {
   "final_report_day": "2026-12-30",
-  "last_step": "2026-12-31 09:30",
-  "open": [],
+  "last_step": "2026-12-31 09:45",
+  "open": [
+    {
+      "cel": "155.93",
+      "czas": "2026-12-31 09:45",
+      "czas_wyjscia": "",
+      "formacja_1h": "spadkowe: HARAMI",
+      "ilosc": "0.3931",
+      "kierunek": "sprzedaż krótka",
+      "naglowek": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
+      "potwierdzenie_15m": "zamknięcie 159.05 pod min. poprzedniej 160.11",
+      "powod_wyjscia": "",
+      "spolka": "QCOM",
+      "stop": "160.49",
+      "trend_1d": "zamknięcie 160.38 vs SMA50 166.60",
+      "wejscie": "158.97",
+      "wyjscie": "",
+      "wynik_pct": "",
+      "wynik_usd": "",
+      "zrodlo": "Yahoo Finance"
+    }
+  ],
   "paper": true,
   "steps": [
-    "09:30"
+    "09:30",
+    "09:45"
   ],
   "steps_day": "2026-12-31"
 }

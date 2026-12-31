@@ -1,2 +1,38 @@
 09:30 poza oknem wejść; otwarte: 0
 09:30 kontekst: SPY 729.58 (-0.00%), ^VIX 16.74 (-0.48%), CL=F 77.10 (+0.97%), GC=F 3533.10 (-0.01%), DX-Y.NYB 106.99 (-0.01%)
+09:45 AAPL: wiadomości w obie strony, pomijam
+09:45 AMZN: wiadomości w obie strony, pomijam
+09:45 BBY: wiadomości w obie strony, pomijam
+09:45 CCL: wiadomości w obie strony, pomijam
+09:45 COP: wiadomości w obie strony, pomijam
+09:45 CVX: wiadomości w obie strony, pomijam
+09:45 DAL: wiadomości w obie strony, pomijam
+09:45 DHI: wiadomości w obie strony, pomijam
+09:45 DLTR: wiadomości w obie strony, pomijam
+09:45 DVN: wiadomości w obie strony, pomijam
+09:45 EOG: wiadomości w obie strony, pomijam
+09:45 F: wiadomości w obie strony, pomijam
+09:45 GD: wiadomości w obie strony, pomijam
+09:45 GM: wiadomości w obie strony, pomijam
+09:45 HAL: wiadomości w obie strony, pomijam
+09:45 LEN: wiadomości w obie strony, pomijam
+09:45 LHX: wiadomości w obie strony, pomijam
+09:45 LMT: wiadomości w obie strony, pomijam
+09:45 META: wiadomości w obie strony, pomijam
+09:45 NCLH: wiadomości w obie strony, pomijam
+09:45 NFLX: wiadomości w obie strony, pomijam
+09:45 NOC: wiadomości w obie strony, pomijam
+09:45 NUE: wiadomości w obie strony, pomijam
+09:45 OXY: wiadomości w obie strony, pomijam
+09:45 PHM: wiadomości w obie strony, pomijam
+09:45 RCL: wiadomości w obie strony, pomijam
+09:45 RTX: wiadomości w obie strony, pomijam
+09:45 SLB: wiadomości w obie strony, pomijam
+09:45 STLD: wiadomości w obie strony, pomijam
+09:45 TGT: wiadomości w obie strony, pomijam
+09:45 TSLA: wiadomości w obie strony, pomijam
+09:45 UAL: wiadomości w obie strony, pomijam
+09:45 XOM: wiadomości w obie strony, pomijam
+09:45 WEJŚCIE QCOM sprzedaż krótka 0.3931 szt. po 158.97, stop 160.49, cel 155.93 | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
+09:45 wiadomości w oknie: 552, kandydaci: 12, wejścia: 1
+09:45 kontekst: SPY 725.34 (-0.59%), ^VIX 16.74 (-0.48%), CL=F 77.10 (+0.97%), GC=F 3533.10 (-0.01%), DX-Y.NYB 107.17 (+0.16%)
