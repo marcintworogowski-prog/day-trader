@@ -1,6 +1,6 @@
 {
   "final_report_day": "2026-12-30",
-  "last_step": "2026-12-31 11:15",
+  "last_step": "2026-12-31 11:30",
   "open": [
     {
       "cel": "794.17",
@@ -20,6 +20,44 @@
       "wynik_pct": "",
       "wynik_usd": "",
       "zrodlo": "Yahoo Finance"
+    },
+    {
+      "cel": "133.83",
+      "czas": "2026-12-31 11:30",
+      "czas_wyjscia": "",
+      "formacja_1h": "spadkowe: BELTHOLD, CLOSINGMARUBOZU, MARUBOZU; neutralne: LONGLINE, SPINNINGTOP",
+      "ilosc": "0.4638",
+      "kierunek": "sprzedaż krótka",
+      "naglowek": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
+      "potwierdzenie_15m": "zamknięcie 134.80 pod min. poprzedniej 134.84",
+      "powod_wyjscia": "",
+      "spolka": "NVDA",
+      "stop": "135.18",
+      "trend_1d": "zamknięcie 136.67 vs SMA50 162.61",
+      "wejscie": "134.73",
+      "wyjscie": "",
+      "wynik_pct": "",
+      "wynik_usd": "",
+      "zrodlo": "Yahoo Finance"
+    },
+    {
+      "cel": "283.76",
+      "czas": "2026-12-31 11:30",
+      "czas_wyjscia": "",
+      "formacja_1h": "spadkowe: BELTHOLD, CLOSINGMARUBOZU, MARUBOZU; neutralne: LONGLINE",
+      "ilosc": "0.2186",
+      "kierunek": "sprzedaż krótka",
+      "naglowek": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
+      "potwierdzenie_15m": "zamknięcie 286.03 pod min. poprzedniej 286.08",
+      "powod_wyjscia": "",
+      "spolka": "AMAT",
+      "stop": "286.94",
+      "trend_1d": "zamknięcie 291.13 vs SMA50 342.71",
+      "wejscie": "285.88",
+      "wyjscie": "",
+      "wynik_pct": "",
+      "wynik_usd": "",
+      "zrodlo": "Yahoo Finance"
     }
   ],
   "paper": true,
@@ -31,7 +69,8 @@
     "10:30",
     "10:45",
     "11:00",
-    "11:15"
+    "11:15",
+    "11:30"
   ],
   "steps_day": "2026-12-31"
 }

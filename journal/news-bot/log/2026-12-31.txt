@@ -249,3 +249,41 @@
 11:15 XOM: wiadomości w obie strony, pomijam
 11:15 wiadomości w oknie: 582, kandydaci: 11, wejścia: 0
 11:15 kontekst: SPY 722.09 (-1.03%), ^VIX 18.23 (+8.38%), CL=F 81.16 (+6.29%), GC=F 3581.80 (+1.36%), DX-Y.NYB 107.20 (+0.19%)
+11:30 AAPL: wiadomości w obie strony, pomijam
+11:30 AMZN: wiadomości w obie strony, pomijam
+11:30 BBY: wiadomości w obie strony, pomijam
+11:30 CCL: wiadomości w obie strony, pomijam
+11:30 COP: wiadomości w obie strony, pomijam
+11:30 CVX: wiadomości w obie strony, pomijam
+11:30 DAL: wiadomości w obie strony, pomijam
+11:30 DHI: wiadomości w obie strony, pomijam
+11:30 DLTR: wiadomości w obie strony, pomijam
+11:30 DVN: wiadomości w obie strony, pomijam
+11:30 EOG: wiadomości w obie strony, pomijam
+11:30 F: wiadomości w obie strony, pomijam
+11:30 GD: wiadomości w obie strony, pomijam
+11:30 GM: wiadomości w obie strony, pomijam
+11:30 HAL: wiadomości w obie strony, pomijam
+11:30 LEN: wiadomości w obie strony, pomijam
+11:30 LHX: wiadomości w obie strony, pomijam
+11:30 LMT: wiadomości w obie strony, pomijam
+11:30 META: wiadomości w obie strony, pomijam
+11:30 NCLH: wiadomości w obie strony, pomijam
+11:30 NFLX: wiadomości w obie strony, pomijam
+11:30 NOC: wiadomości w obie strony, pomijam
+11:30 NUE: wiadomości w obie strony, pomijam
+11:30 OXY: wiadomości w obie strony, pomijam
+11:30 PHM: wiadomości w obie strony, pomijam
+11:30 RCL: wiadomości w obie strony, pomijam
+11:30 RTX: wiadomości w obie strony, pomijam
+11:30 SLB: wiadomości w obie strony, pomijam
+11:30 STLD: wiadomości w obie strony, pomijam
+11:30 TGT: wiadomości w obie strony, pomijam
+11:30 TSLA: wiadomości w obie strony, pomijam
+11:30 UAL: wiadomości w obie strony, pomijam
+11:30 WFC: wiadomości w obie strony, pomijam
+11:30 XOM: wiadomości w obie strony, pomijam
+11:30 WEJŚCIE NVDA sprzedaż krótka 0.4638 szt. po 134.73, stop 135.18, cel 133.83 | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
+11:30 WEJŚCIE AMAT sprzedaż krótka 0.2186 szt. po 285.88, stop 286.94, cel 283.76 | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes
+11:30 wiadomości w oknie: 585, kandydaci: 10, wejścia: 2
+11:30 kontekst: SPY 721.01 (-1.18%), ^VIX 18.61 (+10.64%), CL=F 81.16 (+6.29%), GC=F 3581.80 (+1.36%), DX-Y.NYB 107.28 (+0.26%)
