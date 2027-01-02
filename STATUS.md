@@ -2,6 +2,15 @@
 
 Najnowszy wpis na górze. Każdy wpis maks. 10 linii.
 
+## 2027-01-01 21:51 ET: raport tygodnia (automat)
+
+- Plik `journal/raport/2027-01-01.md`, Issue "Raport tygodnia 2027-01-01".
+- Tydzień: 0 transakcji, $0.00 (+0.00%), SPY -2.27%. Od startu: 51 transakcji, -$183.97 (-3.68%).
+- Dni sesji bez problemów technicznych: 0 z 4.
+- Do decyzji: Pętla nie działała przed 9:30 w 4 z 4 dni sesji (2026-12-28: pierwszy krok brak, 2026-12-29: pierwszy krok brak, 2026-12-30: pierwszy krok brak, 2026-12-31: pierwszy krok brak).
+
+Gotowe dla koordynatora
+
 ## 2026-12-29 16:46 (czas PL): news-bot: zapis wszystkich dopasowanych nagłówków
 
 - Nowe: `journal/news-bot/naglowki/RRRR-MM-DD.csv` (czas ET, spółka, reguła, kierunek, nagłówek, źródło, decyzja). Bez powtórek, nowy wiersz tylko przy zmianie decyzji. W raporcie dnia jedna linia z liczbą nagłówków i spółek pominiętych przez wiadomości w obie strony.
